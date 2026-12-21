@@ -1,6 +1,6 @@
 {
   "source": "TED Search API v3 — https://api.ted.europa.eu/v3/notices/search",
-  "fetched_at": "2026-12-21T17:44:42+00:00",
+  "fetched_at": "2026-12-21T23:14:22+00:00",
   "lookback_days": 730,
   "count": 80,
   "defence_count": 31,
