@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T17:40:33+00:00",
+  "generated_at": "2026-12-21T18:07:19+00:00",
   "weights": {
     "threat": 25,
     "budget": 20,
@@ -355,8 +355,8 @@
         }
       },
       "market_signal": {
-        "bonus": 0.0,
-        "defence_notices_12m": 0
+        "bonus": 0.5,
+        "defence_notices_12m": 5
       },
       "total": 79.2,
       "rank": 5
@@ -1374,6 +1374,46 @@
       ]
     },
     {
+      "id": "FTS-119734-2026",
+      "title": "715854517 - AUV In Service Support - TN",
+      "buyer": "Ministry of Defence",
+      "countries": [
+        "GBR"
+      ],
+      "published": "2026-12-17",
+      "deadline": null,
+      "kind_code": "award",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [],
+      "sector": "defence",
+      "matched_by": "texte (Find a Tender)",
+      "url": "https://www.find-tender.service.gov.uk/Notice/119734-2026",
+      "source": "Find a Tender (UK)"
+    },
+    {
+      "id": "FTS-118222-2026",
+      "title": "CEFAS26-113 Collaboration Agreement for trialling and use of a micro-AUV on Cefas vessel surveys",
+      "buyer": "Centre for Environment, Fisheries and Aquaculture Science",
+      "countries": [
+        "GBR"
+      ],
+      "published": "2026-12-14",
+      "deadline": null,
+      "kind_code": "award",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [],
+      "sector": "civil",
+      "matched_by": "texte (Find a Tender)",
+      "url": "https://www.find-tender.service.gov.uk/Notice/118222-2026",
+      "source": "Find a Tender (UK)"
+    },
+    {
       "id": "848738-2026",
       "title": "Reparatur SeaCat (Autonomes Unterwasser Fahrzeug)",
       "buyer": "Deutsches Zentrum für Luft- und Raumfahrt e.V. (DLR)",
@@ -1513,6 +1553,26 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/824443-2026"
     },
     {
+      "id": "FTS-111427-2026",
+      "title": "MHC Block 2 Procurement of Unmanned Underwater Vehicles (UUVs), Associated Equipment and Support",
+      "buyer": "Defence Equipment and Support",
+      "countries": [
+        "GBR"
+      ],
+      "published": "2026-11-25",
+      "deadline": null,
+      "kind_code": "award",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [],
+      "sector": "defence",
+      "matched_by": "texte (Find a Tender)",
+      "url": "https://www.find-tender.service.gov.uk/Notice/111427-2026",
+      "source": "Find a Tender (UK)"
+    },
+    {
       "id": "800540-2026",
       "title": "Acquisition de drones navals et de leurs capteurs aériens et sous-marins",
       "buyer": "EPSCP-GE ENSTA Campus Brest",
@@ -1545,6 +1605,46 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/744423-2026"
         }
       ]
+    },
+    {
+      "id": "FTS-109340-2026",
+      "title": "MHC Block 2 Procurement of Unmanned Underwater Vehicles (UUVs), Associated Equipment and Support",
+      "buyer": "Defence Equipment and Support",
+      "countries": [
+        "GBR"
+      ],
+      "published": "2026-11-18",
+      "deadline": null,
+      "kind_code": "awardUpdate",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [],
+      "sector": "defence",
+      "matched_by": "texte (Find a Tender)",
+      "url": "https://www.find-tender.service.gov.uk/Notice/109340-2026",
+      "source": "Find a Tender (UK)"
+    },
+    {
+      "id": "FTS-107786-2026",
+      "title": "MHC Block 2 Procurement of Unmanned Underwater Vehicles (UUVs), Associated Equipment and Support",
+      "buyer": "Defence Equipment and Support",
+      "countries": [
+        "GBR"
+      ],
+      "published": "2026-11-12",
+      "deadline": null,
+      "kind_code": "awardUpdate",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [],
+      "sector": "defence",
+      "matched_by": "texte (Find a Tender)",
+      "url": "https://www.find-tender.service.gov.uk/Notice/107786-2026",
+      "source": "Find a Tender (UK)"
     },
     {
       "id": "784643-2026",
@@ -1598,7 +1698,7 @@
     },
     {
       "id": "769766-2026",
-      "title": "PROCEDURA APERTA, AI SENSI DELL&#8217;ART. 71 DEL D.LGS. N. 36/2023, SUDDIVISA IN DUE LOTTI, PER L&#8217;AFFIDAMENTO DELLA FORNITURA DI UN&#8217;INFRASTRUTTURA PER L&#8217;OSSERVATORIO GEOCHIMICO SOTTOMARINO - LOTTO 1- E PER LA FORNITURA DI UN REMOTE OPERATED VEHICLE (ROV) CON ACCESSORI- LOTTO 2 - PER MONITORAGGIO MARINO CAMPI FLEGREI, FINANZIATA NELL&#8217;AMBITO DEL PROGETTO ROSE.",
+      "title": "PROCEDURA APERTA, AI SENSI DELL’ART. 71 DEL D.LGS. N. 36/2023, SUDDIVISA IN DUE LOTTI, PER L’AFFIDAMENTO DELLA FORNITURA DI UN’INFRASTRUTTURA PER L’OSSERVATORIO GEOCHIMICO SOTTOMARINO - LOTTO 1- E PER LA FORNITURA DI UN REMOTE OPERATED VEHICLE (ROV) CON ACCESSORI- LOTTO 2 - PER MONITORAGGIO MARINO CAMPI FLEGREI, FINANZIATA NELL’AMBITO DEL PROGETTO ROSE.",
       "buyer": "Istituto Nazionale di Geofisica e Vulcanologia",
       "countries": [
         "ITA"
@@ -1628,6 +1728,26 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/56903-2026"
         }
       ]
+    },
+    {
+      "id": "FTS-104308-2026",
+      "title": "MHC Block 2 Procurement of Unmanned Underwater Vehicles (UUVs), Associated Equipment and Support",
+      "buyer": "Defence Equipment and Support",
+      "countries": [
+        "GBR"
+      ],
+      "published": "2026-11-03",
+      "deadline": null,
+      "kind_code": "award",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [],
+      "sector": "defence",
+      "matched_by": "texte (Find a Tender)",
+      "url": "https://www.find-tender.service.gov.uk/Notice/104308-2026",
+      "source": "Find a Tender (UK)"
     },
     {
       "id": "734698-2026",
@@ -4110,26 +4230,26 @@
   ],
   "sources_status": {
     "ted": {
-      "fetched_at": "2026-12-21T17:35:02+00:00",
+      "fetched_at": "2026-12-21T17:44:42+00:00",
       "count": 80
     },
     "fts": {
-      "fetched_at": null,
-      "count": 0
+      "fetched_at": "2026-12-21T18:07:13+00:00",
+      "count": 6
     },
     "edf": {
-      "fetched_at": "2026-12-21T17:29:58+00:00",
+      "fetched_at": "2026-12-21T18:07:17+00:00",
       "count": 21
     },
     "budgets": {
-      "fetched_at": "2026-12-21T17:29:02+00:00",
+      "fetched_at": "2026-12-21T18:07:18+00:00",
       "count": 24
     }
   },
   "kpis": {
-    "defence_notices": 31,
+    "defence_notices": 36,
     "open_defence_notices": 0,
     "open_edf": 1,
-    "countries_buying": 11
+    "countries_buying": 12
   }
 }

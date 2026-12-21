@@ -1,0 +1,131 @@
+{
+  "source": "Find a Tender OCDS API — https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
+  "fetched_at": "2026-12-21T18:07:13+00:00",
+  "watermark": "2026-12-21T17:44:42",
+  "resume_url": null,
+  "window_end": null,
+  "scanned_last_run": 20439,
+  "count": 6,
+  "notices": [
+    {
+      "id": "FTS-119734-2026",
+      "title": "715854517 - AUV In Service Support - TN",
+      "buyer": "Ministry of Defence",
+      "countries": [
+        "GBR"
+      ],
+      "published": "2026-12-17",
+      "deadline": null,
+      "kind_code": "award",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [],
+      "sector": "defence",
+      "matched_by": "texte (Find a Tender)",
+      "url": "https://www.find-tender.service.gov.uk/Notice/119734-2026",
+      "source": "Find a Tender (UK)"
+    },
+    {
+      "id": "FTS-118222-2026",
+      "title": "CEFAS26-113 Collaboration Agreement for trialling and use of a micro-AUV on Cefas vessel surveys",
+      "buyer": "Centre for Environment, Fisheries and Aquaculture Science",
+      "countries": [
+        "GBR"
+      ],
+      "published": "2026-12-14",
+      "deadline": null,
+      "kind_code": "award",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [],
+      "sector": "civil",
+      "matched_by": "texte (Find a Tender)",
+      "url": "https://www.find-tender.service.gov.uk/Notice/118222-2026",
+      "source": "Find a Tender (UK)"
+    },
+    {
+      "id": "FTS-111427-2026",
+      "title": "MHC Block 2 Procurement of Unmanned Underwater Vehicles (UUVs), Associated Equipment and Support",
+      "buyer": "Defence Equipment and Support",
+      "countries": [
+        "GBR"
+      ],
+      "published": "2026-11-25",
+      "deadline": null,
+      "kind_code": "award",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [],
+      "sector": "defence",
+      "matched_by": "texte (Find a Tender)",
+      "url": "https://www.find-tender.service.gov.uk/Notice/111427-2026",
+      "source": "Find a Tender (UK)"
+    },
+    {
+      "id": "FTS-109340-2026",
+      "title": "MHC Block 2 Procurement of Unmanned Underwater Vehicles (UUVs), Associated Equipment and Support",
+      "buyer": "Defence Equipment and Support",
+      "countries": [
+        "GBR"
+      ],
+      "published": "2026-11-18",
+      "deadline": null,
+      "kind_code": "awardUpdate",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [],
+      "sector": "defence",
+      "matched_by": "texte (Find a Tender)",
+      "url": "https://www.find-tender.service.gov.uk/Notice/109340-2026",
+      "source": "Find a Tender (UK)"
+    },
+    {
+      "id": "FTS-107786-2026",
+      "title": "MHC Block 2 Procurement of Unmanned Underwater Vehicles (UUVs), Associated Equipment and Support",
+      "buyer": "Defence Equipment and Support",
+      "countries": [
+        "GBR"
+      ],
+      "published": "2026-11-12",
+      "deadline": null,
+      "kind_code": "awardUpdate",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [],
+      "sector": "defence",
+      "matched_by": "texte (Find a Tender)",
+      "url": "https://www.find-tender.service.gov.uk/Notice/107786-2026",
+      "source": "Find a Tender (UK)"
+    },
+    {
+      "id": "FTS-104308-2026",
+      "title": "MHC Block 2 Procurement of Unmanned Underwater Vehicles (UUVs), Associated Equipment and Support",
+      "buyer": "Defence Equipment and Support",
+      "countries": [
+        "GBR"
+      ],
+      "published": "2026-11-03",
+      "deadline": null,
+      "kind_code": "award",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [],
+      "sector": "defence",
+      "matched_by": "texte (Find a Tender)",
+      "url": "https://www.find-tender.service.gov.uk/Notice/104308-2026",
+      "source": "Find a Tender (UK)"
+    }
+  ]
+}
