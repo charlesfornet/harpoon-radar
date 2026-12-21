@@ -53,6 +53,24 @@ def normalise_company(name: str) -> str:
     return " ".join(tokens)
 
 
+def group_procedures(items: list[dict]) -> list[dict]:
+    """One procedure publishes several notices (pre-information, tender, award, corrigendum).
+    Keep one line per procedure: its latest notice, with the earlier ones as history."""
+    grouped: dict[tuple, dict] = {}
+    for item in sorted(items, key=lambda n: n["published"]):
+        key = (item["buyer"].lower()[:60], item["title"].lower()[:80])
+        prev = grouped.get(key)
+        if prev:
+            item = {**item}
+            item["history"] = prev.get("history", []) + [{"date": prev["published"], "kind": prev["kind"], "url": prev["url"]}]
+            item["deadline"] = item.get("deadline") or prev.get("deadline")
+            item["winners"] = item.get("winners") or prev.get("winners") or []
+            if item.get("value_eur") is None:
+                item["value"], item["currency"], item["value_eur"] = prev.get("value"), prev.get("currency"), prev.get("value_eur")
+        grouped[key] = item
+    return sorted(grouped.values(), key=lambda n: n["published"], reverse=True)
+
+
 def main() -> None:
     navies = load_yaml("navies.yaml")
     competitors = load_yaml("competitors.yaml")
@@ -64,7 +82,7 @@ def main() -> None:
     edf = read_json(GENERATED / "edf.json", {"topics": []})
     budgets = read_json(GENERATED / "budgets.json", {"countries": {}})
 
-    notices = sorted(ted["notices"] + fts["notices"], key=lambda n: n["published"], reverse=True)
+    notices = group_procedures(ted["notices"] + fts["notices"])
     year_ago = (date.today() - timedelta(days=365)).isoformat()
 
     for navy in navies:

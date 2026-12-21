@@ -20,6 +20,7 @@ API = "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages"
 OUT = GENERATED / "fts.json"
 FIRST_RUN_DAYS = 60
 MAX_PAGES = 1500
+MAX_SECONDS = 30 * 60  # stop cleanly before the CI step timeout; the next run resumes
 PAUSE_S = 2.0  # be polite: the API rate-limits bursts
 
 KEYWORDS = re.compile(
@@ -59,6 +60,14 @@ def normalise(rel: dict) -> dict | None:
     if value is not None and value <= 1:
         value = None
     tags = rel.get("tag") or []
+    winners: list[str] = []
+    for award in rel.get("awards") or []:
+        for supplier in award.get("suppliers") or []:
+            if supplier.get("name") and supplier["name"] not in winners:
+                winners.append(supplier["name"])
+        if value is None and (award.get("value") or {}).get("amount"):
+            value = award["value"]["amount"]
+            currency = award["value"].get("currency") or currency
     # release ids look like "065740-2025" or "065740-2025-1": the notice page uses the first two parts
     notice_id = "-".join((rel.get("id") or "").split("-")[:2])
     return {
@@ -75,6 +84,7 @@ def normalise(rel: dict) -> dict | None:
         "value_eur": round(value * GBP_TO_EUR) if value is not None and currency == "GBP" else value,
         "cpv": sorted(codes),
         "sector": "defence" if DEFENCE.search(buyer) else "civil",
+        "winners": winners[:6],
         "matched_by": "CPV 35512400 (drones sous-marins)" if "35512400" in codes else "texte (Find a Tender)",
         "url": f"https://www.find-tender.service.gov.uk/Notice/{notice_id}",
         "source": "Find a Tender (UK)",
@@ -94,7 +104,8 @@ def main() -> None:
     else:
         url, params = API, {"updatedFrom": start, "limit": 100}
     pages = scanned = 0
-    while url and pages < MAX_PAGES:
+    t0 = time.monotonic()
+    while url and pages < MAX_PAGES and time.monotonic() - t0 < MAX_SECONDS:
         try:
             data = request_with_retry("GET", url, params=params).json()
         except RuntimeError as exc:

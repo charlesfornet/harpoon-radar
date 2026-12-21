@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:07:19+00:00",
+  "generated_at": "2026-12-21T23:13:14+00:00",
   "weights": {
     "threat": 25,
     "budget": 20,
@@ -19,7 +19,7 @@
       "accessibility": 4,
       "headline": "Un budget qui a plus que doublé en cinq ans, et une marine qui achète à l'étranger.",
       "why": "Les chasseurs de mines Kormoran II n°4 à 6 entrent en service en 2026-2027, équipés de HUGIN (Kongsberg, plus de 10 M€), de KATFISH (Kraken) et de Gavia (Teledyne). La Pologne a choisi trois sous-marins A26 de Saab en 2026. Sa dépense militaire a plus que doublé en cinq ans et dépasse 4 % du PIB. Elle achète volontiers hors de son industrie nationale et peut mobiliser les prêts européens SAFE.\n",
-      "angle": "Cible prioritaire. Proposer un engin souverain européen, sans ITAR, en complément des flottes existantes.",
+      "angle": "Proposer un engin souverain européen, sans ITAR, en complément des flottes Kongsberg et Teledyne déjà en service.",
       "sources": [
         {
           "label": "Defensa.com : HUGIN pour les Kormoran II",
@@ -306,7 +306,7 @@
       "programmes": 5,
       "accessibility": 3,
       "headline": "Atlantic Bastion achète du service, pas seulement des engins.",
-      "why": "Atlantic Bastion vise un réseau de surveillance anti-sous-marine en Atlantique Nord. Son premier volet, Atlantic Net (accord-cadre jusqu'à 90 M£), a été confié en novembre 2026 à Ocean Infinity, choisi parmi 26 propositions, sur un modèle où l'industriel possède et opère les moyens. BAE Systems, Anduril et Helsing sont aussi partenaires du programme. Un second lot réunit les candidats non retenus dont l'offre intéresse la Royal Navy. Marché très ouvert aux nouveaux entrants, mais avec une forte préférence pour une présence industrielle au Royaume-Uni.\n",
+      "why": "Atlantic Bastion vise un réseau de surveillance anti-sous-marine en Atlantique Nord. Son premier volet, Atlantic Net (accord-cadre jusqu'à 90 M£), a été confié en novembre 2026 à Ocean Infinity, choisi parmi 26 propositions, sur un modèle où l'industriel possède et opère les moyens. BAE Systems, Anduril et Helsing sont aussi partenaires du programme. Un second lot réunit les candidats non retenus dont l'offre intéresse la Royal Navy. En novembre 2026, le ministère a aussi attribué à l'américain HII le lot 2 de la chasse aux mines (huit systèmes avec drones sous-marins, environ 303 M£). Marché très ouvert aux nouveaux entrants, mais avec une forte préférence pour une présence industrielle au Royaume-Uni.\n",
       "angle": "Devenir fournisseur d'engins d'Ocean Infinity ou entrer dans le vivier de fournisseurs du lot 2.",
       "sources": [
         {
@@ -320,6 +320,10 @@
         {
           "label": "Find a Tender : lot 2, vivier de fournisseurs Atlantic Net",
           "url": "https://www.find-tender.service.gov.uk/Notice/065740-2025"
+        },
+        {
+          "label": "Find a Tender : MHC Block 2 attribué à HII",
+          "url": "https://www.find-tender.service.gov.uk/Notice/111427-2026"
         },
         {
           "label": "Janes : Helsing produit le SG-1 à Plymouth",
@@ -355,8 +359,8 @@
         }
       },
       "market_signal": {
-        "bonus": 0.5,
-        "defence_notices_12m": 5
+        "bonus": 0.25,
+        "defence_notices_12m": 2
       },
       "total": 79.2,
       "rank": 5
@@ -933,14 +937,13 @@
       "country": "Norvège",
       "position": "direct",
       "type": "Groupe coté",
-      "products": "HUGIN (Superior, Endurance, Edge), REMUS, MUNIN",
+      "products": "HUGIN (Superior, Endurance, Edge), MUNIN",
       "where": "Norvège, Pologne (Kormoran II), États-Unis (DIU), une douzaine de marines",
       "signal": "Contrats AUV 2026 portés à 1,7 Md NOK, dont une extension de 54 M$ de l'agence américaine DIU en octobre 2026. Production HUGIN lancée aux États-Unis.\n",
       "takeaway": "La référence haut de gamme. Un nouvel entrant ne gagne pas sur la performance unitaire mais sur le prix, la cadence et la souveraineté.\n",
       "keywords": [
         "kongsberg",
-        "hugin",
-        "remus"
+        "hugin"
       ],
       "sources": [
         {
@@ -953,6 +956,16 @@
         }
       ],
       "detected_wins": [
+        {
+          "title": "715854517 - AUV In Service Support - TN",
+          "countries": [
+            "GBR"
+          ],
+          "published": "2026-12-17",
+          "url": "https://www.find-tender.service.gov.uk/Notice/119734-2026",
+          "value_eur": 4867200,
+          "sector": "defence"
+        },
         {
           "title": "Autonomous Underwater Vehicle (AUV)",
           "countries": [
@@ -1070,6 +1083,39 @@
           "published": "2025-02-13",
           "url": "https://ted.europa.eu/en/notice/-/detail/98401-2025",
           "value_eur": 16720000,
+          "sector": "defence"
+        }
+      ]
+    },
+    {
+      "name": "HII Unmanned Systems",
+      "country": "États-Unis",
+      "position": "direct",
+      "type": "Filiale d'un groupe coté",
+      "products": "REMUS (100, 300, 620)",
+      "where": "Royaume-Uni (chasse aux mines), États-Unis, nombreuses marines de l'OTAN",
+      "signal": "Le ministère britannique de la Défense lui a attribué en novembre 2026 le lot 2 du programme de chasse aux mines (MHC Block 2) : huit systèmes avec drones sous-marins, moyens de mise à l'eau et soutien, pour environ 303 M£. Contrat repéré automatiquement par le radar.\n",
+      "takeaway": "Le plus gros contrat du fil est allé à un fournisseur américain. Pour un européen, l'argument ne sera pas « il n'existe rien d'autre » mais le prix, la cadence et l'absence d'ITAR.\n",
+      "keywords": [
+        "hii",
+        "remus",
+        "huntington"
+      ],
+      "sources": [
+        {
+          "label": "Find a Tender : MHC Block 2, attribution",
+          "url": "https://www.find-tender.service.gov.uk/Notice/111427-2026"
+        }
+      ],
+      "detected_wins": [
+        {
+          "title": "MHC Block 2 Procurement of Unmanned Underwater Vehicles (UUVs), Associated Equipment and Support",
+          "countries": [
+            "GBR"
+          ],
+          "published": "2026-11-25",
+          "url": "https://www.find-tender.service.gov.uk/Notice/111427-2026",
+          "value_eur": 354510000,
           "sector": "defence"
         }
       ]
@@ -1384,11 +1430,14 @@
       "deadline": null,
       "kind_code": "award",
       "kind": "Marché attribué",
-      "value": null,
-      "currency": null,
-      "value_eur": null,
+      "value": 4160000,
+      "currency": "GBP",
+      "value_eur": 4867200,
       "cpv": [],
       "sector": "defence",
+      "winners": [
+        "KONGSBERG DISCOVERY AS"
+      ],
       "matched_by": "texte (Find a Tender)",
       "url": "https://www.find-tender.service.gov.uk/Notice/119734-2026",
       "source": "Find a Tender (UK)"
@@ -1409,6 +1458,9 @@
       "value_eur": null,
       "cpv": [],
       "sector": "civil",
+      "winners": [
+        "University of Southampton"
+      ],
       "matched_by": "texte (Find a Tender)",
       "url": "https://www.find-tender.service.gov.uk/Notice/118222-2026",
       "source": "Find a Tender (UK)"
@@ -1563,14 +1615,34 @@
       "deadline": null,
       "kind_code": "award",
       "kind": "Marché attribué",
-      "value": null,
-      "currency": null,
-      "value_eur": null,
+      "value": 303000000,
+      "currency": "GBP",
+      "value_eur": 354510000,
       "cpv": [],
       "sector": "defence",
+      "winners": [
+        "HII UNMANNED SYSTEMS, INC"
+      ],
       "matched_by": "texte (Find a Tender)",
       "url": "https://www.find-tender.service.gov.uk/Notice/111427-2026",
-      "source": "Find a Tender (UK)"
+      "source": "Find a Tender (UK)",
+      "history": [
+        {
+          "date": "2026-11-03",
+          "kind": "Marché attribué",
+          "url": "https://www.find-tender.service.gov.uk/Notice/104308-2026"
+        },
+        {
+          "date": "2026-11-12",
+          "kind": "Marché attribué",
+          "url": "https://www.find-tender.service.gov.uk/Notice/107786-2026"
+        },
+        {
+          "date": "2026-11-18",
+          "kind": "Marché attribué",
+          "url": "https://www.find-tender.service.gov.uk/Notice/109340-2026"
+        }
+      ]
     },
     {
       "id": "800540-2026",
@@ -1605,46 +1677,6 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/744423-2026"
         }
       ]
-    },
-    {
-      "id": "FTS-109340-2026",
-      "title": "MHC Block 2 Procurement of Unmanned Underwater Vehicles (UUVs), Associated Equipment and Support",
-      "buyer": "Defence Equipment and Support",
-      "countries": [
-        "GBR"
-      ],
-      "published": "2026-11-18",
-      "deadline": null,
-      "kind_code": "awardUpdate",
-      "kind": "Marché attribué",
-      "value": null,
-      "currency": null,
-      "value_eur": null,
-      "cpv": [],
-      "sector": "defence",
-      "matched_by": "texte (Find a Tender)",
-      "url": "https://www.find-tender.service.gov.uk/Notice/109340-2026",
-      "source": "Find a Tender (UK)"
-    },
-    {
-      "id": "FTS-107786-2026",
-      "title": "MHC Block 2 Procurement of Unmanned Underwater Vehicles (UUVs), Associated Equipment and Support",
-      "buyer": "Defence Equipment and Support",
-      "countries": [
-        "GBR"
-      ],
-      "published": "2026-11-12",
-      "deadline": null,
-      "kind_code": "awardUpdate",
-      "kind": "Marché attribué",
-      "value": null,
-      "currency": null,
-      "value_eur": null,
-      "cpv": [],
-      "sector": "defence",
-      "matched_by": "texte (Find a Tender)",
-      "url": "https://www.find-tender.service.gov.uk/Notice/107786-2026",
-      "source": "Find a Tender (UK)"
     },
     {
       "id": "784643-2026",
@@ -1728,26 +1760,6 @@
           "url": "https://ted.europa.eu/en/notice/-/detail/56903-2026"
         }
       ]
-    },
-    {
-      "id": "FTS-104308-2026",
-      "title": "MHC Block 2 Procurement of Unmanned Underwater Vehicles (UUVs), Associated Equipment and Support",
-      "buyer": "Defence Equipment and Support",
-      "countries": [
-        "GBR"
-      ],
-      "published": "2026-11-03",
-      "deadline": null,
-      "kind_code": "award",
-      "kind": "Marché attribué",
-      "value": null,
-      "currency": null,
-      "value_eur": null,
-      "cpv": [],
-      "sector": "defence",
-      "matched_by": "texte (Find a Tender)",
-      "url": "https://www.find-tender.service.gov.uk/Notice/104308-2026",
-      "source": "Find a Tender (UK)"
     },
     {
       "id": "734698-2026",
@@ -4148,6 +4160,14 @@
       "value_eur": 928278
     },
     {
+      "name": "HII UNMANNED SYSTEMS, INC",
+      "count": 1,
+      "countries": [
+        "GBR"
+      ],
+      "value_eur": 354510000
+    },
+    {
       "name": "THALES DMS France SAS",
       "count": 1,
       "countries": [
@@ -4178,6 +4198,14 @@
         "NLD"
       ],
       "value_eur": 26400000
+    },
+    {
+      "name": "KONGSBERG DISCOVERY AS",
+      "count": 1,
+      "countries": [
+        "GBR"
+      ],
+      "value_eur": 4867200
     },
     {
       "name": "Precision Technic Defence",
@@ -4247,7 +4275,7 @@
     }
   },
   "kpis": {
-    "defence_notices": 36,
+    "defence_notices": 33,
     "open_defence_notices": 0,
     "open_edf": 1,
     "countries_buying": 12

@@ -46,13 +46,16 @@
     premier volet, Atlantic Net (accord-cadre jusqu'à 90 M£), a été confié en novembre 2026 à
     Ocean Infinity, choisi parmi 26 propositions, sur un modèle où l'industriel possède et
     opère les moyens. BAE Systems, Anduril et Helsing sont aussi partenaires du programme. Un
-    second lot réunit les candidats non retenus dont l'offre intéresse la Royal Navy. Marché très ouvert aux nouveaux entrants, mais avec une forte préférence pour une
+    second lot réunit les candidats non retenus dont l'offre intéresse la Royal Navy.
+    En novembre 2026, le ministère a aussi attribué à l'américain HII le lot 2 de la chasse aux
+    mines (huit systèmes avec drones sous-marins, environ 303 M£). Marché très ouvert aux nouveaux entrants, mais avec une forte préférence pour une
     présence industrielle au Royaume-Uni.
   angle: "Devenir fournisseur d'engins d'Ocean Infinity ou entrer dans le vivier de fournisseurs du lot 2."
   sources:
     - {label: "Upstream : Ocean Infinity remporte Atlantic Net (90 M£)", url: "https://www.upstreamonline.com/energy-security/ocean-infinity-wins-90-million-deal-to-protect-uk-subsea-infrastructure/2-1-2071960"}
     - {label: "Riviera : partenaires d'Atlantic Bastion", url: "https://www.rivieramm.com/news-content-hub/royal-navy-secures-technology-partner-for-atlantic-anti-submarine-defence-90533"}
     - {label: "Find a Tender : lot 2, vivier de fournisseurs Atlantic Net", url: "https://www.find-tender.service.gov.uk/Notice/065740-2025"}
+    - {label: "Find a Tender : MHC Block 2 attribué à HII", url: "https://www.find-tender.service.gov.uk/Notice/111427-2026"}
     - {label: "Janes : Helsing produit le SG-1 à Plymouth", url: "https://www.janes.com/defence-intelligence-insights/defence-news/c4isr/helsing-to-produce-sg-1-fathom-underwater-glider-at-uk-resilience-factory"}
 
 - code: DEU
@@ -91,7 +94,7 @@
     choisi trois sous-marins A26 de Saab en 2026. Sa dépense militaire a plus que doublé en cinq
     ans et dépasse 4 % du PIB. Elle achète volontiers hors de son industrie nationale et peut
     mobiliser les prêts européens SAFE.
-  angle: "Cible prioritaire. Proposer un engin souverain européen, sans ITAR, en complément des flottes existantes."
+  angle: "Proposer un engin souverain européen, sans ITAR, en complément des flottes Kongsberg et Teledyne déjà en service."
   sources:
     - {label: "Defensa.com : HUGIN pour les Kormoran II", url: "https://www.defensa.com/defensa-naval/kongsberg-suministrara-vehiculos-submarinos-no-tripulados-nuevos"}
     - {label: "Kraken Robotics : KATFISH pour la marine polonaise", url: "https://www.bnnbloomberg.ca/press-releases/2026/03/17/kraken-robotics-announces-24-million-in-defence-orders/"}

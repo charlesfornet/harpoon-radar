@@ -59,6 +59,7 @@ jobs:
           git config user.email "harpoon-radar-bot@users.noreply.github.com"
           git add data/generated site/data.json
           git diff --cached --quiet || git commit -m "Données du $(date -u +%Y-%m-%d)"
+          git pull --rebase -X theirs origin main
           git push
 
       - uses: actions/configure-pages@v5

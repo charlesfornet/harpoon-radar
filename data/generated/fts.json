@@ -18,11 +18,14 @@
       "deadline": null,
       "kind_code": "award",
       "kind": "Marché attribué",
-      "value": null,
-      "currency": null,
-      "value_eur": null,
+      "value": 4160000,
+      "currency": "GBP",
+      "value_eur": 4867200,
       "cpv": [],
       "sector": "defence",
+      "winners": [
+        "KONGSBERG DISCOVERY AS"
+      ],
       "matched_by": "texte (Find a Tender)",
       "url": "https://www.find-tender.service.gov.uk/Notice/119734-2026",
       "source": "Find a Tender (UK)"
@@ -43,6 +46,9 @@
       "value_eur": null,
       "cpv": [],
       "sector": "civil",
+      "winners": [
+        "University of Southampton"
+      ],
       "matched_by": "texte (Find a Tender)",
       "url": "https://www.find-tender.service.gov.uk/Notice/118222-2026",
       "source": "Find a Tender (UK)"
@@ -63,6 +69,9 @@
       "value_eur": null,
       "cpv": [],
       "sector": "defence",
+      "winners": [
+        "HII UNMANNED SYSTEMS, INC"
+      ],
       "matched_by": "texte (Find a Tender)",
       "url": "https://www.find-tender.service.gov.uk/Notice/111427-2026",
       "source": "Find a Tender (UK)"
@@ -78,11 +87,14 @@
       "deadline": null,
       "kind_code": "awardUpdate",
       "kind": "Marché attribué",
-      "value": null,
-      "currency": null,
-      "value_eur": null,
+      "value": 303000000,
+      "currency": "GBP",
+      "value_eur": 354510000,
       "cpv": [],
       "sector": "defence",
+      "winners": [
+        "HII UNMANNED SYSTEMS, INC"
+      ],
       "matched_by": "texte (Find a Tender)",
       "url": "https://www.find-tender.service.gov.uk/Notice/109340-2026",
       "source": "Find a Tender (UK)"
@@ -98,11 +110,14 @@
       "deadline": null,
       "kind_code": "awardUpdate",
       "kind": "Marché attribué",
-      "value": null,
-      "currency": null,
-      "value_eur": null,
+      "value": 303000000,
+      "currency": "GBP",
+      "value_eur": 354510000,
       "cpv": [],
       "sector": "defence",
+      "winners": [
+        "HII UNMANNED SYSTEMS, INC"
+      ],
       "matched_by": "texte (Find a Tender)",
       "url": "https://www.find-tender.service.gov.uk/Notice/107786-2026",
       "source": "Find a Tender (UK)"
@@ -118,11 +133,14 @@
       "deadline": null,
       "kind_code": "award",
       "kind": "Marché attribué",
-      "value": null,
-      "currency": null,
-      "value_eur": null,
+      "value": 303000000,
+      "currency": "GBP",
+      "value_eur": 354510000,
       "cpv": [],
       "sector": "defence",
+      "winners": [
+        "HII UNMANNED SYSTEMS, INC"
+      ],
       "matched_by": "texte (Find a Tender)",
       "url": "https://www.find-tender.service.gov.uk/Notice/104308-2026",
       "source": "Find a Tender (UK)"

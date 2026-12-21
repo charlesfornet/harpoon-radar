@@ -29,6 +29,7 @@ def request_with_retry(method: str, url: str, retries: int = 5, **kwargs) -> req
             resp = SESSION.request(method, url, timeout=60, **kwargs)
             if resp.status_code == 429:
                 wait = resp.headers.get("Retry-After")
+                print(f"    429 from {url[:60]}… waiting {wait or 10 * (attempt + 1)}s", flush=True)
                 time.sleep(min(int(wait), 120) if wait and wait.isdigit() else 10 * (attempt + 1))
                 raise requests.HTTPError("HTTP 429")
             if resp.status_code in (500, 502, 503, 504):

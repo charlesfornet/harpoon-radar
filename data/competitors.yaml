@@ -25,7 +25,7 @@
   country: "Norvège"
   position: "direct"
   type: "Groupe coté"
-  products: "HUGIN (Superior, Endurance, Edge), REMUS, MUNIN"
+  products: "HUGIN (Superior, Endurance, Edge), MUNIN"
   where: "Norvège, Pologne (Kormoran II), États-Unis (DIU), une douzaine de marines"
   signal: >
     Contrats AUV 2026 portés à 1,7 Md NOK, dont une extension de 54 M$ de l'agence américaine
@@ -33,7 +33,7 @@
   takeaway: >
     La référence haut de gamme. Un nouvel entrant ne gagne pas sur la performance unitaire mais
     sur le prix, la cadence et la souveraineté.
-  keywords: ["kongsberg", "hugin", "remus"]
+  keywords: ["kongsberg", "hugin"]
   sources:
     - {label: "Baird Maritime : extension DIU de 54 M$", url: "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/kongsberg-autonomous-underwater-vehicle-contract"}
     - {label: "Defensa.com : HUGIN pour la Pologne", url: "https://www.defensa.com/defensa-naval/kongsberg-suministrara-vehiculos-submarinos-no-tripulados-nuevos"}
@@ -68,6 +68,23 @@
   sources:
     - {label: "Teledyne : commande FMV de mars 2026", url: "https://www.teledynemarine.com/swedish-defence-materiel-administration-fmv-places-follow-on-order"}
     - {label: "Roundtable : 18 pays utilisateurs", url: "https://roundtable.io/THEDEFENSE/europe/sweden-gavia-auv-order"}
+
+- name: "HII Unmanned Systems"
+  country: "États-Unis"
+  position: "direct"
+  type: "Filiale d'un groupe coté"
+  products: "REMUS (100, 300, 620)"
+  where: "Royaume-Uni (chasse aux mines), États-Unis, nombreuses marines de l'OTAN"
+  signal: >
+    Le ministère britannique de la Défense lui a attribué en novembre 2026 le lot 2 du programme
+    de chasse aux mines (MHC Block 2) : huit systèmes avec drones sous-marins, moyens de mise à
+    l'eau et soutien, pour environ 303 M£. Contrat repéré automatiquement par le radar.
+  takeaway: >
+    Le plus gros contrat du fil est allé à un fournisseur américain. Pour un européen, l'argument
+    ne sera pas « il n'existe rien d'autre » mais le prix, la cadence et l'absence d'ITAR.
+  keywords: ["hii", "remus", "huntington"]
+  sources:
+    - {label: "Find a Tender : MHC Block 2, attribution", url: "https://www.find-tender.service.gov.uk/Notice/111427-2026"}
 
 - name: "Euroatlas / EvoLogics (Greyshark)"
   country: "Allemagne"

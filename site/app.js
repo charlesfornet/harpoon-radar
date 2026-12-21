@@ -64,7 +64,7 @@ function buildWeights() {
       <small id="h-${c.key}">${c.hint}</small>
     </div>`).join("");
   CRITERIA.forEach((c) => {
-    $(`#w-${c.key}`).addEventListener("input", (e) => { weights[c.key] = Number(e.target.value); renderRanking(true); });
+    $(`#w-${c.key}`).addEventListener("input", (e) => { weights[c.key] = Number(e.target.value); renderRanking(true); renderActions(); });
   });
   $("#reset-weights").addEventListener("click", () => {
     weights = { ...defaultWeights };
@@ -198,6 +198,27 @@ function renderKpis() {
   $("#kpis").innerHTML = items.map(([n, l]) => `<div class="kpi"><strong>${n}</strong><span>${l}</span></div>`).join("");
 }
 
+/* ---------- This week: three actions derived from the data ---------- */
+function renderActions() {
+  const today = new Date().toISOString().slice(0, 10);
+  const out = [];
+  const openTenders = DATA.notices.filter((n) => n.sector === "defence" && n.deadline && n.deadline >= today)
+    .sort((a, b) => a.deadline.localeCompare(b.deadline));
+  if (openTenders.length) {
+    const n = openTenders[0];
+    out.push(`<p>Répondre ou se positionner : <a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(tidyTitle(n.title))}</a>.</p><small>${esc(n.buyer)}, ${n.countries.map(country).join(", ")}. Réponse avant le ${fmtDate(n.deadline)}.</small>`);
+  } else {
+    const recent = DATA.notices.filter((n) => n.sector === "defence")[0];
+    if (recent) out.push(`<p>Aucun appel militaire ouvert dans le fil. Dernier avis : <a href="${esc(recent.url)}" target="_blank" rel="noopener">${esc(tidyTitle(recent.title))}</a>.</p><small>${esc(recent.buyer)}, ${fmtDate(recent.published)}. Identifier l'attributaire et le prochain besoin.</small>`);
+  }
+  const edf = DATA.edf.filter((t) => t.status === "Ouvert").sort((a, b) => (a.deadline || "").localeCompare(b.deadline || ""))[0];
+  if (edf) out.push(`<p>Chercher un consortium pour <a href="${esc(edf.url)}" target="_blank" rel="noopener">${esc(edf.title)}</a>.</p><small>${esc(edf.id)}, ouvert jusqu'au ${fmtDate(edf.deadline)}.</small>`);
+  const w = normalisedWeights();
+  const top = DATA.navies.filter((n) => n.ranked !== false).map((n) => ({ n, t: scoreNavy(n, w).total })).sort((a, b) => b.t - a.t)[0];
+  if (top) out.push(`<p>Avancer sur le compte prioritaire, ${esc(top.n.name)}. ${esc(top.n.angle)}</p><small>Premier du classement avec ${Math.round(top.t)} points.</small>`);
+  $("#actions").innerHTML = out.map((h) => `<li>${h}</li>`).join("");
+}
+
 /* ---------- Feed ---------- */
 function renderFeed() {
   const onlyDefence = $("#f-defence").checked;
@@ -316,6 +337,7 @@ async function init() {
   wireRanking();
   renderRanking(false);
   renderKpis();
+  renderActions();
   wireFeed();
   renderEdf();
   renderCompetitors();
