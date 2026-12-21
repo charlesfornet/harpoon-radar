@@ -1,10 +1,10 @@
 {
   "source": "Find a Tender OCDS API — https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
-  "fetched_at": "2026-12-21T23:14:26+00:00",
-  "watermark": "2026-12-21T23:14:22",
+  "fetched_at": "2026-12-21T23:34:49+00:00",
+  "watermark": "2026-12-21T23:34:46",
   "resume_url": null,
   "window_end": null,
-  "scanned_last_run": 20,
+  "scanned_last_run": 2,
   "count": 6,
   "notices": [
     {
