@@ -22,6 +22,7 @@ pipeline/build.py          notation + fusion -> site/data.json
 pipeline/check.py          contrôles qualité (bloque le déploiement si les données sont cassées)
 data/*.yaml                notes d'analyste, concurrents, vecteurs de financement, page « Le poste »
 site/                      site statique (HTML, CSS, JavaScript sans dépendance)
+tools/make_map.mjs         génère une fois le fond de carte (site/map.json) à partir de Natural Earth
 ```
 
 Une GitHub Action tourne chaque lundi : elle collecte, recalcule, enregistre les données et redéploie le site. Une source en panne n'empêche pas les autres de se mettre à jour.
