@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harpoon Radar : où vendre un drone sous-marin européen</title>
+<meta name="description" content="Quinze marines notées sur leur besoin, leur budget, leurs programmes et leur accessibilité, avec les appels d'offres européens et britanniques mis à jour chaque semaine.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#classement">Aller au classement</a>
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="#">Harpoon Radar</a>
+    <nav aria-label="Sections">
+      <a href="#classement">Classement</a>
+      <a href="#opportunites">Opportunités</a>
+      <a href="#concurrents">Concurrents</a>
+      <a href="#argent">Financements</a>
+      <a href="#poste">Le poste</a>
+      <a href="#methode">Méthode</a>
+    </nav>
+    <p class="updated" id="updated">Chargement des données…</p>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap" id="classement" aria-labelledby="h-hero">
+    <h1 id="h-hero">Où vendre le Harpoon en&nbsp;premier</h1>
+    <p class="lede">Quinze marines notées sur le besoin, le budget, les programmes en cours et la facilité d'accès pour une start-up française. Les budgets et les appels d'offres se mettent à jour seuls chaque lundi. Les poids ci-dessous sont les miens : changez-les et le classement se refait.</p>
+
+    <form class="weights" id="weights" aria-label="Poids des critères">
+      <fieldset>
+        <legend>Poids des critères (total ramené à 100)</legend>
+        <div class="weights-grid" id="weights-grid"></div>
+      </fieldset>
+      <button type="button" class="link-btn" id="reset-weights">Revenir à mes poids</button>
+    </form>
+
+    <div class="legend" id="legend" aria-hidden="true"></div>
+    <ol class="ranking" id="ranking" aria-live="polite"></ol>
+    <p class="note" id="unranked"></p>
+  </section>
+
+  <section class="band" aria-label="Chiffres clés">
+    <div class="wrap kpis" id="kpis"></div>
+  </section>
+
+  <section class="wrap section" id="opportunites" aria-labelledby="h-opp">
+    <h2 id="h-opp">Le fil des marchés</h2>
+    <p class="section-lede">Avis de marchés publics sur les drones sous-marins publiés en Europe (TED) et au Royaume-Uni (Find a Tender) depuis deux ans. Un acheteur militaire est repéré à son nom ; les avis d'une même procédure sont regroupés sur une ligne.</p>
+    <div class="filters" role="group" aria-label="Filtrer les avis">
+      <label class="toggle"><input type="checkbox" id="f-defence" checked> Acheteurs militaires seulement</label>
+      <label>Pays <select id="f-country"><option value="">Tous</option></select></label>
+      <label class="grow">Rechercher <input type="search" id="f-search" placeholder="AUV, ROV, mines, FMV…"></label>
+    </div>
+    <div class="table-wrap">
+      <table class="feed">
+        <thead><tr><th scope="col">Date</th><th scope="col">Pays</th><th scope="col">Objet et acheteur</th><th scope="col">Étape</th><th scope="col" class="num">Montant</th><th scope="col">Attributaire</th></tr></thead>
+        <tbody id="feed-body"></tbody>
+      </table>
+    </div>
+    <p class="note" id="feed-count"></p>
+
+    <h3>Fonds européen de la défense et EDIP</h3>
+    <p class="section-lede">Sujets navals et sous-marins, collectés sur le portail Funding &amp; Tenders. Le montant indiqué est celui de l'appel entier, partagé entre ses sujets.</p>
+    <ul class="edf" id="edf"></ul>
+  </section>
+
+  <section class="wrap section" id="concurrents" aria-labelledby="h-comp">
+    <h2 id="h-comp">Qui gagne déjà</h2>
+    <p class="section-lede">À gauche, les attributaires réels des marchés militaires du fil, calculés à partir des avis. À droite, les concurrents que je surveille et ce que leurs succès apprennent.</p>
+    <div class="comp-layout">
+      <div>
+        <h3>Attributaires des marchés militaires</h3>
+        <table class="winners"><thead><tr><th scope="col">Entreprise</th><th scope="col" class="num">Marchés</th><th scope="col">Pays</th></tr></thead><tbody id="winners"></tbody></table>
+      </div>
+      <div id="competitors"></div>
+    </div>
+  </section>
+
+  <section class="wrap section" id="argent" aria-labelledby="h-money">
+    <h2 id="h-money">Par où passe l'argent</h2>
+    <p class="section-lede">Un bon produit ne suffit pas : il faut savoir par quel contrat et quel financement la commande arrive. Les six vecteurs que je suivrais en priorité.</p>
+    <dl class="watch" id="watchlist"></dl>
+  </section>
+
+  <section class="poste" id="poste" aria-labelledby="h-poste">
+    <div class="wrap section">
+      <h2 id="h-poste">Le poste</h2>
+      <p class="poste-intro" id="poste-intro"></p>
+      <div class="poste-grid">
+        <div>
+          <h3>Ce que mes appels m'ont appris</h3>
+          <div id="calls"></div>
+        </div>
+        <div>
+          <h3 id="role-title"></h3>
+          <p id="role-summary"></p>
+          <ul class="missions" id="missions"></ul>
+        </div>
+      </div>
+      <h3>Mes 90 premiers jours</h3>
+      <ol class="plan" id="plan"></ol>
+      <h3>Ce que j'apporte</h3>
+      <div class="me" id="me"></div>
+    </div>
+  </section>
+
+  <section class="wrap section" id="methode" aria-labelledby="h-method">
+    <h2 id="h-method">Méthode et limites</h2>
+    <div class="method">
+      <div>
+        <h3>Comment le classement est calculé</h3>
+        <p>Chaque marine reçoit une note de 0 à 5 sur quatre critères. L'urgence, les programmes et l'accessibilité sont des notes d'analyste, justifiées et sourcées dans chaque fiche. Le budget est calculé chaque semaine à partir des données SIPRI : niveau de dépense (échelle logarithmique), croissance sur cinq ans et part du PIB. Les programmes reçoivent un bonus de 0,25 à 0,5 point quand la marine publie des marchés de drones sous-marins dans l'année. Le total est la moyenne pondérée ramenée sur 100.</p>
+        <h3>Sources collectées automatiquement</h3>
+        <ul class="sources" id="sources-status"></ul>
+      </div>
+      <div>
+        <h3>Ce que ce radar ne voit pas</h3>
+        <ul class="limits">
+          <li>La plupart des achats militaires sensibles échappent à la publicité européenne (marchés classifiés, achats d'État à État, procédures négociées). Le fil montre la partie visible du marché, pas tout le marché.</li>
+          <li>Les notes d'analyste sont mon jugement à partir de sources ouvertes. Elles sont faites pour être contestées, d'où les poids réglables.</li>
+          <li>Le budget SIPRI est la dépense militaire totale, pas le budget de la marine ni celui des drones.</li>
+          <li>Les montants en devises sont convertis en euros à un taux de référence arrondi ; le montant d'origine reste dans l'avis.</li>
+          <li>La Norvège publie aussi sur Doffin, la France sur le BOAMP, la Corée et le Japon sur leurs portails nationaux : ce sont les prochaines sources à brancher.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Construit par Charles Fornet à partir de données publiques. Code et données : <a href="https://github.com/charlesfornet/harpoon-radar">github.com/charlesfornet/harpoon-radar</a>.</p>
+  </div>
+</footer>
+<div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+<script src="app.js" defer></script>
+</body>
+</html>

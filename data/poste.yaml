@@ -1,0 +1,71 @@
+# Page « Le poste » : ce que j'ai appris et ce que je propose.
+# Dépôt public : aucun nom de personne. Les interlocuteurs sont décrits par leur rôle.
+# Une entrée avec draft: true n'est pas affichée sur le site.
+
+intro: >
+  On m'a demandé de revenir avec un projet précis. Plutôt qu'un mail, voici l'outil que je
+  ferais tourner chez Arsenals dès la première semaine, et ce que j'ai retenu des appels passés
+  avec des gens du secteur.
+
+calls:
+  - who: "Directeur commercial d'une start-up de défense (secteur naval et OTAN)"
+    learned:
+      - "Le produit ne suffit pas : il faut connaître les vecteurs contractuels (accords-cadres, achats groupés, financements européens) par lesquels l'argent arrive réellement."
+      - "Un programme n'existe que lorsque ses autorisations d'engagement sont votées : suivre les budgets, pas seulement les annonces."
+      - "Les alliances industrielles (grands maîtres d'œuvre, intégrateurs nationaux) ouvrent les portes que la start-up seule n'ouvre pas."
+      - "La souveraineté est un argument de vente à part entière en Europe, à condition de pouvoir la prouver composant par composant."
+      - "Savoir ce qu'on vient chercher dans ce secteur, et le dire clairement."
+    shaped: "La section « Par où passe l'argent » et le critère d'accessibilité de la notation."
+  - who: "Responsable des opérations d'une start-up française de drones"
+    learned: []
+    shaped: ""
+    draft: true
+  - who: "Interlocuteur n°3"
+    learned: []
+    shaped: ""
+    draft: true
+
+role:
+  title: "Business developer, marines européennes"
+  summary: >
+    Transformer l'intérêt pour le Harpoon en premières commandes, en commençant par les marines
+    où le besoin, le budget et la porte d'entrée sont réunis.
+  missions:
+    - "Tenir le radar à jour et en tirer chaque lundi les trois actions de la semaine."
+    - "Construire un plan de compte pour chacune des cinq marines prioritaires : décideurs, programmes, calendrier budgétaire, vecteur d'achat."
+    - "Répondre aux appels d'offres et aux dialogues marché publiés, et monter les dossiers d'expérimentation (TFX-Baltic, essais MUST, Marine nationale)."
+    - "Préparer et suivre les rendez-vous des fondateurs : notes, relances, comptes rendus."
+    - "Repérer les consortiums du Fonds européen de la défense et de l'EDIP où le Harpoon a sa place."
+
+plan:
+  - phase: "Jours 1 à 30"
+    title: "Apprendre et cartographier"
+    items:
+      - "Apprendre le produit avec l'équipe technique : ce que le Harpoon fait, ne fait pas, et à quel coût."
+      - "Valider ou corriger la notation du radar avec les fondateurs."
+      - "Rédiger les cinq plans de compte prioritaires."
+    output: "Un pipeline partagé, chaque compte avec un prochain pas daté."
+  - phase: "Jours 31 à 60"
+    title: "Ouvrir les portes"
+    items:
+      - "Obtenir au moins un rendez-vous qualifié par marine prioritaire."
+      - "Déposer une candidature à une campagne d'expérimentation."
+      - "Identifier un partenaire industriel par pays cible."
+    output: "Des rendez-vous tenus et une expérimentation en préparation."
+  - phase: "Jours 61 à 90"
+    title: "Convertir"
+    items:
+      - "Transformer une expérimentation ou un dialogue marché en proposition chiffrée."
+      - "Préparer le référencement sur un accord-cadre (NSPA ou national)."
+      - "Faire le point avec les fondateurs : ce qui marche, ce qu'on arrête."
+    output: "Une première proposition commerciale remise."
+
+me:
+  - title: "Je connais l'utilisateur"
+    text: "Saint-Cyr, arme du Génie, sous-lieutenant de réserve au 1er RHP. Je sais ce qu'un chef de section attend d'un matériel, et comment parler aux militaires."
+  - title: "J'ai déjà vendu en partant de zéro"
+    text: "Chez SetMeUp (Station F), bras droit du CEO : prospection à froid et tunnel de vente complet, jusqu'à la signature de partenariats."
+  - title: "Je sais lire un financement"
+    text: "M2 Corporate Finance à l'EDHEC et stage chez WE DO GOOD : modélisation de financements présentés en comité d'investissement. Utile pour SAFE, le FEDef et les dossiers des acheteurs."
+  - title: "Je construis mes outils"
+    text: "Ce radar en est la preuve : une collecte automatique, une notation transparente, mis à jour chaque semaine sans intervention."

@@ -1,0 +1,69 @@
+name: Mise à jour hebdomadaire
+
+on:
+  schedule:
+    - cron: "17 5 * * 1"   # chaque lundi à 05:17 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["data/*.yaml", "site/**", "pipeline/**", ".github/workflows/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: radar-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      # Each source runs on its own: if one portal is down, the others still refresh
+      # and the site keeps the last good file for the failing one.
+      - name: Appels d'offres UE (TED)
+        run: python pipeline/fetch_ted.py
+        continue-on-error: true
+      - name: Appels d'offres britanniques (Find a Tender)
+        run: python pipeline/fetch_fts.py
+        timeout-minutes: 40
+        continue-on-error: true
+      - name: Fonds européen de la défense
+        run: python pipeline/fetch_edf.py
+        continue-on-error: true
+      - name: Budgets SIPRI
+        run: python pipeline/fetch_budgets.py
+        continue-on-error: true
+
+      - name: Notation et données du site
+        run: python pipeline/build.py
+
+      - name: Contrôles qualité
+        run: python pipeline/check.py
+
+      - name: Enregistrer les données
+        run: |
+          git config user.name "harpoon-radar-bot"
+          git config user.email "harpoon-radar-bot@users.noreply.github.com"
+          git add data/generated site/data.json
+          git diff --cached --quiet || git commit -m "Données du $(date -u +%Y-%m-%d)"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,321 @@
+# Marines suivies par le radar.
+#
+# Trois critères sont notés à la main (0 à 5), avec une justification et des sources :
+#   threat         : urgence de la menace sous-marine (mines, sabotage, sous-marins adverses)
+#   programmes     : programmes drones sous-marins actifs ou annoncés
+#   accessibility  : facilité d'accès pour une start-up française (UE/OTAN, préférence nationale,
+#                    industriels déjà en place, financements européens mobilisables)
+# Le quatrième critère, budget, est calculé automatiquement chaque semaine à partir des
+# données SIPRI (niveau de dépense, croissance sur 5 ans, part du PIB).
+# Un bonus "signal marchés" (0 à 0,5) s'ajoute aux programmes selon les avis TED défense récents.
+
+- code: FRA
+  name: "France"
+  flag: "🇫🇷"
+  lat: 46.6
+  lon: 2.4
+  zone: "Atlantique / Méditerranée"
+  threat: 3
+  programmes: 5
+  accessibility: 4
+  headline: "Marché domestique, le plus structuré d'Europe sur la guerre des fonds marins."
+  why: >
+    La DGA a commandé le 21 juillet 2026 douze drones de surface et sous-marins supplémentaires
+    pour le programme de lutte anti-mines SLAM-F, en plus de huit drones sous-marins nouvelle
+    génération confiés à Thales et Exail. La France s'appuie sur une coopération avec le
+    Royaume-Uni pour les drones et avec la Belgique et les Pays-Bas pour les navires porteurs. Revers de la médaille : les grands programmes sont tenus par Exail,
+    Thales et Naval Group, donc l'entrée passe par l'expérimentation, la sous-traitance ou les
+    appels à projets de l'AID.
+  angle: "Prouver la capacité en France (expérimentations Marine, AID) pour en faire la référence à l'export."
+  sources:
+    - {label: "DGA : 12 drones SLAM-F supplémentaires (21 juillet 2026)", url: "https://www.defense.gouv.fr/dga/actualites/programme-slam-f-dga-commande-douze-drones-supplementaires"}
+    - {label: "Großwald : détail de la commande et 8 AUV nouvelle génération", url: "https://www.grosswald.org/france-dga-slam-f-twelve-additional-mine-warfare-drones-chartered-carriers-mmcm-exail-a27/"}
+
+- code: GBR
+  name: "Royaume-Uni"
+  flag: "🇬🇧"
+  lat: 54.0
+  lon: -2.5
+  zone: "Atlantique Nord / GIUK"
+  threat: 5
+  programmes: 5
+  accessibility: 3
+  headline: "Atlantic Bastion achète du service, pas seulement des engins."
+  why: >
+    Atlantic Bastion vise un réseau de surveillance anti-sous-marine en Atlantique Nord. Son
+    premier volet, Atlantic Net (accord-cadre jusqu'à 90 M£), a été confié en novembre 2026 à
+    Ocean Infinity, choisi parmi 26 propositions, sur un modèle où l'industriel possède et
+    opère les moyens. BAE Systems, Anduril et Helsing sont aussi partenaires du programme. Un
+    second lot réunit les candidats non retenus dont l'offre intéresse la Royal Navy. Marché très ouvert aux nouveaux entrants, mais avec une forte préférence pour une
+    présence industrielle au Royaume-Uni.
+  angle: "Devenir fournisseur d'engins d'Ocean Infinity ou entrer dans le vivier de fournisseurs du lot 2."
+  sources:
+    - {label: "Upstream : Ocean Infinity remporte Atlantic Net (90 M£)", url: "https://www.upstreamonline.com/energy-security/ocean-infinity-wins-90-million-deal-to-protect-uk-subsea-infrastructure/2-1-2071960"}
+    - {label: "Riviera : partenaires d'Atlantic Bastion", url: "https://www.rivieramm.com/news-content-hub/royal-navy-secures-technology-partner-for-atlantic-anti-submarine-defence-90533"}
+    - {label: "Find a Tender : lot 2, vivier de fournisseurs Atlantic Net", url: "https://www.find-tender.service.gov.uk/Notice/065740-2025"}
+    - {label: "Janes : Helsing produit le SG-1 à Plymouth", url: "https://www.janes.com/defence-intelligence-insights/defence-news/c4isr/helsing-to-produce-sg-1-fathom-underwater-glider-at-uk-resilience-factory"}
+
+- code: DEU
+  name: "Allemagne"
+  flag: "🇩🇪"
+  lat: 51.2
+  lon: 10.4
+  zone: "Baltique / mer du Nord"
+  threat: 4
+  programmes: 4
+  accessibility: 3
+  headline: "Le premier budget militaire d'Europe, mais des industriels déjà installés."
+  why: >
+    Le grand drone sous-marin BlueWhale (IAI / TKMS) a été livré le 25 février 2026 dans le
+    cadre du plan Kurs Marine 2035+, qui mise sur l'adoption rapide des systèmes sans équipage. La dépense militaire a
+    progressé d'environ 77 % en cinq ans selon le SIPRI, à plus de 100 Md$. TKMS, Atlas Elektronik et le BAAINBw
+    forment un écosystème fermé, mais l'urgence baltique pousse à l'achat rapide.
+  angle: "Passer par un partenariat avec un intégrateur allemand plutôt qu'en direct."
+  sources:
+    - {label: "Naval News : livraison du BlueWhale (février 2026)", url: "https://www.navalnews.com/naval-news/2026/02/iai-and-tkms-deliver-bluewhale-large-auv-to-german-navy/"}
+    - {label: "Army Recognition : BlueWhale et Kurs Marine 2035+", url: "https://armyrecognition.com/news/navy-news/2026/germanys-new-bluewhale-autonomous-underwater-vehicle-is-transforming-baltic-maritime-surveillance"}
+
+- code: POL
+  name: "Pologne"
+  flag: "🇵🇱"
+  lat: 52.1
+  lon: 19.4
+  zone: "Baltique"
+  threat: 5
+  programmes: 4
+  accessibility: 4
+  headline: "Un budget qui a plus que doublé en cinq ans, et une marine qui achète à l'étranger."
+  why: >
+    Les chasseurs de mines Kormoran II n°4 à 6 entrent en service en 2026-2027, équipés de
+    HUGIN (Kongsberg, plus de 10 M€), de KATFISH (Kraken) et de Gavia (Teledyne). La Pologne a
+    choisi trois sous-marins A26 de Saab en 2026. Sa dépense militaire a plus que doublé en cinq
+    ans et dépasse 4 % du PIB. Elle achète volontiers hors de son industrie nationale et peut
+    mobiliser les prêts européens SAFE.
+  angle: "Cible prioritaire. Proposer un engin souverain européen, sans ITAR, en complément des flottes existantes."
+  sources:
+    - {label: "Defensa.com : HUGIN pour les Kormoran II", url: "https://www.defensa.com/defensa-naval/kongsberg-suministrara-vehiculos-submarinos-no-tripulados-nuevos"}
+    - {label: "Kraken Robotics : KATFISH pour la marine polonaise", url: "https://www.bnnbloomberg.ca/press-releases/2026/03/17/kraken-robotics-announces-24-million-in-defence-orders/"}
+
+- code: NLD
+  name: "Pays-Bas"
+  flag: "🇳🇱"
+  lat: 52.1
+  lon: 5.3
+  zone: "Mer du Nord"
+  threat: 4
+  programmes: 4
+  accessibility: 5
+  headline: "La marine la plus ouverte aux start-ups, avec un vrai mode d'adoption rapide."
+  why: >
+    La Marine néerlandaise a signé un accord d'adoption rapide avec la start-up Lobster
+    Robotics (drone Scout) au sommet OTAN de La Haye, et teste ses drones aériens, de surface
+    et sous-marins ensemble lors des essais MUST 2026, pilotés par un logiciel de commandement
+    maison (IDUS). Les infrastructures de la mer du Nord (câbles, éoliennes, pipelines) créent
+    un besoin permanent de surveillance des fonds.
+  angle: "Proposer une expérimentation MUST / SeaSEC, sur le modèle de l'accord passé avec Lobster Robotics."
+  sources:
+    - {label: "Hydro International : Lobster Robotics et la Marine néerlandaise", url: "https://www.hydro-international.com/content/news/dutch-navy-adopts-auv-tech-from-lobster-robotics"}
+    - {label: "SWZ Maritime : essais MUST 2026", url: "https://swzmaritime.nl/news/2026/07/09/dutch-navy-trials-uncrewed-systems-in-the-north-sea/"}
+
+- code: ITA
+  name: "Italie"
+  flag: "🇮🇹"
+  lat: 41.9
+  lon: 12.6
+  zone: "Méditerranée"
+  threat: 3
+  programmes: 4
+  accessibility: 2
+  headline: "Un pôle national de la dimension sous-marine qui privilégie l'industrie italienne."
+  why: >
+    La Marina Militare prévoit trois grands drones sous-marins autonomes (LDAUV) et des
+    plateformes dédiées à la protection des infrastructures sous-marines. Fincantieri a lancé à
+    La Spezia un système intégré de protection reposant sur des drones de GraalTech. Le Polo
+    Nazionale della dimensione Subacquea structure la filière autour d'acteurs nationaux.
+  angle: "Plutôt un marché de partenariat (composants, essaims) qu'un marché de vente directe."
+  sources:
+    - {label: "Naval News : programmes de la Marina Militare", url: "https://www.navalnews.com/naval-news/2026/03/italian-navy-new-programs-and-future-developments/"}
+    - {label: "Fincantieri : système DEEP", url: "https://dam.fincantieri.com/adobe/assets/urn:aaid:aem:48fc2920-9d8f-4a89-a9a2-466f7f94dee4/renditions/original/as/it_scheda-evento-deep.pdf"}
+
+- code: GRC
+  name: "Grèce"
+  flag: "🇬🇷"
+  lat: 39.1
+  lon: 21.8
+  zone: "Égée / Méditerranée orientale"
+  threat: 4
+  programmes: 3
+  accessibility: 4
+  headline: "Veut faire de sa marine la référence européenne des drones d'ici 2030."
+  why: >
+    Le ministre Dendias a inauguré en octobre 2026 un centre de formation aux systèmes
+    maritimes autonomes et fixé l'objectif de 2030. La marine envisage de louer trois drones
+    sous-marins BlueWhale israéliens, opère des engins italiens Pluto et a dévoilé un drone de
+    surface conçu en Grèce. Budget limité, mais une logique d'achat rapide et un partenaire
+    stratégique historique de la France.
+  angle: "S'appuyer sur la relation franco-grecque (frégates FDI) pour une offre location ou service."
+  sources:
+    - {label: "Greek City Times : objectif 2030", url: "https://greekcitytimes.com/2026/10/14/greece-plans-mass-production-of-unmanned-naval-vessels/"}
+    - {label: "Greek City Times : location BlueWhale", url: "https://greekcitytimes.com/2026/10/20/blue-whale-lease/"}
+
+- code: ROU
+  name: "Roumanie"
+  flag: "🇷🇴"
+  lat: 45.9
+  lon: 24.9
+  zone: "Mer Noire"
+  threat: 5
+  programmes: 2
+  accessibility: 4
+  headline: "La menace est quotidienne en mer Noire, la capacité reste à construire."
+  why: >
+    Les incidents liés aux drones, aux mines et aux navires commerciaux ont été multipliés par
+    près de dix en 2026 selon l'OTAN. La Roumanie, la Bulgarie et la Turquie ont étendu en
+    juillet 2026 leur groupe de déminage à la protection des infrastructures sous-marines,
+    notamment autour du gisement gazier Neptun Deep. Le pays peut mobiliser 16,6 Md€ de prêts
+    SAFE sur 2026-2030.
+  angle: "Offre clé en main financée par SAFE, avec une coopération industrielle locale."
+  sources:
+    - {label: "Romania Insider : extension du groupe MCM Black Sea", url: "https://www.romania-insider.com/romania-bulgaria-turkey-black-sea-cooperation-july-2026"}
+    - {label: "Spotmedia : incidents en mer Noire", url: "https://spotmedia.ro/en/news/opinions-and-analyses/romanian-navy-on-high-alert-as-the-black-sea-front-threatens-to-draw-the-us-into-the-war"}
+    - {label: "RBC-Ukraine : SAFE et Neptun Deep", url: "https://newsukraine.rbc.ua/news/romania-builds-black-sea-energy-shield-to-1770101737.html"}
+
+- code: UKR
+  name: "Ukraine"
+  ranked: false
+  unranked_reason: "Hors classement : le budget de guerre fausse la comparaison, et la filière nationale fait de l'Ukraine un partenaire de co-développement plus qu'un client."
+  flag: "🇺🇦"
+  lat: 48.4
+  lon: 31.2
+  zone: "Mer Noire"
+  threat: 5
+  programmes: 5
+  accessibility: 2
+  headline: "Le laboratoire du combat naval sans équipage, mais un concurrent autant qu'un client."
+  why: >
+    Le drone sous-marin Sub Sea Baby a touché un sous-marin russe à quai à Novorossiïsk en
+    décembre 2025. Les familles Toloka et Marichka montent en puissance. La marine ukrainienne a
+    battu l'OTAN dans les cinq scénarios de l'exercice REPMUS 2026. Sa filière nationale est très
+    rapide et peu chère, ce qui en fait davantage un partenaire de co-développement qu'un client.
+  angle: "Retour d'expérience et co-développement, éventuellement via SAFE (achats possibles auprès de l'industrie ukrainienne)."
+  sources:
+    - {label: "Military Times : Sub Sea Baby et REPMUS 2026", url: "https://www.militarytimes.com/global/europe/2026/07/01/ukraine-is-launching-strike-drones-from-everything-including-black-sea-robo-boats/"}
+    - {label: "Euromaidan Press : Marichka", url: "https://euromaidanpress.com/2026/02/03/ukraines-marichka-underwater-drone-detailed/"}
+
+- code: SWE
+  name: "Suède"
+  flag: "🇸🇪"
+  lat: 60.1
+  lon: 18.6
+  zone: "Baltique"
+  threat: 5
+  programmes: 4
+  accessibility: 3
+  headline: "Acheteur actif et régulier, mais Saab joue à domicile."
+  why: >
+    La FMV a commandé de nouveaux Gavia (Teledyne) en mars 2026 dans le cadre d'un accord
+    pluriannuel, attend les AUV62-MR de Saab en 2027 et a ouvert en 2026 un système d'achat
+    dynamique pour des cibles, plus un appel pour un système de plongée de déminage. Les avis
+    TED de la FMV figurent parmi les plus nombreux du radar.
+  angle: "Viser les niches non couvertes par Saab (essaims, engins consommables) et les accords-cadres FMV."
+  sources:
+    - {label: "Teledyne : commande de suivi FMV", url: "https://www.teledynemarine.com/swedish-defence-materiel-administration-fmv-places-follow-on-order"}
+    - {label: "Janes : AUV62-MR livré en 2027", url: "https://www.janes.com/osint-insights/defence-news/defence/saab-lifts-the-veil-on-latest-sas-equipped-auv62-mr-variant"}
+
+- code: NOR
+  name: "Norvège"
+  flag: "🇳🇴"
+  lat: 61.0
+  lon: 8.5
+  zone: "Mer de Norvège / Arctique"
+  threat: 4
+  programmes: 4
+  accessibility: 2
+  headline: "Pays de Kongsberg : la marine achète norvégien."
+  why: >
+    La marine norvégienne bascule vers la guerre des mines autonome autour du HUGIN de
+    Kongsberg, dont les contrats AUV atteignent 1,7 Md NOK en 2026. Gros budget par habitant et
+    forte exposition à la Flotte du Nord russe, mais un champion national très difficile à
+    déloger.
+  angle: "Faible priorité commerciale. À suivre comme référence technologique."
+  sources:
+    - {label: "Kongsberg : HUGIN pour la marine norvégienne", url: "https://news.cision.com/kongsberg-gruppen-asa/r/the-norwegian-armed-forces-procures-hugin-autonomous-underwater-vehicles-for-nok-155-million,c2224370"}
+    - {label: "Baird Maritime : contrats AUV Kongsberg 2026", url: "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/kongsberg-autonomous-underwater-vehicle-contract"}
+
+- code: DNK
+  name: "Danemark"
+  flag: "🇩🇰"
+  lat: 56.0
+  lon: 10.0
+  zone: "Détroits baltiques"
+  threat: 5
+  programmes: 3
+  accessibility: 4
+  headline: "Achète beaucoup, souvent, et publie tout sur TED."
+  why: >
+    Le Danemark contrôle les détroits qui ferment la Baltique. Son agence d'acquisition a
+    publié en 2026 une série d'avis sur des drones sous-marins (AUV, ROV portables, dialogue
+    marché sur des capteurs). Sa dépense militaire a progressé d'environ 164 % en cinq ans selon
+    le SIPRI. Les marchés sont ouverts et les procédures lisibles.
+  angle: "Répondre aux dialogues marché et aux appels d'offres publiés, avec une offre clé en main."
+  sources:
+    - {label: "Voir les avis danois dans le fil d'opportunités", url: "#opportunites"}
+
+- code: JPN
+  name: "Japon"
+  flag: "🇯🇵"
+  lat: 36.2
+  lon: 138.3
+  zone: "Mer de Chine orientale / Pacifique"
+  threat: 4
+  programmes: 4
+  accessibility: 1
+  headline: "Programme SHIELD massif, mais un marché très national et lointain."
+  why: >
+    Le budget 2026 consacre 128,7 Md¥ au système de défense littorale SHIELD (drones aériens,
+    de surface et sous-marins), avec une capacité visée pour fin 2027. La demande 2027 ajoute des
+    recherches sur des drones sous-marins lanceurs de missiles. L'accès pour une start-up
+    européenne reste très difficile.
+  angle: "Hors priorité. Signal utile pour montrer que le besoin est mondial."
+  sources:
+    - {label: "Naval News : demande budgétaire 2027", url: "https://www.navalnews.com/naval-news/2026/08/japan-record-fy2027-defense-budget-new-ffm-submarines/"}
+    - {label: "Army Recognition : SHIELD dans le budget 2026", url: "https://armyrecognition.com/focus-analysis-conflicts/army/analysis-defense-and-security-industry/japan-fy2026-defense-budget-positions-shield-drones-as-core-pillar-of-southwestern-island-defense"}
+
+- code: AUS
+  name: "Australie"
+  flag: "🇦🇺"
+  lat: -25.3
+  lon: 133.8
+  zone: "Indo-Pacifique"
+  threat: 3
+  programmes: 5
+  accessibility: 1
+  headline: "La preuve qu'un drone sous-marin peut passer du prototype à la série en trois ans."
+  why: >
+    Contrat de 1,7 Md A$ sur cinq ans avec Anduril pour une flotte de Ghost Shark, produite à
+    Sydney, avec un premier engin livré début 2026. Le marché est verrouillé par ce programme,
+    mais c'est le meilleur argument pour convaincre une marine européenne d'aller vite.
+  angle: "Référence à citer face aux marines européennes, pas une cible."
+  sources:
+    - {label: "Defense News : commande Ghost Shark", url: "https://defensenews.com/global/asia-pacific/2025/09/10/australia-orders-fleet-of-large-unmanned-submarines-from-anduril/"}
+    - {label: "Breaking Defense : première livraison", url: "https://breakingdefense.com/2025/11/first-ghost-shark-extra-large-auv-delivered-to-australian-navy/"}
+
+- code: SGP
+  name: "Singapour"
+  flag: "🇸🇬"
+  lat: 1.35
+  lon: 103.8
+  zone: "Détroit de Singapour"
+  threat: 3
+  programmes: 4
+  accessibility: 3
+  headline: "Première marine à remplacer ses chasseurs de mines par des drones, et cliente d'une PME française."
+  why: >
+    Singapour remplace ses chasseurs de mines Bedok par une flotte sans équipage (ST
+    Engineering), livrée à partir de 2027, et a mis en service en 2026 les drones COMET-MCM du
+    français RTsys. Un précédent utile : une PME française peut gagner une marine asiatique
+    exigeante.
+  angle: "Export à moyen terme, en s'appuyant sur le précédent RTsys."
+  sources:
+    - {label: "MINDEF : contrat drones de guerre des mines", url: "https://www.mindef.gov.sg/news-and-events/latest-releases/7may25_nr/"}
+    - {label: "Naval News : RTsys COMET-MCM à Singapour", url: "https://www.navalnews.com/naval-news/2026/08/singapore-navy-deploys-rtsys-comet-mcm-auvs-for-mine-countermeasures/"}

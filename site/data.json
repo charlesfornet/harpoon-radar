@@ -1,0 +1,4135 @@
+{
+  "generated_at": "2026-12-21T17:40:33+00:00",
+  "weights": {
+    "threat": 25,
+    "budget": 20,
+    "programmes": 25,
+    "accessibility": 30
+  },
+  "navies": [
+    {
+      "code": "POL",
+      "name": "Pologne",
+      "flag": "🇵🇱",
+      "lat": 52.1,
+      "lon": 19.4,
+      "zone": "Baltique",
+      "threat": 5,
+      "programmes": 4,
+      "accessibility": 4,
+      "headline": "Un budget qui a plus que doublé en cinq ans, et une marine qui achète à l'étranger.",
+      "why": "Les chasseurs de mines Kormoran II n°4 à 6 entrent en service en 2026-2027, équipés de HUGIN (Kongsberg, plus de 10 M€), de KATFISH (Kraken) et de Gavia (Teledyne). La Pologne a choisi trois sous-marins A26 de Saab en 2026. Sa dépense militaire a plus que doublé en cinq ans et dépasse 4 % du PIB. Elle achète volontiers hors de son industrie nationale et peut mobiliser les prêts européens SAFE.\n",
+      "angle": "Cible prioritaire. Proposer un engin souverain européen, sans ITAR, en complément des flottes existantes.",
+      "sources": [
+        {
+          "label": "Defensa.com : HUGIN pour les Kormoran II",
+          "url": "https://www.defensa.com/defensa-naval/kongsberg-suministrara-vehiculos-submarinos-no-tripulados-nuevos"
+        },
+        {
+          "label": "Kraken Robotics : KATFISH pour la marine polonaise",
+          "url": "https://www.bnnbloomberg.ca/press-releases/2026/03/17/kraken-robotics-announces-24-million-in-defence-orders/"
+        }
+      ],
+      "scores": {
+        "threat": 5,
+        "budget": 4.7,
+        "programmes": 4.25,
+        "accessibility": 4
+      },
+      "budget_detail": {
+        "level": 4.26,
+        "growth": 5.0,
+        "share": 5.0,
+        "latest_year": 2025,
+        "spend_usd": 42528140000.0,
+        "growth_5y_pct": 127.5,
+        "share_gdp_pct": 4.5,
+        "series": {
+          "2015": 14680596000,
+          "2016": 13867437000,
+          "2017": 14180760000,
+          "2018": 16062145000,
+          "2019": 16332619000,
+          "2020": 18691619000,
+          "2021": 19634295000,
+          "2022": 19877366000,
+          "2023": 28998083000,
+          "2024": 34459550000,
+          "2025": 42528140000
+        }
+      },
+      "market_signal": {
+        "bonus": 0.25,
+        "defence_notices_12m": 2
+      },
+      "total": 89.0,
+      "rank": 1
+    },
+    {
+      "code": "NLD",
+      "name": "Pays-Bas",
+      "flag": "🇳🇱",
+      "lat": 52.1,
+      "lon": 5.3,
+      "zone": "Mer du Nord",
+      "threat": 4,
+      "programmes": 4,
+      "accessibility": 5,
+      "headline": "La marine la plus ouverte aux start-ups, avec un vrai mode d'adoption rapide.",
+      "why": "La Marine néerlandaise a signé un accord d'adoption rapide avec la start-up Lobster Robotics (drone Scout) au sommet OTAN de La Haye, et teste ses drones aériens, de surface et sous-marins ensemble lors des essais MUST 2026, pilotés par un logiciel de commandement maison (IDUS). Les infrastructures de la mer du Nord (câbles, éoliennes, pipelines) créent un besoin permanent de surveillance des fonds.\n",
+      "angle": "Proposer une expérimentation MUST / SeaSEC, sur le modèle de l'accord passé avec Lobster Robotics.",
+      "sources": [
+        {
+          "label": "Hydro International : Lobster Robotics et la Marine néerlandaise",
+          "url": "https://www.hydro-international.com/content/news/dutch-navy-adopts-auv-tech-from-lobster-robotics"
+        },
+        {
+          "label": "SWZ Maritime : essais MUST 2026",
+          "url": "https://swzmaritime.nl/news/2026/07/09/dutch-navy-trials-uncrewed-systems-in-the-north-sea/"
+        }
+      ],
+      "scores": {
+        "threat": 4,
+        "budget": 3.21,
+        "programmes": 4.25,
+        "accessibility": 5
+      },
+      "budget_detail": {
+        "level": 3.86,
+        "growth": 3.17,
+        "share": 1.98,
+        "latest_year": 2025,
+        "spend_usd": 26995331000.0,
+        "growth_5y_pct": 79.2,
+        "share_gdp_pct": 2.19,
+        "series": {
+          "2015": 11023654000,
+          "2016": 11588647000,
+          "2017": 11841929000,
+          "2018": 12840815000,
+          "2019": 14241276000,
+          "2020": 15060831000,
+          "2021": 15553679000,
+          "2022": 15055319000,
+          "2023": 17213786000,
+          "2024": 23577494000,
+          "2025": 26995331000
+        }
+      },
+      "market_signal": {
+        "bonus": 0.25,
+        "defence_notices_12m": 1
+      },
+      "total": 84.1,
+      "rank": 2
+    },
+    {
+      "code": "DNK",
+      "name": "Danemark",
+      "flag": "🇩🇰",
+      "lat": 56.0,
+      "lon": 10.0,
+      "zone": "Détroits baltiques",
+      "threat": 5,
+      "programmes": 3,
+      "accessibility": 4,
+      "headline": "Achète beaucoup, souvent, et publie tout sur TED.",
+      "why": "Le Danemark contrôle les détroits qui ferment la Baltique. Son agence d'acquisition a publié en 2026 une série d'avis sur des drones sous-marins (AUV, ROV portables, dialogue marché sur des capteurs). Sa dépense militaire a progressé d'environ 164 % en cinq ans selon le SIPRI. Les marchés sont ouverts et les procédures lisibles.\n",
+      "angle": "Répondre aux dialogues marché et aux appels d'offres publiés, avec une offre clé en main.",
+      "sources": [
+        {
+          "label": "Voir les avis danois dans le fil d'opportunités",
+          "url": "#opportunites"
+        }
+      ],
+      "scores": {
+        "threat": 5,
+        "budget": 4.07,
+        "programmes": 3.5,
+        "accessibility": 4
+      },
+      "budget_detail": {
+        "level": 3.3,
+        "growth": 5.0,
+        "share": 3.75,
+        "latest_year": 2025,
+        "spend_usd": 14082958000.0,
+        "growth_5y_pct": 164.3,
+        "share_gdp_pct": 3.25,
+        "series": {
+          "2015": 3903015400,
+          "2016": 4161114400,
+          "2017": 4245044000,
+          "2018": 4856209400,
+          "2019": 5010870000,
+          "2020": 5328826400,
+          "2021": 5428142000,
+          "2022": 5886056000,
+          "2023": 8253963000,
+          "2024": 9637155000,
+          "2025": 14082958000
+        }
+      },
+      "market_signal": {
+        "bonus": 0.5,
+        "defence_notices_12m": 5
+      },
+      "total": 82.8,
+      "rank": 3
+    },
+    {
+      "code": "UKR",
+      "name": "Ukraine",
+      "ranked": false,
+      "unranked_reason": "Hors classement : le budget de guerre fausse la comparaison, et la filière nationale fait de l'Ukraine un partenaire de co-développement plus qu'un client.",
+      "flag": "🇺🇦",
+      "lat": 48.4,
+      "lon": 31.2,
+      "zone": "Mer Noire",
+      "threat": 5,
+      "programmes": 5,
+      "accessibility": 2,
+      "headline": "Le laboratoire du combat naval sans équipage, mais un concurrent autant qu'un client.",
+      "why": "Le drone sous-marin Sub Sea Baby a touché un sous-marin russe à quai à Novorossiïsk en décembre 2025. Les familles Toloka et Marichka montent en puissance. La marine ukrainienne a battu l'OTAN dans les cinq scénarios de l'exercice REPMUS 2026. Sa filière nationale est très rapide et peu chère, ce qui en fait davantage un partenaire de co-développement qu'un client.\n",
+      "angle": "Retour d'expérience et co-développement, éventuellement via SAFE (achats possibles auprès de l'industrie ukrainienne).",
+      "sources": [
+        {
+          "label": "Military Times : Sub Sea Baby et REPMUS 2026",
+          "url": "https://www.militarytimes.com/global/europe/2026/07/01/ukraine-is-launching-strike-drones-from-everything-including-black-sea-robo-boats/"
+        },
+        {
+          "label": "Euromaidan Press : Marichka",
+          "url": "https://euromaidanpress.com/2026/02/03/ukraines-marichka-underwater-drone-detailed/"
+        }
+      ],
+      "scores": {
+        "threat": 5,
+        "budget": 4.91,
+        "programmes": 5.0,
+        "accessibility": 2
+      },
+      "budget_detail": {
+        "level": 4.78,
+        "growth": 5.0,
+        "share": 5.0,
+        "latest_year": 2025,
+        "spend_usd": 77555890000.0,
+        "growth_5y_pct": 968.7,
+        "share_gdp_pct": 39.56,
+        "series": {
+          "2015": 4825818000,
+          "2016": 4845106000,
+          "2017": 4678006300,
+          "2018": 5643527000,
+          "2019": 6539176400,
+          "2020": 7256959000,
+          "2021": 6717070000,
+          "2022": 40212783000,
+          "2023": 63344783000,
+          "2024": 64768190000,
+          "2025": 77555890000
+        }
+      },
+      "market_signal": {
+        "bonus": 0.0,
+        "defence_notices_12m": 0
+      },
+      "total": 81.6,
+      "rank": null
+    },
+    {
+      "code": "SWE",
+      "name": "Suède",
+      "flag": "🇸🇪",
+      "lat": 60.1,
+      "lon": 18.6,
+      "zone": "Baltique",
+      "threat": 5,
+      "programmes": 4,
+      "accessibility": 3,
+      "headline": "Acheteur actif et régulier, mais Saab joue à domicile.",
+      "why": "La FMV a commandé de nouveaux Gavia (Teledyne) en mars 2026 dans le cadre d'un accord pluriannuel, attend les AUV62-MR de Saab en 2027 et a ouvert en 2026 un système d'achat dynamique pour des cibles, plus un appel pour un système de plongée de déminage. Les avis TED de la FMV figurent parmi les plus nombreux du radar.\n",
+      "angle": "Viser les niches non couvertes par Saab (essaims, engins consommables) et les accords-cadres FMV.",
+      "sources": [
+        {
+          "label": "Teledyne : commande de suivi FMV",
+          "url": "https://www.teledynemarine.com/swedish-defence-materiel-administration-fmv-places-follow-on-order"
+        },
+        {
+          "label": "Janes : AUV62-MR livré en 2027",
+          "url": "https://www.janes.com/osint-insights/defence-news/defence/saab-lifts-the-veil-on-latest-sas-equipped-auv62-mr-variant"
+        }
+      ],
+      "scores": {
+        "threat": 5,
+        "budget": 3.77,
+        "programmes": 4.5,
+        "accessibility": 3
+      },
+      "budget_detail": {
+        "level": 3.35,
+        "growth": 4.86,
+        "share": 2.45,
+        "latest_year": 2025,
+        "spend_usd": 14954071000.0,
+        "growth_5y_pct": 121.4,
+        "share_gdp_pct": 2.47,
+        "series": {
+          "2015": 5696733700,
+          "2016": 5771941400,
+          "2017": 5771663000,
+          "2018": 5962171400,
+          "2019": 6489147000,
+          "2020": 6753260000,
+          "2021": 7443848000,
+          "2022": 8249128000,
+          "2023": 9070941000,
+          "2024": 12046970000,
+          "2025": 14954071000
+        }
+      },
+      "market_signal": {
+        "bonus": 0.5,
+        "defence_notices_12m": 4
+      },
+      "total": 80.6,
+      "rank": 4
+    },
+    {
+      "code": "GBR",
+      "name": "Royaume-Uni",
+      "flag": "🇬🇧",
+      "lat": 54.0,
+      "lon": -2.5,
+      "zone": "Atlantique Nord / GIUK",
+      "threat": 5,
+      "programmes": 5,
+      "accessibility": 3,
+      "headline": "Atlantic Bastion achète du service, pas seulement des engins.",
+      "why": "Atlantic Bastion vise un réseau de surveillance anti-sous-marine en Atlantique Nord. Son premier volet, Atlantic Net (accord-cadre jusqu'à 90 M£), a été confié en novembre 2026 à Ocean Infinity, choisi parmi 26 propositions, sur un modèle où l'industriel possède et opère les moyens. BAE Systems, Anduril et Helsing sont aussi partenaires du programme. Un second lot réunit les candidats non retenus dont l'offre intéresse la Royal Navy. Marché très ouvert aux nouveaux entrants, mais avec une forte préférence pour une présence industrielle au Royaume-Uni.\n",
+      "angle": "Devenir fournisseur d'engins d'Ocean Infinity ou entrer dans le vivier de fournisseurs du lot 2.",
+      "sources": [
+        {
+          "label": "Upstream : Ocean Infinity remporte Atlantic Net (90 M£)",
+          "url": "https://www.upstreamonline.com/energy-security/ocean-infinity-wins-90-million-deal-to-protect-uk-subsea-infrastructure/2-1-2071960"
+        },
+        {
+          "label": "Riviera : partenaires d'Atlantic Bastion",
+          "url": "https://www.rivieramm.com/news-content-hub/royal-navy-secures-technology-partner-for-atlantic-anti-submarine-defence-90533"
+        },
+        {
+          "label": "Find a Tender : lot 2, vivier de fournisseurs Atlantic Net",
+          "url": "https://www.find-tender.service.gov.uk/Notice/065740-2025"
+        },
+        {
+          "label": "Janes : Helsing produit le SG-1 à Plymouth",
+          "url": "https://www.janes.com/defence-intelligence-insights/defence-news/c4isr/helsing-to-produce-sg-1-fathom-underwater-glider-at-uk-resilience-factory"
+        }
+      ],
+      "scores": {
+        "threat": 5,
+        "budget": 2.79,
+        "programmes": 5.0,
+        "accessibility": 3
+      },
+      "budget_detail": {
+        "level": 4.89,
+        "growth": 0.96,
+        "share": 2.25,
+        "latest_year": 2025,
+        "spend_usd": 87984550000.0,
+        "growth_5y_pct": 24.0,
+        "share_gdp_pct": 2.35,
+        "series": {
+          "2015": 66673580000,
+          "2016": 66441142000,
+          "2017": 66562523000,
+          "2018": 67063510000,
+          "2019": 69849360000,
+          "2020": 70958870000,
+          "2021": 72051040000,
+          "2022": 73189310000,
+          "2023": 78166940000,
+          "2024": 89814565000,
+          "2025": 87984550000
+        }
+      },
+      "market_signal": {
+        "bonus": 0.0,
+        "defence_notices_12m": 0
+      },
+      "total": 79.2,
+      "rank": 5
+    },
+    {
+      "code": "FRA",
+      "name": "France",
+      "flag": "🇫🇷",
+      "lat": 46.6,
+      "lon": 2.4,
+      "zone": "Atlantique / Méditerranée",
+      "threat": 3,
+      "programmes": 5,
+      "accessibility": 4,
+      "headline": "Marché domestique, le plus structuré d'Europe sur la guerre des fonds marins.",
+      "why": "La DGA a commandé le 21 juillet 2026 douze drones de surface et sous-marins supplémentaires pour le programme de lutte anti-mines SLAM-F, en plus de huit drones sous-marins nouvelle génération confiés à Thales et Exail. La France s'appuie sur une coopération avec le Royaume-Uni pour les drones et avec la Belgique et les Pays-Bas pour les navires porteurs. Revers de la médaille : les grands programmes sont tenus par Exail, Thales et Naval Group, donc l'entrée passe par l'expérimentation, la sous-traitance ou les appels à projets de l'AID.\n",
+      "angle": "Prouver la capacité en France (expérimentations Marine, AID) pour en faire la référence à l'export.",
+      "sources": [
+        {
+          "label": "DGA : 12 drones SLAM-F supplémentaires (21 juillet 2026)",
+          "url": "https://www.defense.gouv.fr/dga/actualites/programme-slam-f-dga-commande-douze-drones-supplementaires"
+        },
+        {
+          "label": "Großwald : détail de la commande et 8 AUV nouvelle génération",
+          "url": "https://www.grosswald.org/france-dga-slam-f-twelve-additional-mine-warfare-drones-chartered-carriers-mmcm-exail-a27/"
+        }
+      ],
+      "scores": {
+        "threat": 3,
+        "budget": 2.37,
+        "programmes": 5.0,
+        "accessibility": 4
+      },
+      "budget_detail": {
+        "level": 4.62,
+        "growth": 0.45,
+        "share": 1.72,
+        "latest_year": 2025,
+        "spend_usd": 64515090000.0,
+        "growth_5y_pct": 11.2,
+        "share_gdp_pct": 2.03,
+        "series": {
+          "2015": 53381984000,
+          "2016": 53500064000,
+          "2017": 54391087000,
+          "2018": 54701000000,
+          "2019": 56073564000,
+          "2020": 58039153000,
+          "2021": 60510286000,
+          "2022": 60193330000,
+          "2023": 60793844000,
+          "2024": 63574700000,
+          "2025": 64515090000
+        }
+      },
+      "market_signal": {
+        "bonus": 0.25,
+        "defence_notices_12m": 2
+      },
+      "total": 73.5,
+      "rank": 6
+    },
+    {
+      "code": "DEU",
+      "name": "Allemagne",
+      "flag": "🇩🇪",
+      "lat": 51.2,
+      "lon": 10.4,
+      "zone": "Baltique / mer du Nord",
+      "threat": 4,
+      "programmes": 4,
+      "accessibility": 3,
+      "headline": "Le premier budget militaire d'Europe, mais des industriels déjà installés.",
+      "why": "Le grand drone sous-marin BlueWhale (IAI / TKMS) a été livré le 25 février 2026 dans le cadre du plan Kurs Marine 2035+, qui mise sur l'adoption rapide des systèmes sans équipage. La dépense militaire a progressé d'environ 77 % en cinq ans selon le SIPRI, à plus de 100 Md$. TKMS, Atlas Elektronik et le BAAINBw forment un écosystème fermé, mais l'urgence baltique pousse à l'achat rapide.\n",
+      "angle": "Passer par un partenariat avec un intégrateur allemand plutôt qu'en direct.",
+      "sources": [
+        {
+          "label": "Naval News : livraison du BlueWhale (février 2026)",
+          "url": "https://www.navalnews.com/naval-news/2026/02/iai-and-tkms-deliver-bluewhale-large-auv-to-german-navy/"
+        },
+        {
+          "label": "Army Recognition : BlueWhale et Kurs Marine 2035+",
+          "url": "https://armyrecognition.com/news/navy-news/2026/germanys-new-bluewhale-autonomous-underwater-vehicle-is-transforming-baltic-maritime-surveillance"
+        }
+      ],
+      "scores": {
+        "threat": 4,
+        "budget": 3.65,
+        "programmes": 4.0,
+        "accessibility": 3
+      },
+      "budget_detail": {
+        "level": 5.0,
+        "growth": 3.06,
+        "share": 2.12,
+        "latest_year": 2025,
+        "spend_usd": 106727250000.0,
+        "growth_5y_pct": 76.6,
+        "share_gdp_pct": 2.27,
+        "series": {
+          "2015": 46868790000,
+          "2016": 48902680000,
+          "2017": 50305327000,
+          "2018": 51693570000,
+          "2019": 56704668000,
+          "2020": 60418430000,
+          "2021": 59887722000,
+          "2022": 62499510000,
+          "2023": 70204604000,
+          "2024": 86148284000,
+          "2025": 106727250000
+        }
+      },
+      "market_signal": {
+        "bonus": 0.0,
+        "defence_notices_12m": 0
+      },
+      "total": 72.6,
+      "rank": 7
+    },
+    {
+      "code": "NOR",
+      "name": "Norvège",
+      "flag": "🇳🇴",
+      "lat": 61.0,
+      "lon": 8.5,
+      "zone": "Mer de Norvège / Arctique",
+      "threat": 4,
+      "programmes": 4,
+      "accessibility": 2,
+      "headline": "Pays de Kongsberg : la marine achète norvégien.",
+      "why": "La marine norvégienne bascule vers la guerre des mines autonome autour du HUGIN de Kongsberg, dont les contrats AUV atteignent 1,7 Md NOK en 2026. Gros budget par habitant et forte exposition à la Flotte du Nord russe, mais un champion national très difficile à déloger.\n",
+      "angle": "Faible priorité commerciale. À suivre comme référence technologique.",
+      "sources": [
+        {
+          "label": "Kongsberg : HUGIN pour la marine norvégienne",
+          "url": "https://news.cision.com/kongsberg-gruppen-asa/r/the-norwegian-armed-forces-procures-hugin-autonomous-underwater-vehicles-for-nok-155-million,c2224370"
+        },
+        {
+          "label": "Baird Maritime : contrats AUV Kongsberg 2026",
+          "url": "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/kongsberg-autonomous-underwater-vehicle-contract"
+        }
+      ],
+      "scores": {
+        "threat": 4,
+        "budget": 3.94,
+        "programmes": 4.0,
+        "accessibility": 2
+      },
+      "budget_detail": {
+        "level": 3.41,
+        "growth": 4.53,
+        "share": 3.8,
+        "latest_year": 2025,
+        "spend_usd": 16085408000.0,
+        "growth_5y_pct": 113.2,
+        "share_gdp_pct": 3.28,
+        "series": {
+          "2015": 5831657500,
+          "2016": 6052423000,
+          "2017": 6679805000,
+          "2018": 7037518000,
+          "2019": 7446114300,
+          "2020": 7543971300,
+          "2021": 7764434000,
+          "2022": 8466120000,
+          "2023": 8922024000,
+          "2024": 10792090000,
+          "2025": 16085408000
+        }
+      },
+      "market_signal": {
+        "bonus": 0.0,
+        "defence_notices_12m": 0
+      },
+      "total": 67.8,
+      "rank": 8
+    },
+    {
+      "code": "ROU",
+      "name": "Roumanie",
+      "flag": "🇷🇴",
+      "lat": 45.9,
+      "lon": 24.9,
+      "zone": "Mer Noire",
+      "threat": 5,
+      "programmes": 2,
+      "accessibility": 4,
+      "headline": "La menace est quotidienne en mer Noire, la capacité reste à construire.",
+      "why": "Les incidents liés aux drones, aux mines et aux navires commerciaux ont été multipliés par près de dix en 2026 selon l'OTAN. La Roumanie, la Bulgarie et la Turquie ont étendu en juillet 2026 leur groupe de déminage à la protection des infrastructures sous-marines, notamment autour du gisement gazier Neptun Deep. Le pays peut mobiliser 16,6 Md€ de prêts SAFE sur 2026-2030.\n",
+      "angle": "Offre clé en main financée par SAFE, avec une coopération industrielle locale.",
+      "sources": [
+        {
+          "label": "Romania Insider : extension du groupe MCM Black Sea",
+          "url": "https://www.romania-insider.com/romania-bulgaria-turkey-black-sea-cooperation-july-2026"
+        },
+        {
+          "label": "Spotmedia : incidents en mer Noire",
+          "url": "https://spotmedia.ro/en/news/opinions-and-analyses/romanian-navy-on-high-alert-as-the-black-sea-front-threatens-to-draw-the-us-into-the-war"
+        },
+        {
+          "label": "RBC-Ukraine : SAFE et Neptun Deep",
+          "url": "https://newsukraine.rbc.ua/news/romania-builds-black-sea-energy-shield-to-1770101737.html"
+        }
+      ],
+      "scores": {
+        "threat": 5,
+        "budget": 2.15,
+        "programmes": 2.0,
+        "accessibility": 4
+      },
+      "budget_detail": {
+        "level": 2.89,
+        "growth": 1.42,
+        "share": 2.13,
+        "latest_year": 2025,
+        "spend_usd": 8805836000.0,
+        "growth_5y_pct": 35.4,
+        "share_gdp_pct": 2.28,
+        "series": {
+          "2015": 3488891100,
+          "2016": 3681100000,
+          "2017": 4994717700,
+          "2018": 5555056000,
+          "2019": 6080813600,
+          "2020": 6504460300,
+          "2021": 6362626000,
+          "2022": 6172009000,
+          "2023": 5915663000,
+          "2024": 8315372000,
+          "2025": 8805836000
+        }
+      },
+      "market_signal": {
+        "bonus": 0.0,
+        "defence_notices_12m": 0
+      },
+      "total": 67.6,
+      "rank": 9
+    },
+    {
+      "code": "GRC",
+      "name": "Grèce",
+      "flag": "🇬🇷",
+      "lat": 39.1,
+      "lon": 21.8,
+      "zone": "Égée / Méditerranée orientale",
+      "threat": 4,
+      "programmes": 3,
+      "accessibility": 4,
+      "headline": "Veut faire de sa marine la référence européenne des drones d'ici 2030.",
+      "why": "Le ministre Dendias a inauguré en octobre 2026 un centre de formation aux systèmes maritimes autonomes et fixé l'objectif de 2030. La marine envisage de louer trois drones sous-marins BlueWhale israéliens, opère des engins italiens Pluto et a dévoilé un drone de surface conçu en Grèce. Budget limité, mais une logique d'achat rapide et un partenaire stratégique historique de la France.\n",
+      "angle": "S'appuyer sur la relation franco-grecque (frégates FDI) pour une offre location ou service.",
+      "sources": [
+        {
+          "label": "Greek City Times : objectif 2030",
+          "url": "https://greekcitytimes.com/2026/10/14/greece-plans-mass-production-of-unmanned-naval-vessels/"
+        },
+        {
+          "label": "Greek City Times : location BlueWhale",
+          "url": "https://greekcitytimes.com/2026/10/20/blue-whale-lease/"
+        }
+      ],
+      "scores": {
+        "threat": 4,
+        "budget": 2.11,
+        "programmes": 3.0,
+        "accessibility": 4
+      },
+      "budget_detail": {
+        "level": 2.78,
+        "growth": 0.83,
+        "share": 3.32,
+        "latest_year": 2025,
+        "spend_usd": 7806244000.0,
+        "growth_5y_pct": 20.7,
+        "share_gdp_pct": 2.99,
+        "series": {
+          "2015": 5542741000,
+          "2016": 5773745700,
+          "2017": 5769135000,
+          "2018": 6166526500,
+          "2019": 6063446500,
+          "2020": 6467879400,
+          "2021": 8854141000,
+          "2022": 9566993000,
+          "2023": 7220565500,
+          "2024": 7391576000,
+          "2025": 7806244000
+        }
+      },
+      "market_signal": {
+        "bonus": 0.0,
+        "defence_notices_12m": 0
+      },
+      "total": 67.4,
+      "rank": 10
+    },
+    {
+      "code": "SGP",
+      "name": "Singapour",
+      "flag": "🇸🇬",
+      "lat": 1.35,
+      "lon": 103.8,
+      "zone": "Détroit de Singapour",
+      "threat": 3,
+      "programmes": 4,
+      "accessibility": 3,
+      "headline": "Première marine à remplacer ses chasseurs de mines par des drones, et cliente d'une PME française.",
+      "why": "Singapour remplace ses chasseurs de mines Bedok par une flotte sans équipage (ST Engineering), livrée à partir de 2027, et a mis en service en 2026 les drones COMET-MCM du français RTsys. Un précédent utile : une PME française peut gagner une marine asiatique exigeante.\n",
+      "angle": "Export à moyen terme, en s'appuyant sur le précédent RTsys.",
+      "sources": [
+        {
+          "label": "MINDEF : contrat drones de guerre des mines",
+          "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/7may25_nr/"
+        },
+        {
+          "label": "Naval News : RTsys COMET-MCM à Singapour",
+          "url": "https://www.navalnews.com/naval-news/2026/08/singapore-navy-deploys-rtsys-comet-mcm-auvs-for-mine-countermeasures/"
+        }
+      ],
+      "scores": {
+        "threat": 3,
+        "budget": 2.76,
+        "programmes": 4.0,
+        "accessibility": 3
+      },
+      "budget_detail": {
+        "level": 3.46,
+        "growth": 1.73,
+        "share": 3.42,
+        "latest_year": 2025,
+        "spend_usd": 16900531000.0,
+        "growth_5y_pct": 43.3,
+        "share_gdp_pct": 3.05,
+        "series": {
+          "2015": 11352483000,
+          "2016": 12069912000,
+          "2017": 12391182000,
+          "2018": 12500001000,
+          "2019": 12355711000,
+          "2020": 11790268000,
+          "2021": 12614736000,
+          "2022": 13284164000,
+          "2023": 14377238000,
+          "2024": 15325840000,
+          "2025": 16900531000
+        }
+      },
+      "market_signal": {
+        "bonus": 0.0,
+        "defence_notices_12m": 0
+      },
+      "total": 64.0,
+      "rank": 11
+    },
+    {
+      "code": "ITA",
+      "name": "Italie",
+      "flag": "🇮🇹",
+      "lat": 41.9,
+      "lon": 12.6,
+      "zone": "Méditerranée",
+      "threat": 3,
+      "programmes": 4,
+      "accessibility": 2,
+      "headline": "Un pôle national de la dimension sous-marine qui privilégie l'industrie italienne.",
+      "why": "La Marina Militare prévoit trois grands drones sous-marins autonomes (LDAUV) et des plateformes dédiées à la protection des infrastructures sous-marines. Fincantieri a lancé à La Spezia un système intégré de protection reposant sur des drones de GraalTech. Le Polo Nazionale della dimensione Subacquea structure la filière autour d'acteurs nationaux.\n",
+      "angle": "Plutôt un marché de partenariat (composants, essaims) qu'un marché de vente directe.",
+      "sources": [
+        {
+          "label": "Naval News : programmes de la Marina Militare",
+          "url": "https://www.navalnews.com/naval-news/2026/03/italian-navy-new-programs-and-future-developments/"
+        },
+        {
+          "label": "Fincantieri : système DEEP",
+          "url": "https://dam.fincantieri.com/adobe/assets/urn:aaid:aem:48fc2920-9d8f-4a89-a9a2-466f7f94dee4/renditions/original/as/it_scheda-evento-deep.pdf"
+        }
+      ],
+      "scores": {
+        "threat": 3,
+        "budget": 2.48,
+        "programmes": 4.25,
+        "accessibility": 2
+      },
+      "budget_detail": {
+        "level": 4.31,
+        "growth": 1.14,
+        "share": 1.48,
+        "latest_year": 2025,
+        "spend_usd": 45440170000.0,
+        "growth_5y_pct": 28.6,
+        "share_gdp_pct": 1.89,
+        "series": {
+          "2015": 25645451000,
+          "2016": 28933503000,
+          "2017": 28981203000,
+          "2018": 30011429000,
+          "2019": 28611293000,
+          "2020": 35328848000,
+          "2021": 37010440000,
+          "2022": 36951187000,
+          "2023": 35923526000,
+          "2024": 37849547000,
+          "2025": 45440170000
+        }
+      },
+      "market_signal": {
+        "bonus": 0.25,
+        "defence_notices_12m": 1
+      },
+      "total": 58.2,
+      "rank": 12
+    },
+    {
+      "code": "JPN",
+      "name": "Japon",
+      "flag": "🇯🇵",
+      "lat": 36.2,
+      "lon": 138.3,
+      "zone": "Mer de Chine orientale / Pacifique",
+      "threat": 4,
+      "programmes": 4,
+      "accessibility": 1,
+      "headline": "Programme SHIELD massif, mais un marché très national et lointain.",
+      "why": "Le budget 2026 consacre 128,7 Md¥ au système de défense littorale SHIELD (drones aériens, de surface et sous-marins), avec une capacité visée pour fin 2027. La demande 2027 ajoute des recherches sur des drones sous-marins lanceurs de missiles. L'accès pour une start-up européenne reste très difficile.\n",
+      "angle": "Hors priorité. Signal utile pour montrer que le besoin est mondial.",
+      "sources": [
+        {
+          "label": "Naval News : demande budgétaire 2027",
+          "url": "https://www.navalnews.com/naval-news/2026/08/japan-record-fy2027-defense-budget-new-ffm-submarines/"
+        },
+        {
+          "label": "Army Recognition : SHIELD dans le budget 2026",
+          "url": "https://armyrecognition.com/focus-analysis-conflicts/army/analysis-defense-and-security-industry/japan-fy2026-defense-budget-positions-shield-drones-as-core-pillar-of-southwestern-island-defense"
+        }
+      ],
+      "scores": {
+        "threat": 4,
+        "budget": 2.78,
+        "programmes": 4.0,
+        "accessibility": 1
+      },
+      "budget_detail": {
+        "level": 4.55,
+        "growth": 2.05,
+        "share": 0.68,
+        "latest_year": 2025,
+        "spend_usd": 59493143000.0,
+        "growth_5y_pct": 51.3,
+        "share_gdp_pct": 1.41,
+        "series": {
+          "2015": 37187777000,
+          "2016": 36966810000,
+          "2017": 36722266000,
+          "2018": 38570815000,
+          "2019": 39667910000,
+          "2020": 39327855000,
+          "2021": 42277057000,
+          "2022": 39766000000,
+          "2023": 45863390000,
+          "2024": 54245070000,
+          "2025": 59493143000
+        }
+      },
+      "market_signal": {
+        "bonus": 0.0,
+        "defence_notices_12m": 0
+      },
+      "total": 57.1,
+      "rank": 13
+    },
+    {
+      "code": "AUS",
+      "name": "Australie",
+      "flag": "🇦🇺",
+      "lat": -25.3,
+      "lon": 133.8,
+      "zone": "Indo-Pacifique",
+      "threat": 3,
+      "programmes": 5,
+      "accessibility": 1,
+      "headline": "La preuve qu'un drone sous-marin peut passer du prototype à la série en trois ans.",
+      "why": "Contrat de 1,7 Md A$ sur cinq ans avec Anduril pour une flotte de Ghost Shark, produite à Sydney, avec un premier engin livré début 2026. Le marché est verrouillé par ce programme, mais c'est le meilleur argument pour convaincre une marine européenne d'aller vite.\n",
+      "angle": "Référence à citer face aux marines européennes, pas une cible.",
+      "sources": [
+        {
+          "label": "Defense News : commande Ghost Shark",
+          "url": "https://defensenews.com/global/asia-pacific/2025/09/10/australia-orders-fleet-of-large-unmanned-submarines-from-anduril/"
+        },
+        {
+          "label": "Breaking Defense : première livraison",
+          "url": "https://breakingdefense.com/2025/11/first-ghost-shark-extra-large-auv-delivered-to-australian-navy/"
+        }
+      ],
+      "scores": {
+        "threat": 3,
+        "budget": 2.15,
+        "programmes": 5.0,
+        "accessibility": 1
+      },
+      "budget_detail": {
+        "level": 4.09,
+        "growth": 0.51,
+        "share": 1.53,
+        "latest_year": 2025,
+        "spend_usd": 35263623000.0,
+        "growth_5y_pct": 12.8,
+        "share_gdp_pct": 1.92,
+        "series": {
+          "2015": 27201489000,
+          "2016": 29786840000,
+          "2017": 29733564000,
+          "2018": 29023642000,
+          "2019": 29810473000,
+          "2020": 31267502000,
+          "2021": 33394852000,
+          "2022": 33625168000,
+          "2023": 33238934000,
+          "2024": 34231450000,
+          "2025": 35263623000
+        }
+      },
+      "market_signal": {
+        "bonus": 0.0,
+        "defence_notices_12m": 0
+      },
+      "total": 54.6,
+      "rank": 14
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Exail",
+      "country": "France",
+      "position": "direct",
+      "type": "ETI cotée",
+      "products": "UMIS (A18-M, SEASCAN, K-STER), drones de surface DriX",
+      "where": "Belgique, Pays-Bas, France (SLAM-F), Singapour et plusieurs marines OTAN via la NSPA",
+      "signal": "Prises de commandes 2025 record à 844 M€ (+87 %), carnet supérieur à 1 Md€. En janvier 2026, la NSPA a commandé plusieurs centaines de K-STER pour des marines européennes, dans le cadre d'un accord-cadre de 2024.\n",
+      "takeaway": "Le leader européen de la guerre des mines. L'accord-cadre NSPA montre le bon vecteur contractuel : un seul contrat, plusieurs marines clientes.\n",
+      "keywords": [
+        "exail",
+        "k-ster",
+        "a18",
+        "umis",
+        "seascan"
+      ],
+      "sources": [
+        {
+          "label": "Résultats annuels 2025 (Euronext)",
+          "url": "https://live.euronext.com/en/products/equities/company-news/2026-03-18-2025-annual-results-strong-improvement-financial-earnings"
+        },
+        {
+          "label": "Commande NSPA K-STER (Exail)",
+          "url": "https://www.exail.com/news/nato-support-procurement-agency-new-order-kster"
+        }
+      ],
+      "detected_wins": [
+        {
+          "title": "Développement et réalisation de véhicules autonomes sous-marins (AUV) dotés d'un sonar multi-aspects pour le programme « système de lutte anti mines futur » (SLAMF) au profit de la Marine nationale, réalisation du maintien en condition opérationnelle (MCO) et de prestations associées.",
+          "countries": [
+            "FRA"
+          ],
+          "published": "2025-10-20",
+          "url": "https://ted.europa.eu/en/notice/-/detail/687074-2025",
+          "value_eur": 250000000,
+          "sector": "defence"
+        }
+      ]
+    },
+    {
+      "name": "Kongsberg",
+      "country": "Norvège",
+      "position": "direct",
+      "type": "Groupe coté",
+      "products": "HUGIN (Superior, Endurance, Edge), REMUS, MUNIN",
+      "where": "Norvège, Pologne (Kormoran II), États-Unis (DIU), une douzaine de marines",
+      "signal": "Contrats AUV 2026 portés à 1,7 Md NOK, dont une extension de 54 M$ de l'agence américaine DIU en octobre 2026. Production HUGIN lancée aux États-Unis.\n",
+      "takeaway": "La référence haut de gamme. Un nouvel entrant ne gagne pas sur la performance unitaire mais sur le prix, la cadence et la souveraineté.\n",
+      "keywords": [
+        "kongsberg",
+        "hugin",
+        "remus"
+      ],
+      "sources": [
+        {
+          "label": "Baird Maritime : extension DIU de 54 M$",
+          "url": "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/kongsberg-autonomous-underwater-vehicle-contract"
+        },
+        {
+          "label": "Defensa.com : HUGIN pour la Pologne",
+          "url": "https://www.defensa.com/defensa-naval/kongsberg-suministrara-vehiculos-submarinos-no-tripulados-nuevos"
+        }
+      ],
+      "detected_wins": [
+        {
+          "title": "Autonomous Underwater Vehicle (AUV)",
+          "countries": [
+            "SWE"
+          ],
+          "published": "2025-12-08",
+          "url": "https://ted.europa.eu/en/notice/-/detail/811828-2025",
+          "value_eur": 4928000,
+          "sector": "civil"
+        },
+        {
+          "title": "AUV 6000m",
+          "countries": [
+            "DEU"
+          ],
+          "published": "2025-10-14",
+          "url": "https://ted.europa.eu/en/notice/-/detail/672402-2025",
+          "value_eur": null,
+          "sector": "civil"
+        },
+        {
+          "title": "GARA APERTA PER L’AFFIDAMENTO DELLA FORNITURA “DI STRUMENTAZIONE DA DESTINARE ALLE AREE MARINE PROTETTE”",
+          "countries": [
+            "ITA"
+          ],
+          "published": "2025-09-19",
+          "url": "https://ted.europa.eu/en/notice/-/detail/615122-2025",
+          "value_eur": 13971080,
+          "sector": "civil"
+        }
+      ]
+    },
+    {
+      "name": "Saab",
+      "country": "Suède",
+      "position": "direct",
+      "type": "Groupe coté",
+      "products": "AUV62-MR, Sabertooth, Double Eagle",
+      "where": "Suède (livraisons AUV62-MR en 2027), Pologne (Double Eagle), offshore civil",
+      "signal": "Nouvelle version AUV62-MR à sonar à synthèse d'ouverture lancée à l'export en février 2026. La Pologne a choisi les sous-marins A26 de Saab en 2026, ce qui renforce sa position en Baltique.\n",
+      "takeaway": "Inamovible en Suède. Ailleurs, vend du haut de gamme : la niche des engins en masse reste ouverte.",
+      "keywords": [
+        "saab",
+        "sabertooth",
+        "auv62",
+        "double eagle"
+      ],
+      "sources": [
+        {
+          "label": "Janes : AUV62-MR",
+          "url": "https://www.janes.com/osint-insights/defence-news/defence/saab-lifts-the-veil-on-latest-sas-equipped-auv62-mr-variant"
+        }
+      ],
+      "detected_wins": []
+    },
+    {
+      "name": "Teledyne Gavia",
+      "country": "États-Unis / Islande",
+      "position": "direct",
+      "type": "Filiale d'un groupe coté",
+      "products": "GAVIA (AUV modulaire portable)",
+      "where": "18 pays, dont la Suède, le Danemark, la Pologne et le Portugal",
+      "signal": "La FMV suédoise a passé une commande de suivi en mars 2026 dans le cadre d'un accord pluriannuel. Le Danemark achète des cibles d'entraînement Gavia et leur maintenance.\n",
+      "takeaway": "Le format portable le plus répandu en Europe du Nord. Son talon d'Achille : la dépendance américaine pour les acheteurs qui veulent du souverain européen.\n",
+      "keywords": [
+        "gavia",
+        "teledyne"
+      ],
+      "sources": [
+        {
+          "label": "Teledyne : commande FMV de mars 2026",
+          "url": "https://www.teledynemarine.com/swedish-defence-materiel-administration-fmv-places-follow-on-order"
+        },
+        {
+          "label": "Roundtable : 18 pays utilisateurs",
+          "url": "https://roundtable.io/THEDEFENSE/europe/sweden-gavia-auv-order"
+        }
+      ],
+      "detected_wins": [
+        {
+          "title": "Utökad anskaffning AUV MCM Bärbar",
+          "countries": [
+            "SWE"
+          ],
+          "published": "2026-11-26",
+          "url": "https://ted.europa.eu/en/notice/-/detail/824443-2026",
+          "value_eur": 1203129,
+          "sector": "defence"
+        },
+        {
+          "title": "Anskaffelse af supplerende Gavia Sonar Training Target",
+          "countries": [
+            "DNK"
+          ],
+          "published": "2026-06-12",
+          "url": "https://ted.europa.eu/en/notice/-/detail/403008-2026",
+          "value_eur": 871000,
+          "sector": "defence"
+        },
+        {
+          "title": "Rammeaftale på service og vedligehold af Gavia Sonar Training Target",
+          "countries": [
+            "DNK"
+          ],
+          "published": "2025-12-01",
+          "url": "https://ted.europa.eu/en/notice/-/detail/796094-2025",
+          "value_eur": 3618000,
+          "sector": "defence"
+        },
+        {
+          "title": "Autonomous underwater vehicle Mine Counter Measure portable",
+          "countries": [
+            "SWE"
+          ],
+          "published": "2025-02-13",
+          "url": "https://ted.europa.eu/en/notice/-/detail/98401-2025",
+          "value_eur": 16720000,
+          "sector": "defence"
+        }
+      ]
+    },
+    {
+      "name": "Euroatlas / EvoLogics (Greyshark)",
+      "country": "Allemagne",
+      "position": "direct",
+      "type": "PME",
+      "products": "Greyshark S1-Bravo",
+      "where": "Deux gouvernements européens, pour plus de 100 M€ au total",
+      "signal": "Passage en production de série fin 2026, avec de premières livraisons avant la fin de l'année. C'est le concurrent européen le plus proche d'une logique de série.\n",
+      "takeaway": "À suivre de près : même promesse (série, Europe), un an d'avance commerciale.",
+      "keywords": [
+        "greyshark",
+        "euroatlas",
+        "evologics"
+      ],
+      "sources": [
+        {
+          "label": "The Defense Post : Greyshark en série",
+          "url": "https://thedefensepost.com/2026/11/30/german-underwater-drone-production/amp/"
+        },
+        {
+          "label": "Jerusalem Post : contrats Greyshark",
+          "url": "https://jpost.com/tags/underwater-robotics-innovation"
+        }
+      ],
+      "detected_wins": []
+    },
+    {
+      "name": "Anduril",
+      "country": "États-Unis",
+      "position": "direct",
+      "type": "Start-up (scale-up)",
+      "products": "Ghost Shark / Dive-XL, Dive-LD, Copperhead",
+      "where": "Australie (programme de 1,7 Md A$), États-Unis, partenaire d'Atlantic Bastion au Royaume-Uni",
+      "signal": "Ghost Shark est passé du prototype au programme officiel en trois ans, avec une usine à Sydney. Accord avec HD Hyundai en 2026 pour co-développer des drones sous-marins.\n",
+      "takeaway": "Le modèle à imiter pour la vitesse. Sa limite en Europe : la réglementation américaine sur les exportations (ITAR) et la préférence européenne de SAFE et de l'EDIP.\n",
+      "keywords": [
+        "anduril",
+        "ghost shark",
+        "dive-ld",
+        "dive-xl",
+        "copperhead"
+      ],
+      "sources": [
+        {
+          "label": "Defense News : commande australienne",
+          "url": "https://defensenews.com/global/asia-pacific/2025/09/10/australia-orders-fleet-of-large-unmanned-submarines-from-anduril/"
+        },
+        {
+          "label": "Riviera : partenaires d'Atlantic Bastion",
+          "url": "https://www.rivieramm.com/news-content-hub/royal-navy-secures-technology-partner-for-atlantic-anti-submarine-defence-90533"
+        }
+      ],
+      "detected_wins": []
+    },
+    {
+      "name": "Helsing",
+      "country": "Allemagne / Royaume-Uni",
+      "position": "direct",
+      "type": "Start-up (scale-up)",
+      "products": "Planeur SG-1 Fathom, logiciel acoustique Lura",
+      "where": "Royaume-Uni (démonstration Royal Navy, usine de Plymouth), deux autres marines alliées",
+      "signal": "Production du SG-1 à Plymouth depuis novembre 2025, rachat du fabricant de drones Blue Ocean, partenaire d'Atlantic Bastion. Vend le logiciel autant que l'engin.\n",
+      "takeaway": "Concurrent sur la surveillance persistante. Sur l'engin lui-même, Helsing peut aussi devenir un client ou un partenaire logiciel.\n",
+      "keywords": [
+        "helsing",
+        "fathom",
+        "lura"
+      ],
+      "sources": [
+        {
+          "label": "Janes : production à Plymouth",
+          "url": "https://www.janes.com/defence-intelligence-insights/defence-news/c4isr/helsing-to-produce-sg-1-fathom-underwater-glider-at-uk-resilience-factory"
+        },
+        {
+          "label": "UK Defence Journal : démonstration Royal Navy",
+          "url": "https://ukdefencejournal.org.uk/?p=64585"
+        }
+      ],
+      "detected_wins": []
+    },
+    {
+      "name": "Pelagon",
+      "country": "Pays-Bas / France",
+      "position": "adjacent",
+      "type": "Start-up (amorçage)",
+      "products": "Zones de protection sous-marine : capteurs acoustiques, IA, intercepteur",
+      "where": "Ports, bases navales, installations offshore",
+      "signal": "Sortie de discrétion en novembre 2026 avec un tour d'amorçage (Bpifrance, Elaia, Hexa). Technologie présentée comme libre d'ITAR. Bureaux à Rotterdam, Marseille et Paris.\n",
+      "takeaway": "Pas un concurrent frontal : Pelagon protège un site fixe, un drone de série couvre une zone. Partenaire naturel (l'intercepteur peut être un drone tiers).\n",
+      "keywords": [
+        "pelagon"
+      ],
+      "sources": [
+        {
+          "label": "Resilience Media : sortie de discrétion",
+          "url": "https://resiliencemedia.co/pelagon-comes-out-of-stealth-to-help-secure-maritime-infrastructure-from-underwater-threats/"
+        },
+        {
+          "label": "Dealroom : bureaux et ITAR",
+          "url": "https://app.dealroom.co/companies/pelagon"
+        }
+      ],
+      "detected_wins": []
+    },
+    {
+      "name": "Kraken Robotics",
+      "country": "Canada",
+      "position": "fournisseur",
+      "type": "PME cotée",
+      "products": "Sonar KATFISH, sonar à synthèse d'ouverture, batteries SeaPower, Sonardyne (rachat 2026)",
+      "where": "Pologne (KATFISH), Canada, intégré sur de nombreux drones sous-marins",
+      "signal": "327 M$ de commandes annoncées sur 2026 après le rachat de Covelya (Sonardyne, EIVA). Fournit batteries et sonars à plusieurs fabricants de drones sous-marins.\n",
+      "takeaway": "Plutôt un fournisseur potentiel qu'un concurrent : capteurs et énergie.",
+      "keywords": [
+        "kraken",
+        "katfish",
+        "sonardyne"
+      ],
+      "sources": [
+        {
+          "label": "Kraken : 35 M$ de commandes et point d'activité (juillet 2026)",
+          "url": "https://www.barchart.com/story/news/3360762/kraken-robotics-announces-35-million-in-new-orders-and-business-update"
+        }
+      ],
+      "detected_wins": []
+    }
+  ],
+  "watchlist": [
+    {
+      "name": "Accords-cadres OTAN (NSPA)",
+      "kind": "Vecteur d'achat",
+      "scope": "Toutes les marines de l'OTAN",
+      "why": "Un seul contrat-cadre permet à plusieurs marines de commander sans relancer chacune un appel d'offres. Exail l'utilise pour vendre ses K-STER à plusieurs marines européennes (commande d'environ 40 M€ en janvier 2026, sur un accord de 2024).\n",
+      "action": "Viser un référencement NSPA dès qu'un produit est qualifié par une première marine.",
+      "url": "https://www.exail.com/news/nato-support-procurement-agency-new-order-kster"
+    },
+    {
+      "name": "SAFE : 150 Md€ de prêts européens",
+      "kind": "Financement",
+      "scope": "États membres de l'UE ; l'Ukraine et les pays EEE/AELE peuvent participer aux achats communs",
+      "why": "Prêts à long terme pour des achats de défense, en principe communs à au moins deux pays, avec au plus 35 % de la valeur des composants venant de l'extérieur de l'UE, de l'Ukraine et de l'EEE/AELE. Un drone sans composant ITAR coche cette case naturellement.\n",
+      "action": "Construire l'offre avec un second pays acheteur pour entrer dans un achat commun financé par SAFE.",
+      "url": "https://www.consilium.europa.eu/fr/policies/safe/"
+    },
+    {
+      "name": "Atlantic Net, lot 2 (vivier de fournisseurs)",
+      "kind": "Accès au marché britannique",
+      "scope": "Royal Navy",
+      "why": "Le lot 2 d'Atlantic Net regroupe les fournisseurs qualifiés dont l'offre peut intéresser la Royal Navy sans être opérateur principal. L'opérateur retenu, Ocean Infinity, devra acheter des engins et des capteurs.\n",
+      "action": "Vérifier les conditions d'entrée dans le vivier et approcher Ocean Infinity comme client.",
+      "url": "https://www.find-tender.service.gov.uk/Notice/065740-2025"
+    },
+    {
+      "name": "TFX-Baltic, phase II",
+      "kind": "Expérimentation vers acquisition",
+      "scope": "Danemark, Estonie, Finlande, Allemagne, Lettonie, Lituanie, Pologne, Suède",
+      "why": "En février 2026, huit alliés riverains de la Baltique ont signé une lettre d'intention pour passer de flottes d'expérimentation à des capacités détenues par chaque pays. En 2025, la task force avait testé 70 drones aériens et maritimes.\n",
+      "action": "Se faire inscrire aux campagnes d'expérimentation : c'est l'antichambre des achats nationaux.",
+      "url": "https://www.nato.int/en/news-and-events/articles/news/2026/02/12/nato-allies-agree-to-expedite-innovation-adoption-and-integration-for-baltic-sea-security"
+    },
+    {
+      "name": "Adoption rapide néerlandaise (RAAP)",
+      "kind": "Expérimentation vers acquisition",
+      "scope": "Marine néerlandaise",
+      "why": "Le ministère néerlandais a signé avec la start-up Lobster Robotics un contrat de prototypage sur 15 à 20 mois, suivi d'une intégration dans les essais MUST. Le modèle est reproductible.\n",
+      "action": "Proposer un accord du même type, adossé à une démonstration en mer du Nord.",
+      "url": "https://www.diana.nato.int/connect/diana-innovator-lobster-robotics-and-dutch-ministry-of-defence-pave-the-way-for-faster-adoption.html"
+    },
+    {
+      "name": "Fonds européen de la défense et EDIP",
+      "kind": "Financement R&D et industrialisation",
+      "scope": "Consortiums d'au moins trois entités de trois pays éligibles",
+      "why": "Les sujets « guerre sous-marine » reviennent chaque année (réseaux sous-marins, essaims, protection des fonds marins). L'appel EDIP 2027 « plateformes terrestres et navales » est ouvert jusqu'en février 2027. Le détail est collecté automatiquement plus bas.\n",
+      "action": "Entrer dans un consortium porté par un grand maître d'œuvre plutôt que porter seul.",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/programmes/edf"
+    }
+  ],
+  "poste": {
+    "intro": "On m'a demandé de revenir avec un projet précis. Plutôt qu'un mail, voici l'outil que je ferais tourner chez Arsenals dès la première semaine, et ce que j'ai retenu des appels passés avec des gens du secteur.\n",
+    "calls": [
+      {
+        "who": "Directeur commercial d'une start-up de défense (secteur naval et OTAN)",
+        "learned": [
+          "Le produit ne suffit pas : il faut connaître les vecteurs contractuels (accords-cadres, achats groupés, financements européens) par lesquels l'argent arrive réellement.",
+          "Un programme n'existe que lorsque ses autorisations d'engagement sont votées : suivre les budgets, pas seulement les annonces.",
+          "Les alliances industrielles (grands maîtres d'œuvre, intégrateurs nationaux) ouvrent les portes que la start-up seule n'ouvre pas.",
+          "La souveraineté est un argument de vente à part entière en Europe, à condition de pouvoir la prouver composant par composant.",
+          "Savoir ce qu'on vient chercher dans ce secteur, et le dire clairement."
+        ],
+        "shaped": "La section « Par où passe l'argent » et le critère d'accessibilité de la notation."
+      }
+    ],
+    "role": {
+      "title": "Business developer, marines européennes",
+      "summary": "Transformer l'intérêt pour le Harpoon en premières commandes, en commençant par les marines où le besoin, le budget et la porte d'entrée sont réunis.\n",
+      "missions": [
+        "Tenir le radar à jour et en tirer chaque lundi les trois actions de la semaine.",
+        "Construire un plan de compte pour chacune des cinq marines prioritaires : décideurs, programmes, calendrier budgétaire, vecteur d'achat.",
+        "Répondre aux appels d'offres et aux dialogues marché publiés, et monter les dossiers d'expérimentation (TFX-Baltic, essais MUST, Marine nationale).",
+        "Préparer et suivre les rendez-vous des fondateurs : notes, relances, comptes rendus.",
+        "Repérer les consortiums du Fonds européen de la défense et de l'EDIP où le Harpoon a sa place."
+      ]
+    },
+    "plan": [
+      {
+        "phase": "Jours 1 à 30",
+        "title": "Apprendre et cartographier",
+        "items": [
+          "Apprendre le produit avec l'équipe technique : ce que le Harpoon fait, ne fait pas, et à quel coût.",
+          "Valider ou corriger la notation du radar avec les fondateurs.",
+          "Rédiger les cinq plans de compte prioritaires."
+        ],
+        "output": "Un pipeline partagé, chaque compte avec un prochain pas daté."
+      },
+      {
+        "phase": "Jours 31 à 60",
+        "title": "Ouvrir les portes",
+        "items": [
+          "Obtenir au moins un rendez-vous qualifié par marine prioritaire.",
+          "Déposer une candidature à une campagne d'expérimentation.",
+          "Identifier un partenaire industriel par pays cible."
+        ],
+        "output": "Des rendez-vous tenus et une expérimentation en préparation."
+      },
+      {
+        "phase": "Jours 61 à 90",
+        "title": "Convertir",
+        "items": [
+          "Transformer une expérimentation ou un dialogue marché en proposition chiffrée.",
+          "Préparer le référencement sur un accord-cadre (NSPA ou national).",
+          "Faire le point avec les fondateurs : ce qui marche, ce qu'on arrête."
+        ],
+        "output": "Une première proposition commerciale remise."
+      }
+    ],
+    "me": [
+      {
+        "title": "Je connais l'utilisateur",
+        "text": "Saint-Cyr, arme du Génie, sous-lieutenant de réserve au 1er RHP. Je sais ce qu'un chef de section attend d'un matériel, et comment parler aux militaires."
+      },
+      {
+        "title": "J'ai déjà vendu en partant de zéro",
+        "text": "Chez SetMeUp (Station F), bras droit du CEO : prospection à froid et tunnel de vente complet, jusqu'à la signature de partenariats."
+      },
+      {
+        "title": "Je sais lire un financement",
+        "text": "M2 Corporate Finance à l'EDHEC et stage chez WE DO GOOD : modélisation de financements présentés en comité d'investissement. Utile pour SAFE, le FEDef et les dossiers des acheteurs."
+      },
+      {
+        "title": "Je construis mes outils",
+        "text": "Ce radar en est la preuve : une collecte automatique, une notation transparente, mis à jour chaque semaine sans intervention."
+      }
+    ]
+  },
+  "notices": [
+    {
+      "id": "881923-2026",
+      "title": "Nabava plovila za uklanjanje onečišćenja i opreme",
+      "buyer": "MINISTARSTVO UNUTARNJIH POSLOVA",
+      "countries": [
+        "HRV"
+      ],
+      "published": "2026-12-18",
+      "deadline": "2027-01-15",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 4534400.0,
+      "currency": "EUR",
+      "value_eur": 4534400,
+      "cpv": [
+        "34113200",
+        "34512000",
+        "34513600",
+        "34711200",
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/881923-2026",
+      "history": [
+        {
+          "date": "2026-10-16",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/718660-2026"
+        },
+        {
+          "date": "2026-11-17",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/797404-2026"
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/852422-2026"
+        }
+      ]
+    },
+    {
+      "id": "848738-2026",
+      "title": "Reparatur SeaCat (Autonomes Unterwasser Fahrzeug)",
+      "buyer": "Deutsches Zentrum für Luft- und Raumfahrt e.V. (DLR)",
+      "countries": [
+        "DEU"
+      ],
+      "published": "2026-12-07",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [
+        "TKMS MARIDAN ApS"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/848738-2026"
+    },
+    {
+      "id": "836733-2026",
+      "title": "Purchase of a high-quality autonomous underwater vehicle (glider)",
+      "buyer": "University of Turku",
+      "countries": [
+        "FIN"
+      ],
+      "published": "2026-12-02",
+      "deadline": "2026-12-29",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 95617.0,
+      "currency": "EUR",
+      "value_eur": 95617,
+      "cpv": [
+        "35512400",
+        "38000000",
+        "38290000",
+        "38292000",
+        "38296000"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/836733-2026"
+    },
+    {
+      "id": "828233-2026",
+      "title": "Long range AUV",
+      "buyer": "NTNU",
+      "countries": [
+        "NOR"
+      ],
+      "published": "2026-11-30",
+      "deadline": "2027-01-07",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512000",
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/828233-2026"
+    },
+    {
+      "id": "823112-2026",
+      "title": "Suministro de un vehículo autónomo no tripulado.",
+      "buyer": "Dirección del Consorcio para el Diseño, la Construcción, el Equipamiento y la Explotación de la Plataforma Oceánica de Canarias",
+      "countries": [
+        "ESP"
+      ],
+      "published": "2026-11-26",
+      "deadline": "2025-09-09",
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 349995.0,
+      "currency": "EUR",
+      "value_eur": 349995,
+      "cpv": [
+        "35512400",
+        "38290000"
+      ],
+      "sector": "civil",
+      "winners": [
+        "GRAFINTA S.A"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/823112-2026",
+      "history": [
+        {
+          "date": "2025-08-11",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/524154-2025"
+        },
+        {
+          "date": "2025-11-03",
+          "kind": "Marché attribué",
+          "url": "https://ted.europa.eu/en/notice/-/detail/726277-2025"
+        }
+      ]
+    },
+    {
+      "id": "824443-2026",
+      "title": "Utökad anskaffning AUV MCM Bärbar",
+      "buyer": "FMV",
+      "countries": [
+        "SWE"
+      ],
+      "published": "2026-11-26",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 13671924.0,
+      "currency": "SEK",
+      "value_eur": 1203129,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [
+        "Teledyne Gavia"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/824443-2026"
+    },
+    {
+      "id": "800540-2026",
+      "title": "Acquisition de drones navals et de leurs capteurs aériens et sous-marins",
+      "buyer": "EPSCP-GE ENSTA Campus Brest",
+      "countries": [
+        "FRA"
+      ],
+      "published": "2026-11-18",
+      "deadline": "2026-11-25",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "32570000",
+        "35512400",
+        "38112100",
+        "38114000",
+        "38296000"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/800540-2026",
+      "history": [
+        {
+          "date": "2026-10-27",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/744423-2026"
+        }
+      ]
+    },
+    {
+      "id": "784643-2026",
+      "title": "Remotely Operated Vehicle (ROV)",
+      "buyer": "GEOMAR Helmholtz-Zentrum für Ozeanforschung Kiel",
+      "countries": [
+        "DEU"
+      ],
+      "published": "2026-11-11",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [
+        "Soil Machine Dynamics Ltd."
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/784643-2026"
+    },
+    {
+      "id": "782726-2026",
+      "title": "CFT for the supply of Multi Modal ROV (and Accessories)",
+      "buyer": "Department of Defence",
+      "countries": [
+        "IRL"
+      ],
+      "published": "2026-11-10",
+      "deadline": null,
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 2000000.0,
+      "currency": "EUR",
+      "value_eur": 2000000,
+      "cpv": [
+        "35512400",
+        "38820000",
+        "43135000"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/782726-2026"
+    },
+    {
+      "id": "769766-2026",
+      "title": "PROCEDURA APERTA, AI SENSI DELL&#8217;ART. 71 DEL D.LGS. N. 36/2023, SUDDIVISA IN DUE LOTTI, PER L&#8217;AFFIDAMENTO DELLA FORNITURA DI UN&#8217;INFRASTRUTTURA PER L&#8217;OSSERVATORIO GEOCHIMICO SOTTOMARINO - LOTTO 1- E PER LA FORNITURA DI UN REMOTE OPERATED VEHICLE (ROV) CON ACCESSORI- LOTTO 2 - PER MONITORAGGIO MARINO CAMPI FLEGREI, FINANZIATA NELL&#8217;AMBITO DEL PROGETTO ROSE.",
+      "buyer": "Istituto Nazionale di Geofisica e Vulcanologia",
+      "countries": [
+        "ITA"
+      ],
+      "published": "2026-11-05",
+      "deadline": "2026-03-06",
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 239000.0,
+      "currency": "EUR",
+      "value_eur": 239000,
+      "cpv": [
+        "32510000",
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [
+        "SUB SEA LED S.R.L."
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/769766-2026",
+      "history": [
+        {
+          "date": "2026-01-26",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/56903-2026"
+        }
+      ]
+    },
+    {
+      "id": "734698-2026",
+      "title": "CONTRATO DE SUMINISTROS PARA EL SEGUIMIENTO DE LA BIODIVERSIDAD Y MEJORA DE LA VIGILANCIA EN LA RN 2000 MARINA Y LITORAL EN LA COMUNIDAD AUTÓNOMA DE ANDALUCÍA (AND_63).",
+      "buyer": "CONSEJERIA DE SOSTENIBILIDAD Y MEDIO AMBIENTE",
+      "countries": [
+        "ESP"
+      ],
+      "published": "2026-10-23",
+      "deadline": "2026-04-21",
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 359615.2,
+      "currency": "EUR",
+      "value_eur": 359615,
+      "cpv": [
+        "30213200",
+        "35512400",
+        "35613000",
+        "37412200",
+        "38110000",
+        "38432000",
+        "38630000",
+        "38650000",
+        "43135000",
+        "44115000",
+        "44400000",
+        "63726620"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/734698-2026",
+      "history": [
+        {
+          "date": "2026-04-21",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/272295-2026"
+        }
+      ]
+    },
+    {
+      "id": "702779-2026",
+      "title": "Dynamiskt inköpssystem - Målspel",
+      "buyer": "FMV",
+      "countries": [
+        "SWE"
+      ],
+      "published": "2026-10-12",
+      "deadline": null,
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 500000000.0,
+      "currency": "SEK",
+      "value_eur": 44000000,
+      "cpv": [
+        "34740000",
+        "35210000",
+        "35512400",
+        "35600000",
+        "35613000",
+        "35613100"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/702779-2026"
+    },
+    {
+      "id": "677354-2026",
+      "title": "Fornitura e posa in opera di n. 1 sistema di ricerca subacquea",
+      "buyer": "Provincia Autonoma di Trento",
+      "countries": [
+        "ITA"
+      ],
+      "published": "2026-10-01",
+      "deadline": "2026-04-14",
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 649200.0,
+      "currency": "EUR",
+      "value_eur": 649200,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [
+        "Eurosportos Srl"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/677354-2026",
+      "history": [
+        {
+          "date": "2025-12-31",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/868533-2025"
+        },
+        {
+          "date": "2026-02-16",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/110120-2026"
+        },
+        {
+          "date": "2026-03-17",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/182477-2026"
+        }
+      ]
+    },
+    {
+      "id": "662443-2026",
+      "title": "Remote controlled underwater vessels (ROV)",
+      "buyer": "NTNU",
+      "countries": [
+        "NOR"
+      ],
+      "published": "2026-09-25",
+      "deadline": "2026-06-05",
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400",
+        "63726620"
+      ],
+      "sector": "civil",
+      "winners": [
+        "Blueye Robotics AS"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/662443-2026",
+      "history": [
+        {
+          "date": "2026-05-05",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/307867-2026"
+        }
+      ]
+    },
+    {
+      "id": "637726-2026",
+      "title": "DOSTAWA BEZZAŁOGOWEGO POJAZDU PODWODNEGO DO OCENY KONSTRUKCJI I POBIERANIA PRÓBEK ORAZ ROZPOZNANIA PODWODNEGO DLA LABORATORIUM BADAWCZEGO WIG",
+      "buyer": "Wojskowa Akademia Techniczna im. Jarosława Dąbrowskiego",
+      "countries": [
+        "POL"
+      ],
+      "published": "2026-09-16",
+      "deadline": "2026-07-30",
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 952383.0,
+      "currency": "PLN",
+      "value_eur": 223810,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [
+        "ENAMOR Sp. z o. o."
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/637726-2026",
+      "history": [
+        {
+          "date": "2026-06-30",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/448353-2026"
+        },
+        {
+          "date": "2026-07-01",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/451640-2026"
+        }
+      ]
+    },
+    {
+      "id": "629083-2026",
+      "title": "ACQUISIZIONE DI CESOIE ESPLOSIVE OMOLOGATE",
+      "buyer": "DIREZIONE DEGLI ARMAMENTI NAVALI (NAVARM)",
+      "countries": [
+        "ITA"
+      ],
+      "published": "2026-09-11",
+      "deadline": "2026-10-19",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 1780000.0,
+      "currency": "EUR",
+      "value_eur": 1780000,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/629083-2026"
+    },
+    {
+      "id": "610585-2026",
+      "title": "Dostawa 2 kpl. modułu kamery stereoskopowej do pojazdów podwodnych ROV t. V8 M500.",
+      "buyer": "Komenda Portu Wojennego Gdynia",
+      "countries": [
+        "POL"
+      ],
+      "published": "2026-09-04",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 2997735.32,
+      "currency": "PLN",
+      "value_eur": 704468,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [
+        "ENAMOR Sp. z o.o."
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/610585-2026",
+      "history": [
+        {
+          "date": "2026-05-13",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/327137-2026"
+        }
+      ]
+    },
+    {
+      "id": "609924-2026",
+      "title": "Anskaffelse af undervandsrobotter (ROV-system)",
+      "buyer": "Forsvarsministeriets Materiel- og Indkøbsstyrelse",
+      "countries": [
+        "DNK"
+      ],
+      "published": "2026-09-04",
+      "deadline": null,
+      "kind_code": "veat",
+      "kind": "Attribution directe (VEAT)",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/609924-2026",
+      "history": [
+        {
+          "date": "2026-08-25",
+          "kind": "Attribution directe (VEAT)",
+          "url": "https://ted.europa.eu/en/notice/-/detail/585766-2026"
+        },
+        {
+          "date": "2026-09-03",
+          "kind": "Attribution directe (VEAT)",
+          "url": "https://ted.europa.eu/en/notice/-/detail/608107-2026"
+        }
+      ]
+    },
+    {
+      "id": "584413-2026",
+      "title": "Anskaffelse af undervandsdroner (AUV-system)",
+      "buyer": "Forsvarsministeriets Materiel- og Indkøbsstyrelse",
+      "countries": [
+        "DNK"
+      ],
+      "published": "2026-08-25",
+      "deadline": null,
+      "kind_code": "veat",
+      "kind": "Attribution directe (VEAT)",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/584413-2026"
+    },
+    {
+      "id": "565155-2026",
+      "title": "Aquisição de um Módulo de Veículo Subaquático Operado Remotamente (ROV) para o Navio de Investigação da Região Autónoma dos Açores",
+      "buyer": "Direção Regional das Pescas",
+      "countries": [
+        "PRT"
+      ],
+      "published": "2026-08-14",
+      "deadline": null,
+      "kind_code": "can-modif",
+      "kind": "Modification de marché",
+      "value": 4499335.0,
+      "currency": "EUR",
+      "value_eur": 4499335,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/565155-2026",
+      "history": [
+        {
+          "date": "2026-06-19",
+          "kind": "Modification de marché",
+          "url": "https://ted.europa.eu/en/notice/-/detail/423204-2026"
+        }
+      ]
+    },
+    {
+      "id": "525183-2026",
+      "title": "Acquisition de douze (12) Underwater Remotely Operated Vehicles (UW ROV) au profit des plongeurs du génie, du Service d’Enlèvement et de Destruction des Engins Explosifs (SEDEE), du groupe Naval Mine Warfare (NMW Gp) et du Special Forces Group (SF Gp), ainsi que les accessoires nécessaires, les pièces de rechanges, les outils spécifiques, la documentation, la formation.",
+      "buyer": "Ministère de la Défense",
+      "countries": [
+        "BEL"
+      ],
+      "published": "2026-07-29",
+      "deadline": null,
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/525183-2026"
+    },
+    {
+      "id": "513166-2026",
+      "title": "Suministro con instalación de equipos y sensores para mejora de la capacidad del Servicio Periférico de Drones (SPID) del Instituto de Investigaciones Marinas (INMAR) de la Universidad de Cádiz. Referencia EQC2024-007920-P, financiado por MCIU/AEI/10.13039/501100011033/UE, FEDER. Desglosado en 6 lotes.",
+      "buyer": "Rectorado de la Universidad de Cádiz",
+      "countries": [
+        "ESP"
+      ],
+      "published": "2026-07-24",
+      "deadline": "2026-04-24",
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 88429.95,
+      "currency": "EUR",
+      "value_eur": 88430,
+      "cpv": [
+        "35512400",
+        "35613000",
+        "38290000"
+      ],
+      "sector": "civil",
+      "winners": [
+        "SPH Engineering, SIA"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/513166-2026",
+      "history": [
+        {
+          "date": "2026-04-13",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/248706-2026"
+        },
+        {
+          "date": "2026-07-01",
+          "kind": "Marché attribué",
+          "url": "https://ted.europa.eu/en/notice/-/detail/449324-2026"
+        },
+        {
+          "date": "2026-07-02",
+          "kind": "Marché attribué",
+          "url": "https://ted.europa.eu/en/notice/-/detail/453266-2026"
+        }
+      ]
+    },
+    {
+      "id": "511627-2026",
+      "title": "procedura aperta",
+      "buyer": "GUARDIA DI FINANZA",
+      "countries": [
+        "ITA"
+      ],
+      "published": "2026-07-23",
+      "deadline": "2026-08-24",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 8832000.0,
+      "currency": "EUR",
+      "value_eur": 8832000,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/511627-2026"
+    },
+    {
+      "id": "504841-2026",
+      "title": "Inspectieklasse ROV",
+      "buyer": "Rijkswaterstaat Centrale Informatievoorziening",
+      "countries": [
+        "NLD"
+      ],
+      "published": "2026-07-21",
+      "deadline": null,
+      "kind_code": "pmc",
+      "kind": "pmc",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400",
+        "38290000",
+        "71354500",
+        "71630000"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/504841-2026"
+    },
+    {
+      "id": "464425-2026",
+      "title": "Acquisition de ROV légers d’interventions sous-marines et leurs accessoires pour la Marine nationale.",
+      "buyer": "MARINE/DCSSF/DSSF/Brest",
+      "countries": [
+        "FRA"
+      ],
+      "published": "2026-07-06",
+      "deadline": null,
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 11600000.0,
+      "currency": "EUR",
+      "value_eur": 11600000,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/464425-2026"
+    },
+    {
+      "id": "403008-2026",
+      "title": "Anskaffelse af supplerende Gavia Sonar Training Target",
+      "buyer": "Danish Ministry of Defence Acquisition and Logistics Organisation",
+      "countries": [
+        "DNK"
+      ],
+      "published": "2026-06-12",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 6500000.0,
+      "currency": "DKK",
+      "value_eur": 871000,
+      "cpv": [
+        "35000000",
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [
+        "Teledyne Gavia ehf."
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/403008-2026"
+    },
+    {
+      "id": "405801-2026",
+      "title": "Fornitura di nr. 16 (sedici) veicoli subacquei Remotely Operated Vehicle (R.O.V.) per le esigenze della componente subacquea del Corpo",
+      "buyer": "CENTRO NAVALE GUARDIA DI FINANZA",
+      "countries": [
+        "ITA"
+      ],
+      "published": "2026-06-12",
+      "deadline": "2026-07-16",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 8832000.0,
+      "currency": "EUR",
+      "value_eur": 8832000,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/405801-2026"
+    },
+    {
+      "id": "390586-2026",
+      "title": "RFI - SPVDS",
+      "buyer": "Ministerie van Defensie",
+      "countries": [
+        "NLD"
+      ],
+      "published": "2026-06-08",
+      "deadline": null,
+      "kind_code": "pin-only",
+      "kind": "Annonce de préinformation",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "34520000",
+        "34521000",
+        "35120000",
+        "35513100",
+        "35700000",
+        "38113000",
+        "38634000",
+        "73100000",
+        "73300000"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "texte : \"mine countermeasure\"",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/390586-2026"
+    },
+    {
+      "id": "382576-2026",
+      "title": "RFI - AUV (Autonomous Underwater Vehicle)",
+      "buyer": "Totalförsvarets Forskningsinstitut, Foi",
+      "countries": [
+        "SWE"
+      ],
+      "published": "2026-06-04",
+      "deadline": null,
+      "kind_code": "pin-only",
+      "kind": "Annonce de préinformation",
+      "value": 2000000.0,
+      "currency": "SEK",
+      "value_eur": 176000,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/382576-2026"
+    },
+    {
+      "id": "352482-2026",
+      "title": "Suministro de un vehículo submarino operado a control remoto (ROV) con sistemas de navegación y monitorización integrados, para la dotación inicial del Centro de Innovación en Tecnologías de la Fabricación Avanzada (CFA), en Puerto Real, Cádiz",
+      "buyer": "Agencia de Innovación y Desarrollo de Andalucía",
+      "countries": [
+        "ESP"
+      ],
+      "published": "2026-05-22",
+      "deadline": "2025-06-02",
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 349000.0,
+      "currency": "EUR",
+      "value_eur": 349000,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [
+        "QSTAR S.L.U."
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/352482-2026",
+      "history": [
+        {
+          "date": "2025-05-02",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/282746-2025"
+        }
+      ]
+    },
+    {
+      "id": "338250-2026",
+      "title": "Acquisition of Man-Portable Remotely Operated Underwater Vehicles",
+      "buyer": "Forsvarsministeriets Materiel- og Indkøbsstyrelse",
+      "countries": [
+        "DNK"
+      ],
+      "published": "2026-05-18",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 36000000.0,
+      "currency": "DKK",
+      "value_eur": 4824000,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [
+        "Precision Technic Defence"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/338250-2026",
+      "history": [
+        {
+          "date": "2025-12-15",
+          "kind": "Attribution directe (VEAT)",
+          "url": "https://ted.europa.eu/en/notice/-/detail/829665-2025"
+        }
+      ]
+    },
+    {
+      "id": "303074-2026",
+      "title": "Diving system for mine clearance operations",
+      "buyer": "FMV",
+      "countries": [
+        "SWE"
+      ],
+      "published": "2026-05-04",
+      "deadline": null,
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 250000000.0,
+      "currency": "SEK",
+      "value_eur": 22000000,
+      "cpv": [
+        "37412241"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "texte : \"mine countermeasure\"",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/303074-2026",
+      "history": [
+        {
+          "date": "2026-03-26",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/207177-2026"
+        },
+        {
+          "date": "2026-04-09",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/243563-2026"
+        }
+      ]
+    },
+    {
+      "id": "286123-2026",
+      "title": "Herstellung und Lieferung eines Bergungs-ROV Systems für die Bergung von auf dem Meeresboden befestigten ozeanographischen Verankerungen in eisbedeckten Ozeanen",
+      "buyer": "Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung",
+      "countries": [
+        "DEU"
+      ],
+      "published": "2026-04-27",
+      "deadline": "2026-05-26",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/286123-2026"
+    },
+    {
+      "id": "168111-2026",
+      "title": "RGT LAGUNARI- FORNITURA N°3DIVE PROPULSION VEHICLE",
+      "buyer": "COMANDO BRIGATA DI CAVALLERIA POZZUOLO DEL FRIULI",
+      "countries": [
+        "ITA"
+      ],
+      "published": "2026-03-11",
+      "deadline": null,
+      "kind_code": "pmc",
+      "kind": "pmc",
+      "value": 251508.5,
+      "currency": "EUR",
+      "value_eur": 251508,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/168111-2026"
+    },
+    {
+      "id": "160597-2026",
+      "title": "Marked dialogue regarding underwater sensor and payloade package",
+      "buyer": "Danish Ministry of Defence Acquisition and Logistics Organisation",
+      "countries": [
+        "DNK"
+      ],
+      "published": "2026-03-09",
+      "deadline": null,
+      "kind_code": "pin-only",
+      "kind": "Annonce de préinformation",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35000000",
+        "35512400",
+        "43135000"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/160597-2026"
+    },
+    {
+      "id": "154435-2026",
+      "title": "Moduł sprzętowy do realizacji szkoleń z zakresu ratownictwa wodno-nurkowego z bankiem powietrza, systemem łączności, sprzętem asekuracyjnym i monitorującym - 2 szt.",
+      "buyer": "Zachodniopomorski Komendant Wojewódzki Państwowej Straży Pożarnej",
+      "countries": [
+        "POL"
+      ],
+      "published": "2026-03-05",
+      "deadline": "2025-12-18",
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 1730528.46,
+      "currency": "PLN",
+      "value_eur": 406674,
+      "cpv": [
+        "32570000",
+        "33192160",
+        "34522300",
+        "34711200",
+        "35100000",
+        "35110000",
+        "35112000",
+        "35112100",
+        "35113000",
+        "35113400",
+        "35120000",
+        "35125300",
+        "35512400",
+        "37412220",
+        "37412240",
+        "37412241",
+        "37412242",
+        "42123400",
+        "42716000",
+        "44615000",
+        "45300000"
+      ],
+      "sector": "civil",
+      "winners": [
+        "Ocean-Tech Sp. z o.o."
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/154435-2026",
+      "history": [
+        {
+          "date": "2025-11-10",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/743813-2025"
+        },
+        {
+          "date": "2025-12-09",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/815147-2025"
+        },
+        {
+          "date": "2025-12-12",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/828524-2025"
+        }
+      ]
+    },
+    {
+      "id": "123447-2026",
+      "title": "Aquisição de ROV, com capacidade para mergulhar até aos 1000m de profundidade e incluindo:",
+      "buyer": "Instituto Português do Mar e da Amosfera, I.P.",
+      "countries": [
+        "PRT"
+      ],
+      "published": "2026-02-20",
+      "deadline": "2025-03-28",
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 311301.47,
+      "currency": "EUR",
+      "value_eur": 311301,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [
+        "IBERAGAR - Sociedade Luso-Espanhola de Coloides Marinhos, S.A."
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/123447-2026",
+      "history": [
+        {
+          "date": "2025-02-28",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/135097-2025"
+        }
+      ]
+    },
+    {
+      "id": "68074-2026",
+      "title": "ΔΙΑΚΗΡΥΞΗ ΔΙΕΘΝΟΥΣ ΑΝΟΙΚΤΗΣ ΔΙΑΔΙΚΑΣΙΑΣ ΔΗΜΟΣΙΑΣ ΣΥΜΒΑΣΗΣ ΜΕ ΧΡΗΣΗ ΗΛΕΚΤΡΟΝΙΚΩΝ ΜΕΣΩΝ ΓΙΑ ΤΗΝ ΠΡΟΜΗΘΕΙΑ ΚΑΙ ΕΓΚΑΤΑΣΤΑΣΗ ΚΑΙ ΛΕΙΤΟΥΡΓΙΑ ΟΛΟΚΛΗΡΩΜΕΝΟΥ ΣΥΣΤΗΜΑΤΟΣ ΥΠΟΒΡΥΧΙΟΥ ΡΟΜΠΟΤΙΚΟΥ ΟΧΗΜΑΤΟΣ ΓΙΑ ΒΑΘ",
+      "buyer": "Ελληνικό Κέντρο Θαλασσίων Ερευνών",
+      "countries": [
+        "GRC"
+      ],
+      "published": "2026-01-30",
+      "deadline": null,
+      "kind_code": "can-modif",
+      "kind": "Modification de marché",
+      "value": 4495207.0,
+      "currency": "EUR",
+      "value_eur": 4495207,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [
+        "SOIL MACHINE DYNAMICS LTD"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/68074-2026",
+      "history": [
+        {
+          "date": "2025-06-13",
+          "kind": "Marché attribué",
+          "url": "https://ted.europa.eu/en/notice/-/detail/384434-2025"
+        }
+      ]
+    },
+    {
+      "id": "62508-2026",
+      "title": "Framework agreement for supply and service of drones",
+      "buyer": "Statnett SF",
+      "countries": [
+        "NOR"
+      ],
+      "published": "2026-01-28",
+      "deadline": null,
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 35000000.0,
+      "currency": "NOK",
+      "value_eur": 3010000,
+      "cpv": [
+        "35512400",
+        "35613000"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/62508-2026"
+    },
+    {
+      "id": "811828-2025",
+      "title": "Autonomous Underwater Vehicle (AUV)",
+      "buyer": "Göteborgs universitet",
+      "countries": [
+        "SWE"
+      ],
+      "published": "2025-12-08",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 56000000.0,
+      "currency": "SEK",
+      "value_eur": 4928000,
+      "cpv": [
+        "34930000",
+        "35512400",
+        "43135000"
+      ],
+      "sector": "civil",
+      "winners": [
+        "Kongsberg Discovery AS"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/811828-2025",
+      "history": [
+        {
+          "date": "2025-04-16",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/250102-2025"
+        }
+      ]
+    },
+    {
+      "id": "801750-2025",
+      "title": "Gleiter",
+      "buyer": "Universität Bremen - Zentraler Einkauf",
+      "countries": [
+        "DEU"
+      ],
+      "published": "2025-12-03",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [
+        "J. Bornhöft Industriegeräte GmbH"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/801750-2025"
+    },
+    {
+      "id": "797943-2025",
+      "title": "Rahmen",
+      "buyer": "Universität Bremen - Zentraler Einkauf",
+      "countries": [
+        "DEU"
+      ],
+      "published": "2025-12-02",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [
+        "Bauer Maschinen GmbH"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/797943-2025"
+    },
+    {
+      "id": "796094-2025",
+      "title": "Rammeaftale på service og vedligehold af Gavia Sonar Training Target",
+      "buyer": "Danish Ministry of Defence Acquisition and Logistics Organisation",
+      "countries": [
+        "DNK"
+      ],
+      "published": "2025-12-01",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 27000000.0,
+      "currency": "DKK",
+      "value_eur": 3618000,
+      "cpv": [
+        "35512000",
+        "35512400",
+        "50600000"
+      ],
+      "sector": "defence",
+      "winners": [
+        "Teledyne Gavia ehf."
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/796094-2025",
+      "history": [
+        {
+          "date": "2025-07-14",
+          "kind": "Attribution directe (VEAT)",
+          "url": "https://ted.europa.eu/en/notice/-/detail/458071-2025"
+        }
+      ]
+    },
+    {
+      "id": "788188-2025",
+      "title": "ΑΝΟΙΧΤΟΣ ΔΙΕΘΝΗΣ ΗΛΕΚΤΡΟΝΙΚΟΣ ΔΙΑΓΩΝΙΣΜΟΣ ΓΙΑ ΤΗΝ ΠΡΟΜΗΘΕΙΑ ΕΡΕΥΝΗΤΙΚΟΥ, ΕΡΓΑΣΤΗΡΙΑΚΟΥ ΚΑΙ ΕΚΠΑΙΔΕΥΤΙΚΟΥ ΕΞΟΠΛΙΣΜΟΥ",
+      "buyer": "ΕΙΔΙΚΟΣ ΛΟΓΑΡΙΑΣΜΟΣ ΚΟΝΔΥΛΙΩΝ ΕΡΕΥΝΑΣ ΙΟΝΙΟΥ ΠΑΝΕΠΙΣΤΗΜΙΟΥ (ΕΛΚΕ ΙΠ)",
+      "countries": [
+        "GRC"
+      ],
+      "published": "2025-11-27",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 1233513.33,
+      "currency": "EUR",
+      "value_eur": 1233513,
+      "cpv": [
+        "30000000",
+        "30200000",
+        "30220000",
+        "30230000",
+        "30234000",
+        "30237000",
+        "31000000",
+        "31712110",
+        "31720000",
+        "32232000",
+        "32322000",
+        "32420000",
+        "33120000",
+        "33141620",
+        "35125100",
+        "35512400",
+        "35613000",
+        "38000000",
+        "38120000",
+        "38344000",
+        "38518200",
+        "38520000",
+        "38650000",
+        "38652100",
+        "42991200",
+        "48000000",
+        "48451000",
+        "48460000",
+        "48463000"
+      ],
+      "sector": "civil",
+      "winners": [
+        "ΚΩΝΣΤΑΝΤΙΝΟΣ ΟΙΚΟΝΟΜΟΥ ΔΙΕΘΝΗΣ ΕΡΓΑΣΤΗΡΙΑΚΟΣ ΕΞΟΠΛΙΣΜΟΣ ΕΠΕ",
+        "T4I ENGINEERING ΙΚΕ",
+        "SPECTRATECH AE",
+        "NETSCOPE SOLUTIONS ΑΕ",
+        "Γ.Σ. ΜΑΣΤΟΡΑΚΗΣ - Ν.Ι. ΚΩΣΤΑΚΗΣ ΕΠΕ",
+        "COMART AE"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/788188-2025"
+    },
+    {
+      "id": "707385-2025",
+      "title": "Call-for-Tenders under accelerated open procedure for the supply, delivery commissioning and calibration of 3 Autonomous Underwater Vehicles",
+      "buyer": "University College Cork",
+      "countries": [
+        "IRL"
+      ],
+      "published": "2025-10-27",
+      "deadline": "2025-08-13",
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 243167.0,
+      "currency": "EUR",
+      "value_eur": 243167,
+      "cpv": [
+        "34511100",
+        "34930000",
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [
+        "SEABER"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/707385-2025",
+      "history": [
+        {
+          "date": "2025-07-24",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/484968-2025"
+        }
+      ]
+    },
+    {
+      "id": "697709-2025",
+      "title": "Remotely operated and autonomous underwater vehicles (ROV/AUV) (underwater drones)",
+      "buyer": "Ministerie van Defensie",
+      "countries": [
+        "NLD"
+      ],
+      "published": "2025-10-22",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 26400000.0,
+      "currency": "EUR",
+      "value_eur": 26400000,
+      "cpv": [
+        "35512400",
+        "35700000",
+        "37412200",
+        "37412240"
+      ],
+      "sector": "defence",
+      "winners": [
+        "Strategic Robotic Systems, Inc",
+        "Blueye Robotics AS",
+        "Strategic Robotic Systems"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/697709-2025"
+    },
+    {
+      "id": "687074-2025",
+      "title": "Développement et réalisation de véhicules autonomes sous-marins (AUV) dotés d'un sonar multi-aspects pour le programme « système de lutte anti mines futur » (SLAMF) au profit de la Marine nationale, réalisation du maintien en condition opérationnelle (MCO) et de prestations associées.",
+      "buyer": "Direction Générale de l’Armement / DOMN / Service des achats d'armement",
+      "countries": [
+        "FRA"
+      ],
+      "published": "2025-10-20",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 250000000.0,
+      "currency": "EUR",
+      "value_eur": 250000000,
+      "cpv": [
+        "43135000"
+      ],
+      "sector": "defence",
+      "winners": [
+        "THALES DMS France SAS",
+        "EXAIL Robotics"
+      ],
+      "matched_by": "texte : \"lutte anti-mines\"",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/687074-2025"
+    },
+    {
+      "id": "672402-2025",
+      "title": "AUV 6000m",
+      "buyer": "Universität Bremen - Zentraler Einkauf",
+      "countries": [
+        "DEU"
+      ],
+      "published": "2025-10-14",
+      "deadline": "2025-09-05",
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [
+        "Kongsberg Discovery AS"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/672402-2025",
+      "history": [
+        {
+          "date": "2025-08-07",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/518733-2025"
+        },
+        {
+          "date": "2025-08-08",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/520042-2025"
+        }
+      ]
+    },
+    {
+      "id": "647159-2025",
+      "title": "Drones and drone equipment",
+      "buyer": "INNLANDET FYLKESKOMMUNE",
+      "countries": [
+        "NOR"
+      ],
+      "published": "2025-10-03",
+      "deadline": "2025-11-05",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 8000000.0,
+      "currency": "NOK",
+      "value_eur": 688000,
+      "cpv": [
+        "34730000",
+        "34731000",
+        "35512400",
+        "35613000"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/647159-2025"
+    },
+    {
+      "id": "632889-2025",
+      "title": "Provision of underwater services",
+      "buyer": "European Maritime Safety Agency",
+      "countries": [
+        "PRT"
+      ],
+      "published": "2025-09-29",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 20000000.0,
+      "currency": "EUR",
+      "value_eur": 20000000,
+      "cpv": [
+        "35512400",
+        "63726620",
+        "71351923",
+        "71351924"
+      ],
+      "sector": "civil",
+      "winners": [
+        "ACSM SHIPPING CO SOCIEDAD LIMITADA"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/632889-2025"
+    },
+    {
+      "id": "633615-2025",
+      "title": "3025009036 - Aquisição Veículo Subaquático ROV MCM",
+      "buyer": "Ministério da Defesa Nacional - Marinha",
+      "countries": [
+        "PRT"
+      ],
+      "published": "2025-09-29",
+      "deadline": "2025-10-25",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 411050.8,
+      "currency": "EUR",
+      "value_eur": 411051,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/633615-2025"
+    },
+    {
+      "id": "615122-2025",
+      "title": "GARA APERTA PER L’AFFIDAMENTO DELLA FORNITURA “DI STRUMENTAZIONE DA DESTINARE ALLE AREE MARINE PROTETTE”",
+      "buyer": "INVITALIA",
+      "countries": [
+        "ITA"
+      ],
+      "published": "2025-09-19",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 13971080.29,
+      "currency": "EUR",
+      "value_eur": 13971080,
+      "cpv": [
+        "30230000",
+        "32323300",
+        "34114000",
+        "34711200",
+        "35512400",
+        "38424000",
+        "38434200",
+        "38636000",
+        "79961320"
+      ],
+      "sector": "civil",
+      "winners": [
+        "MANDATARIA IROV - UNDERWATER SERVICES DI STASI MAURO & C. S.A.S.",
+        "MANDANTE 1 3D RESEARCH SRL",
+        "AUSILIARIA 1 NAOS LAB S.r.l.",
+        "OPERATORE SINGOLO Kongsberg Maritime Italy SRL",
+        "OPERATORE SINGOLO 3D TARGET SRL",
+        "OPERATORE SINGOLO EASYDIVE S.R.L"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/615122-2025"
+    },
+    {
+      "id": "607711-2025",
+      "title": "optische Inspektion großkalibriger Trinkwasserleitungen - Konzeptentwicklung und Anwendung",
+      "buyer": "Zweckverband Bodensee-Wasserversorgung",
+      "countries": [
+        "DEU"
+      ],
+      "published": "2025-09-17",
+      "deadline": null,
+      "kind_code": "cn-social",
+      "kind": "Appel d'offres",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400",
+        "71351924"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/607711-2025"
+    },
+    {
+      "id": "600703-2025",
+      "title": "Fourniture de moyens nautiques et d'interventions, options, équipements optionnels, pièces de rechange et exécution de prestations annexes",
+      "buyer": "Union des Groupements d'Achats Publics",
+      "countries": [
+        "FRA"
+      ],
+      "published": "2025-09-15",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 705500000.0,
+      "currency": "EUR",
+      "value_eur": 705500000,
+      "cpv": [
+        "34144213",
+        "34521000",
+        "34930000",
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [
+        "SILLINGER",
+        "ZEPPELIN",
+        "ZODIAC MILPRO INTERNATIONAL",
+        "KENKIZ MARINE",
+        "LITTORAL",
+        "CHANTIER NAVAL DELAVERGNE, Co-traitants : GWEN SERVICES - Etablissements POCHON :"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/600703-2025"
+    },
+    {
+      "id": "532320-2025",
+      "title": "Market consultation - ISR USV",
+      "buyer": "Ministerie van Defensie",
+      "countries": [
+        "NLD"
+      ],
+      "published": "2025-08-14",
+      "deadline": null,
+      "kind_code": "pin-only",
+      "kind": "Annonce de préinformation",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "34510000",
+        "35512400",
+        "35613000",
+        "72231000"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/532320-2025"
+    },
+    {
+      "id": "462313-2025",
+      "title": "Underwater drones (ROV)",
+      "buyer": "Tolletaten",
+      "countries": [
+        "NOR"
+      ],
+      "published": "2025-07-15",
+      "deadline": "2025-05-22",
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 6000000.0,
+      "currency": "NOK",
+      "value_eur": 516000,
+      "cpv": [
+        "35512000",
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [
+        "Blueye Robotics"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/462313-2025",
+      "history": [
+        {
+          "date": "2025-04-16",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/248240-2025"
+        }
+      ]
+    },
+    {
+      "id": "398426-2025",
+      "title": "G 396 – GARA EUROPEA A PROCEDURA RISTRETTA DEMATERIALIZZATA NEL SETTORE DELLA DIFESA E SICUREZZA PER L’ACQUISIZIONE DI NR.3 BERSAGLI SUBACQUEI AUTONOMI",
+      "buyer": "DIREZIONE NAZIONALE DEGLI ARMAMENTI",
+      "countries": [
+        "ITA"
+      ],
+      "published": "2025-06-19",
+      "deadline": null,
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 1670000.0,
+      "currency": "EUR",
+      "value_eur": 1670000,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/398426-2025",
+      "history": [
+        {
+          "date": "2025-06-17",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/389087-2025"
+        }
+      ]
+    },
+    {
+      "id": "394056-2025",
+      "title": "Aquisição de um Módulo de Veículo Subaquático Operado Remotamente (ROV) - PRR",
+      "buyer": "Direção Regional das Pescas",
+      "countries": [
+        "PRT"
+      ],
+      "published": "2025-06-18",
+      "deadline": "2025-05-02",
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 4499335.0,
+      "currency": "EUR",
+      "value_eur": 4499335,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [
+        "Omil & Gonzalez S.L"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/394056-2025",
+      "history": [
+        {
+          "date": "2025-04-03",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/216775-2025"
+        }
+      ]
+    },
+    {
+      "id": "390732-2025",
+      "title": "JEMAN. - Acuerdo Marco MIXTO DE SUMINISTROS para el Mantenimiento y actualización de las capacidades del Vehículo (ROV) de la marca SAAB SEAYE modelo Leopard a lo largo de su ciclo de vida. 2018AR025S",
+      "buyer": "Intendente de Cartagena",
+      "countries": [
+        "ESP"
+      ],
+      "published": "2025-06-17",
+      "deadline": "2025-05-07",
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 800000.0,
+      "currency": "EUR",
+      "value_eur": 800000,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [
+        "MARINE VISION, S.L."
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/390732-2025",
+      "history": [
+        {
+          "date": "2025-04-08",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/226080-2025"
+        }
+      ]
+    },
+    {
+      "id": "381061-2025",
+      "title": "ROVs with additional services to the SON network",
+      "buyer": "SVERIGES LANTBRUKSUNIVERSITET",
+      "countries": [
+        "SWE"
+      ],
+      "published": "2025-06-12",
+      "deadline": "2025-05-09",
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 30000000.0,
+      "currency": "SEK",
+      "value_eur": 2640000,
+      "cpv": [
+        "35512400",
+        "38290000",
+        "71351924"
+      ],
+      "sector": "civil",
+      "winners": [
+        "Ocean Modules Sweden AB"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/381061-2025",
+      "history": [
+        {
+          "date": "2025-03-28",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/201971-2025"
+        },
+        {
+          "date": "2025-04-09",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/229472-2025"
+        },
+        {
+          "date": "2025-04-28",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/273401-2025"
+        }
+      ]
+    },
+    {
+      "id": "366047-2025",
+      "title": "ANSK-25-0571 Seaglider SGX",
+      "buyer": "UNIVERSITETET I BERGEN",
+      "countries": [
+        "NOR"
+      ],
+      "published": "2025-06-06",
+      "deadline": null,
+      "kind_code": "veat",
+      "kind": "Attribution directe (VEAT)",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400",
+        "38290000"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/366047-2025"
+    },
+    {
+      "id": "363506-2025",
+      "title": "Avviso_1_2025",
+      "buyer": "Direzione degli Armamenti Navali",
+      "countries": [
+        "ITA"
+      ],
+      "published": "2025-06-05",
+      "deadline": null,
+      "kind_code": "pin-only",
+      "kind": "Annonce de préinformation",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "24600000",
+        "24612000",
+        "34500000",
+        "34522450",
+        "34950000",
+        "34955000",
+        "35500000",
+        "35512400",
+        "37400000",
+        "37412241",
+        "38100000"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/363506-2025"
+    },
+    {
+      "id": "332617-2025",
+      "title": "ANSK-25-0511 Framework agreement ROV total supplier upgrades",
+      "buyer": "UNIVERSITETET I BERGEN",
+      "countries": [
+        "NOR"
+      ],
+      "published": "2025-05-23",
+      "deadline": null,
+      "kind_code": "veat",
+      "kind": "Attribution directe (VEAT)",
+      "value": 20000000.0,
+      "currency": "NOK",
+      "value_eur": 1720000,
+      "cpv": [
+        "34930000",
+        "35512400",
+        "38290000",
+        "38820000",
+        "50240000",
+        "50246300"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/332617-2025"
+    },
+    {
+      "id": "301675-2025",
+      "title": "Διακήρυξη Σύμβασης Προμήθειας Εξοπλισμού, με κριτήριο ανάθεσης την πλέον συμφέρουσα από οικονομική άποψη προσφορά βάσει τιμής, στις θεματικές περιοχές «Ψηφιακός Μετασχηματισμός και Αλγόριθμοι», «Μεταφορές και Εφοδιαστική Αλυσίδα» και «Κοινωνία της Γνώσης, Σύγχρονες Ανισότητες και Καινοτόμες Προσεγγίσεις στις Ανθρωπιστικές και Κοινωνικές Επιστήμες",
+      "buyer": "ΕΛΚΕ ΠΑΝΕΠΙΣΤΗΜΙΟΥ ΑΙΓΑΙΟΥ",
+      "countries": [
+        "GRC"
+      ],
+      "published": "2025-05-13",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 19300.0,
+      "currency": "EUR",
+      "value_eur": 19300,
+      "cpv": [
+        "30000000",
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [
+        "TREE COMPANY CORPORATION Α.Ε.Β.Ε. ΣΥΣΤΗΜΑΤΑ ΠΛΗΡΟΦΟΡΙΚΗΣ ΝΑΥΤΙΛΙΑΚΟΣ ΕΞΟΠΛΙΣΜΟΣ ΕΜΠΟΡΙΑ ΣΚΑΦΩΝ"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/301675-2025",
+      "history": [
+        {
+          "date": "2025-05-12",
+          "kind": "Marché attribué",
+          "url": "https://ted.europa.eu/en/notice/-/detail/300971-2025"
+        }
+      ]
+    },
+    {
+      "id": "282590-2025",
+      "title": "Weiterentwicklung eines multimodalen unbemannten Fahrzeugverbunds",
+      "buyer": "Helmut-Schmidt-Universität/Universität der Bundeswehr Hamburg (HSU/UniBw H)",
+      "countries": [
+        "DEU"
+      ],
+      "published": "2025-05-02",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 378150.0,
+      "currency": "EUR",
+      "value_eur": 378150,
+      "cpv": [
+        "34711200",
+        "35512400",
+        "38820000",
+        "48132000"
+      ],
+      "sector": "defence",
+      "winners": [
+        "Third Element Aviation GmbH"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/282590-2025",
+      "history": [
+        {
+          "date": "2025-01-13",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/21150-2025"
+        }
+      ]
+    },
+    {
+      "id": "266580-2025",
+      "title": "DNS pre bezpilotné lietadlá, príslušenstvo, náhradné diely a pozáručný servis",
+      "buyer": "Ministerstvo vnútra Slovenskej republiky",
+      "countries": [
+        "SVK"
+      ],
+      "published": "2025-04-25",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "31400000",
+        "32260000",
+        "34711200",
+        "34913000",
+        "35512400",
+        "38820000",
+        "50210000"
+      ],
+      "sector": "civil",
+      "winners": [
+        "EXIMA, spol. s r.o."
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/266580-2025",
+      "history": [
+        {
+          "date": "2025-01-24",
+          "kind": "Marché attribué",
+          "url": "https://ted.europa.eu/en/notice/-/detail/51015-2025"
+        },
+        {
+          "date": "2025-03-07",
+          "kind": "Marché attribué",
+          "url": "https://ted.europa.eu/en/notice/-/detail/150523-2025"
+        }
+      ]
+    },
+    {
+      "id": "253951-2025",
+      "title": "3 Stück Autonome Unterwasserfahrzeuge",
+      "buyer": "Deutsches Zentrum für Luft- und Raumfahrt e.V. (DLR)",
+      "countries": [
+        "DEU"
+      ],
+      "published": "2025-04-17",
+      "deadline": "2025-03-20",
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/253951-2025",
+      "history": [
+        {
+          "date": "2025-02-19",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/111114-2025"
+        }
+      ]
+    },
+    {
+      "id": "241762-2025",
+      "title": "Acquisition de drones 200m microAUV (Autonomous Underwater Vehicle) par le Shom",
+      "buyer": "EPA-SHOM",
+      "countries": [
+        "FRA"
+      ],
+      "published": "2025-04-14",
+      "deadline": "2025-05-22",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "34513550",
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/241762-2025"
+    },
+    {
+      "id": "231453-2025",
+      "title": "6002686720-PF167",
+      "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
+      "countries": [
+        "DEU"
+      ],
+      "published": "2025-04-10",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512000",
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [
+        "Bonner Eisenwaren Großhandel Wilhelm Nonnen"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/231453-2025"
+    },
+    {
+      "id": "228612-2025",
+      "title": "Marktconsultatie Remotely Operated underwater Vehicle (ROV)",
+      "buyer": "Veiligheidsregio Zuid-Holland Zuid",
+      "countries": [
+        "NLD"
+      ],
+      "published": "2025-04-09",
+      "deadline": null,
+      "kind_code": "pmc",
+      "kind": "pmc",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400",
+        "50800000"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/228612-2025"
+    },
+    {
+      "id": "230501-2025",
+      "title": "6002696839-PF188",
+      "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
+      "countries": [
+        "DEU"
+      ],
+      "published": "2025-04-09",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512000",
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [
+        "Global Logistics Support GmbH"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/230501-2025"
+    },
+    {
+      "id": "192074-2025",
+      "title": "Provision of underwater services",
+      "buyer": "European Maritime Safety Agency, EMSA - European Maritime Safety Agency",
+      "countries": [
+        "PRT"
+      ],
+      "published": "2025-03-25",
+      "deadline": "2025-05-27",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 20000000.0,
+      "currency": "EUR",
+      "value_eur": 20000000,
+      "cpv": [
+        "35512400",
+        "63726620",
+        "71351923",
+        "71351924"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/192074-2025"
+    },
+    {
+      "id": "171263-2025",
+      "title": "ANSK-24-0498 AUV",
+      "buyer": "UNIVERSITETET I BERGEN",
+      "countries": [
+        "NOR"
+      ],
+      "published": "2025-03-17",
+      "deadline": null,
+      "kind_code": "veat",
+      "kind": "Attribution directe (VEAT)",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "34500000",
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/171263-2025"
+    },
+    {
+      "id": "141655-2025",
+      "title": "Lieferung eines Remotely Operated Vehicle (ROV) samt Ersatzteilen",
+      "buyer": "Bundesamt für Naturschutz",
+      "countries": [
+        "DEU"
+      ],
+      "published": "2025-03-04",
+      "deadline": "2025-03-31",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 250000.0,
+      "currency": "EUR",
+      "value_eur": 250000,
+      "cpv": [
+        "34930000",
+        "35512400",
+        "37412240",
+        "43135000",
+        "43135100"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/141655-2025"
+    },
+    {
+      "id": "98401-2025",
+      "title": "Autonomous underwater vehicle Mine Counter Measure portable",
+      "buyer": "FMV",
+      "countries": [
+        "SWE"
+      ],
+      "published": "2025-02-13",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 190000000.0,
+      "currency": "SEK",
+      "value_eur": 16720000,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [
+        "Teledyne Gavia"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/98401-2025"
+    },
+    {
+      "id": "88804-2025",
+      "title": "UCY-2024-067-ΕΜΑ - Προμήθεια Εξοπλισμού Υποβρυχίων Τηλεπισκοπήσεων",
+      "buyer": "Πανεπιστήμιο Κύπρου",
+      "countries": [
+        "CYP"
+      ],
+      "published": "2025-02-10",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 35516.0,
+      "currency": "EUR",
+      "value_eur": 35516,
+      "cpv": [
+        "31000000",
+        "35000000",
+        "35512000",
+        "35512400",
+        "38000000",
+        "38600000",
+        "38650000"
+      ],
+      "sector": "civil",
+      "winners": [
+        "Haldera Trading LTD"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/88804-2025"
+    },
+    {
+      "id": "79313-2025",
+      "title": "Aquisição de Serviços de Manutenção Evolutiva de 1 LAUV",
+      "buyer": "Ministério da Defesa Nacional - Marinha",
+      "countries": [
+        "PRT"
+      ],
+      "published": "2025-02-05",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 256410.0,
+      "currency": "EUR",
+      "value_eur": 256410,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [
+        "OCEANSCAN - MARINE SYSTEMS & TECNOLOGY, LDA"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/79313-2025"
+    },
+    {
+      "id": "77639-2025",
+      "title": "Manutenção Evolutiva de 1 (um) Autonomous Underwater Vehicle – Gavia 19",
+      "buyer": "Ministério da Defesa Nacional - Marinha",
+      "countries": [
+        "PRT"
+      ],
+      "published": "2025-02-05",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 624264.0,
+      "currency": "EUR",
+      "value_eur": 624264,
+      "cpv": [
+        "50640000"
+      ],
+      "sector": "defence",
+      "winners": [
+        "INNOVA oceanografia litoral SL"
+      ],
+      "matched_by": "texte : \"autonomous underwater vehicle\"",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/77639-2025"
+    },
+    {
+      "id": "12582-2025",
+      "title": "Obtención de un Vehículo Autónomo Submarino (AUV) para el BAM IS",
+      "buyer": "Subdirección General de Adquisiciones de Armamento y Material DGAM",
+      "countries": [
+        "ESP"
+      ],
+      "published": "2025-01-09",
+      "deadline": "2025-01-30",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 6340000.0,
+      "currency": "EUR",
+      "value_eur": 6340000,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/12582-2025",
+      "history": [
+        {
+          "date": "2024-12-31",
+          "kind": "Appel d'offres",
+          "url": "https://ted.europa.eu/en/notice/-/detail/800362-2024"
+        }
+      ]
+    },
+    {
+      "id": "791140-2024",
+      "title": "Modulare, ferngesteuerte Unterwasser-Multisensorenplattform",
+      "buyer": "Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V.",
+      "countries": [
+        "DEU"
+      ],
+      "published": "2024-12-23",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400",
+        "38000000",
+        "43135000",
+        "43135100"
+      ],
+      "sector": "civil",
+      "winners": [
+        "Framework Robotics GmbH"
+      ],
+      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/791140-2024"
+    }
+  ],
+  "edf": [
+    {
+      "id": "EDF-2026-RA-UWW-FUWN",
+      "title": "Development and validation of models predicting flow-related underwater noise",
+      "call": "EDF-2026-RA",
+      "call_title": "Research actions implemented via actual cost grants",
+      "status": "Clos",
+      "opening": "2026-02-11",
+      "deadline": "2026-09-29",
+      "call_budget_eur": 110000000.0,
+      "year": 2026,
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2026-RA-UWW-FUWN"
+    },
+    {
+      "id": "EDF-2026-RA-SI-UWW-CSBI-STEP",
+      "title": "Layered critical seabed infrastructure protection",
+      "call": "EDF-2026-LS-RA-SI",
+      "call_title": "Spin-in EDF research actions implemented via lump sum grants",
+      "status": "Clos",
+      "opening": "2026-02-11",
+      "deadline": "2026-09-29",
+      "call_budget_eur": 50000000.0,
+      "year": 2026,
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2026-RA-SI-UWW-CSBI-STEP"
+    },
+    {
+      "id": "EDF-2026-DA-NAVAL-EMSAS",
+      "title": "Enhanced medium-size semi-autonomous surface vessels",
+      "call": "EDF-2026-DA",
+      "call_title": "Development actions implemented via actual cost grants",
+      "status": "Clos",
+      "opening": "2026-02-11",
+      "deadline": "2026-09-29",
+      "call_budget_eur": 422000000.0,
+      "year": 2026,
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2026-DA-NAVAL-EMSAS"
+    },
+    {
+      "id": "EDF-2025-RA-UWW-SOASW",
+      "title": "Stand-off anti-submarine warfare engagement",
+      "call": "EDF-2025-RA",
+      "call_title": "Research actions implemented via actual cost grants",
+      "status": "Clos",
+      "opening": "2025-02-18",
+      "deadline": "2025-10-16",
+      "call_budget_eur": 20000000.0,
+      "year": 2025,
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2025-RA-UWW-SOASW"
+    },
+    {
+      "id": "EDF-2025-LS-RA-SI-ENERENV-NH2PS-STEP",
+      "title": "Naval hybrid propulsion and power systems",
+      "call": "EDF-2025-LS-RA-SI",
+      "call_title": "Spin-in EDF research actions implemented via lump sum grants",
+      "status": "Clos",
+      "opening": "2025-02-18",
+      "deadline": "2025-10-16",
+      "call_budget_eur": 20000000.0,
+      "year": 2025,
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2025-LS-RA-SI-ENERENV-NH2PS-STEP"
+    },
+    {
+      "id": "EDF-2025-DA-UWW-AUWN-STEP",
+      "title": "Advanced underwater networks",
+      "call": "EDF-2025-DA",
+      "call_title": "Development actions implemented via actual cost grants",
+      "status": "Clos",
+      "opening": "2025-02-18",
+      "deadline": "2025-10-16",
+      "call_budget_eur": 25000000.0,
+      "year": 2025,
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2025-DA-UWW-AUWN-STEP"
+    },
+    {
+      "id": "EDF-2025-DA-NAVAL-DSNCC-STEP",
+      "title": "Digital Ship and Naval Combat Cloud",
+      "call": "EDF-2025-DA",
+      "call_title": "Development actions implemented via actual cost grants",
+      "status": "Clos",
+      "opening": "2025-02-18",
+      "deadline": "2025-10-16",
+      "call_budget_eur": 54000000.0,
+      "year": 2025,
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2025-DA-NAVAL-DSNCC-STEP"
+    },
+    {
+      "id": "EDF-2024-RA-UWW-SACOM-STEP",
+      "title": "Secured and adaptive underwater communications for UUSs",
+      "call": "EDF-2024-RA",
+      "call_title": "Research actions implemented via actual cost grants",
+      "status": "Clos",
+      "opening": "2024-06-19",
+      "deadline": "2024-11-04",
+      "call_budget_eur": 24000000.0,
+      "year": 2024,
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2024-RA-UWW-SACOM-STEP"
+    },
+    {
+      "id": "EDF-2024-DA-NAVAL-FNP",
+      "title": "Functional smart system-of-systems under an integral survivability approach  for future naval platforms",
+      "call": "EDF-2024-DA",
+      "call_title": "Development actions implemented via actual cost grants",
+      "status": "Clos",
+      "opening": "2024-06-19",
+      "deadline": "2024-11-04",
+      "call_budget_eur": 45000000.0,
+      "year": 2024,
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2024-DA-NAVAL-FNP"
+    },
+    {
+      "id": "EDF-2023-DA-UWW-MCMC",
+      "title": "Future maritime mine countermeasures capability",
+      "call": "EDF-2023-DA",
+      "call_title": null,
+      "status": "Clos",
+      "opening": "2023-06-15",
+      "deadline": "2023-11-22",
+      "call_budget_eur": null,
+      "year": 2023,
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2023-DA-UWW-MCMC"
+    },
+    {
+      "id": "EDF-2023-DA-UWW-ASW",
+      "title": "Unmanned anti-submarine and seabed warfare",
+      "call": "EDF-2023-DA",
+      "call_title": null,
+      "status": "Clos",
+      "opening": "2023-06-15",
+      "deadline": "2023-11-22",
+      "call_budget_eur": null,
+      "year": 2023,
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2023-DA-UWW-ASW"
+    },
+    {
+      "id": "EDF-2023-DA-NAVAL-MMPC",
+      "title": "Modular and multirole patrol corvette",
+      "call": "EDF-2023-DA",
+      "call_title": "Call for EDF development actions  implemented via actual cost grants",
+      "status": "Clos",
+      "opening": "2023-06-21",
+      "deadline": "2023-11-21",
+      "call_budget_eur": 714500000.0,
+      "year": 2023,
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2023-DA-NAVAL-MMPC"
+    },
+    {
+      "id": "EDF-2022-RA-UWW-UTS",
+      "title": "Underwater manned-unmanned teaming and swarms",
+      "call": "EDF-2022-RA",
+      "call_title": "Research actions through actual costs grants following the call for proposals",
+      "status": "Clos",
+      "opening": "2022-06-20",
+      "deadline": "2022-11-23",
+      "call_budget_eur": 270000000.0,
+      "year": 2022,
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2022-RA-UWW-UTS"
+    },
+    {
+      "id": "EDF-2022-RA-UWW-ODAC",
+      "title": "Underwater observation, detection, acquisition and communications",
+      "call": "EDF-2022-RA",
+      "call_title": "Research actions through actual costs grants following the call for proposals",
+      "status": "Clos",
+      "opening": "2022-06-20",
+      "deadline": "2022-11-23",
+      "call_budget_eur": 270000000.0,
+      "year": 2022,
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2022-RA-UWW-ODAC"
+    },
+    {
+      "id": "EDF-2022-RA-ENERENV-CUW",
+      "title": "Sustainable components for underwater applications",
+      "call": "EDF-2022-RA",
+      "call_title": "Research actions through actual costs grants following the call for proposals",
+      "status": "Clos",
+      "opening": "2022-06-20",
+      "deadline": "2022-11-23",
+      "call_budget_eur": 270000000.0,
+      "year": 2022,
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2022-RA-ENERENV-CUW"
+    },
+    {
+      "id": "EDF-2022-DA-NAVAL-NCS",
+      "title": "Naval Collaborative Surveillance",
+      "call": "EDF-2022-DA",
+      "call_title": null,
+      "status": "Clos",
+      "opening": "2022-06-21",
+      "deadline": "2022-11-24",
+      "call_budget_eur": null,
+      "year": 2022,
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2022-DA-NAVAL-NCS"
+    },
+    {
+      "id": "EDF-2022-DA-NAVAL-MSAS",
+      "title": "Medium-size semi-autonomous surface vessel",
+      "call": "EDF-2022-DA",
+      "call_title": "Development actions through actual costs grants following the call for proposals",
+      "status": "Clos",
+      "opening": "2022-06-20",
+      "deadline": "2022-11-23",
+      "call_budget_eur": 510000000.0,
+      "year": 2022,
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2022-DA-NAVAL-MSAS"
+    },
+    {
+      "id": "EDF-2021-NAVAL-R-SSHM",
+      "title": "Ship Structural Health Monitoring",
+      "call": "EDF-2021-NAVAL-R",
+      "call_title": "Smart ships",
+      "status": "Clos",
+      "opening": "2021-09-08",
+      "deadline": "2021-12-08",
+      "call_budget_eur": 43500000.0,
+      "year": 2021,
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2021-NAVAL-R-SSHM"
+    },
+    {
+      "id": "EDF-2021-NAVAL-R-DSSDA",
+      "title": "Digital ship and ship digital architecture",
+      "call": "EDF-2021-NAVAL-R",
+      "call_title": "Smart ships",
+      "status": "Clos",
+      "opening": "2021-09-08",
+      "deadline": "2021-12-08",
+      "call_budget_eur": 43500000.0,
+      "year": 2021,
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2021-NAVAL-R-DSSDA"
+    },
+    {
+      "id": "EDF-2021-NAVAL-D-MMPC",
+      "title": "Modular and multirole patrol corvette",
+      "call": "EDF-2021-NAVAL-D",
+      "call_title": "Multirole and modular offshore patrol vessel",
+      "status": "Clos",
+      "opening": "2021-09-08",
+      "deadline": "2021-12-08",
+      "call_budget_eur": 60000000.0,
+      "year": 2021,
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2021-NAVAL-D-MMPC"
+    },
+    {
+      "id": "EDF-EDIP-P-2027-FNLC-CPA-GNPS",
+      "title": "Ground and naval platforms and systems",
+      "call": "EDF-EDIP-P-2027-FNLC-CPA",
+      "call_title": "2nd call for proposals for common procurement actions under the Programme",
+      "status": "Ouvert",
+      "opening": "2026-06-17",
+      "deadline": "2027-02-16",
+      "call_budget_eur": 150000000.0,
+      "year": null,
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-EDIP-P-2027-FNLC-CPA-GNPS"
+    }
+  ],
+  "winners": [
+    {
+      "name": "Teledyne Gavia",
+      "count": 4,
+      "countries": [
+        "DNK",
+        "SWE"
+      ],
+      "value_eur": 22412129
+    },
+    {
+      "name": "ENAMOR Sp. z o. o.",
+      "count": 2,
+      "countries": [
+        "POL"
+      ],
+      "value_eur": 928278
+    },
+    {
+      "name": "THALES DMS France SAS",
+      "count": 1,
+      "countries": [
+        "FRA"
+      ],
+      "value_eur": 250000000
+    },
+    {
+      "name": "EXAIL Robotics",
+      "count": 1,
+      "countries": [
+        "FRA"
+      ],
+      "value_eur": 250000000
+    },
+    {
+      "name": "Strategic Robotic Systems, Inc",
+      "count": 1,
+      "countries": [
+        "NLD"
+      ],
+      "value_eur": 26400000
+    },
+    {
+      "name": "Blueye Robotics AS",
+      "count": 1,
+      "countries": [
+        "NLD"
+      ],
+      "value_eur": 26400000
+    },
+    {
+      "name": "Precision Technic Defence",
+      "count": 1,
+      "countries": [
+        "DNK"
+      ],
+      "value_eur": 4824000
+    },
+    {
+      "name": "INNOVA oceanografia litoral SL",
+      "count": 1,
+      "countries": [
+        "PRT"
+      ],
+      "value_eur": 624264
+    },
+    {
+      "name": "Third Element Aviation GmbH",
+      "count": 1,
+      "countries": [
+        "DEU"
+      ],
+      "value_eur": 378150
+    },
+    {
+      "name": "OCEANSCAN - MARINE SYSTEMS & TECNOLOGY, LDA",
+      "count": 1,
+      "countries": [
+        "PRT"
+      ],
+      "value_eur": 256410
+    },
+    {
+      "name": "Bonner Eisenwaren Großhandel Wilhelm Nonnen",
+      "count": 1,
+      "countries": [
+        "DEU"
+      ],
+      "value_eur": 0
+    },
+    {
+      "name": "Global Logistics Support GmbH",
+      "count": 1,
+      "countries": [
+        "DEU"
+      ],
+      "value_eur": 0
+    }
+  ],
+  "sources_status": {
+    "ted": {
+      "fetched_at": "2026-12-21T17:35:02+00:00",
+      "count": 80
+    },
+    "fts": {
+      "fetched_at": null,
+      "count": 0
+    },
+    "edf": {
+      "fetched_at": "2026-12-21T17:29:58+00:00",
+      "count": 21
+    },
+    "budgets": {
+      "fetched_at": "2026-12-21T17:29:02+00:00",
+      "count": 24
+    }
+  },
+  "kpis": {
+    "defence_notices": 31,
+    "open_defence_notices": 0,
+    "open_edf": 1,
+    "countries_buying": 11
+  }
+}

@@ -1,0 +1,62 @@
+# Vecteurs contractuels et financements à suivre : par où l'argent passe réellement.
+# Ces lignes sont tenues à la main ; les appels d'offres et les sujets FEDef sont, eux, collectés
+# automatiquement.
+
+- name: "Accords-cadres OTAN (NSPA)"
+  kind: "Vecteur d'achat"
+  scope: "Toutes les marines de l'OTAN"
+  why: >
+    Un seul contrat-cadre permet à plusieurs marines de commander sans relancer chacune un appel
+    d'offres. Exail l'utilise pour vendre ses K-STER à plusieurs marines européennes (commande
+    d'environ 40 M€ en janvier 2026, sur un accord de 2024).
+  action: "Viser un référencement NSPA dès qu'un produit est qualifié par une première marine."
+  url: "https://www.exail.com/news/nato-support-procurement-agency-new-order-kster"
+
+- name: "SAFE : 150 Md€ de prêts européens"
+  kind: "Financement"
+  scope: "États membres de l'UE ; l'Ukraine et les pays EEE/AELE peuvent participer aux achats communs"
+  why: >
+    Prêts à long terme pour des achats de défense, en principe communs à au moins deux pays, avec
+    au plus 35 % de la valeur des composants venant de l'extérieur de l'UE, de l'Ukraine et de
+    l'EEE/AELE. Un drone sans composant ITAR coche cette case naturellement.
+  action: "Construire l'offre avec un second pays acheteur pour entrer dans un achat commun financé par SAFE."
+  url: "https://www.consilium.europa.eu/fr/policies/safe/"
+
+- name: "Atlantic Net, lot 2 (vivier de fournisseurs)"
+  kind: "Accès au marché britannique"
+  scope: "Royal Navy"
+  why: >
+    Le lot 2 d'Atlantic Net regroupe les fournisseurs qualifiés dont l'offre peut intéresser la
+    Royal Navy sans être opérateur principal. L'opérateur retenu, Ocean Infinity, devra acheter
+    des engins et des capteurs.
+  action: "Vérifier les conditions d'entrée dans le vivier et approcher Ocean Infinity comme client."
+  url: "https://www.find-tender.service.gov.uk/Notice/065740-2025"
+
+- name: "TFX-Baltic, phase II"
+  kind: "Expérimentation vers acquisition"
+  scope: "Danemark, Estonie, Finlande, Allemagne, Lettonie, Lituanie, Pologne, Suède"
+  why: >
+    En février 2026, huit alliés riverains de la Baltique ont signé une lettre d'intention pour
+    passer de flottes d'expérimentation à des capacités détenues par chaque pays. En 2025, la
+    task force avait testé 70 drones aériens et maritimes.
+  action: "Se faire inscrire aux campagnes d'expérimentation : c'est l'antichambre des achats nationaux."
+  url: "https://www.nato.int/en/news-and-events/articles/news/2026/02/12/nato-allies-agree-to-expedite-innovation-adoption-and-integration-for-baltic-sea-security"
+
+- name: "Adoption rapide néerlandaise (RAAP)"
+  kind: "Expérimentation vers acquisition"
+  scope: "Marine néerlandaise"
+  why: >
+    Le ministère néerlandais a signé avec la start-up Lobster Robotics un contrat de prototypage
+    sur 15 à 20 mois, suivi d'une intégration dans les essais MUST. Le modèle est reproductible.
+  action: "Proposer un accord du même type, adossé à une démonstration en mer du Nord."
+  url: "https://www.diana.nato.int/connect/diana-innovator-lobster-robotics-and-dutch-ministry-of-defence-pave-the-way-for-faster-adoption.html"
+
+- name: "Fonds européen de la défense et EDIP"
+  kind: "Financement R&D et industrialisation"
+  scope: "Consortiums d'au moins trois entités de trois pays éligibles"
+  why: >
+    Les sujets « guerre sous-marine » reviennent chaque année (réseaux sous-marins, essaims,
+    protection des fonds marins). L'appel EDIP 2027 « plateformes terrestres et navales » est
+    ouvert jusqu'en février 2027. Le détail est collecté automatiquement plus bas.
+  action: "Entrer dans un consortium porté par un grand maître d'œuvre plutôt que porter seul."
+  url: "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/programmes/edf"
