@@ -1,0 +1,171 @@
+{
+  "week": "2026-W52",
+  "generated_at": "2026-12-22T00:58:32+00:00",
+  "ranking": [
+    {
+      "code": "NLD",
+      "rank": 1,
+      "total": 85.4
+    },
+    {
+      "code": "DNK",
+      "rank": 2,
+      "total": 84.4
+    },
+    {
+      "code": "GBR",
+      "rank": 3,
+      "total": 81.4
+    },
+    {
+      "code": "SWE",
+      "rank": 4,
+      "total": 80.6
+    },
+    {
+      "code": "POL",
+      "rank": 5,
+      "total": 80.3
+    },
+    {
+      "code": "FRA",
+      "rank": 6,
+      "total": 74.4
+    },
+    {
+      "code": "FIN",
+      "rank": 7,
+      "total": 74.2
+    },
+    {
+      "code": "BEL",
+      "rank": 8,
+      "total": 71.0
+    },
+    {
+      "code": "NOR",
+      "rank": 9,
+      "total": 70.9
+    },
+    {
+      "code": "DEU",
+      "rank": 10,
+      "total": 69.7
+    },
+    {
+      "code": "PRT",
+      "rank": 11,
+      "total": 68.0
+    },
+    {
+      "code": "GRC",
+      "rank": 12,
+      "total": 67.4
+    },
+    {
+      "code": "ROU",
+      "rank": 13,
+      "total": 65.0
+    },
+    {
+      "code": "ITA",
+      "rank": 14,
+      "total": 56.9
+    },
+    {
+      "code": "ESP",
+      "rank": 15,
+      "total": 56.0
+    }
+  ],
+  "procedures": [
+    "04240575-45f8-462e-b4a5-41a1160ca2b1",
+    "05141239-503f-4445-9a0c-6657afe8969d",
+    "0733bac0-b4a3-4cf3-85bd-c39d4611caa2",
+    "090a4935-b6c4-44b2-91d8-f09f94bd89b9",
+    "0d15821e-3b44-4baa-bda0-96c3beadca91",
+    "12a33b90-78d4-4105-8800-2014648a5c9d",
+    "12ab52b5-60da-40f4-a8d4-1d44f56240e2",
+    "1524cbcc-be96-4a9a-8e77-eab04bc29d9f",
+    "16dee1b7-0bbe-4829-a5e4-445065da253d",
+    "1d876db8-1a13-401c-a3e9-ee18c79bdbd1",
+    "1e6a9bba-cf21-4193-b6a3-818e0a00357d",
+    "22095ced-513c-4e7d-8a89-6c607d6752fb",
+    "2557bc01-a9e4-4621-a2ac-ed5fc08aa732",
+    "29314f2a-8893-4ddb-b0a9-85e75a9e006d",
+    "2dc86e93-7676-4892-b09a-46fbe55a0784",
+    "3a461f06-3f79-4695-9351-a3b0f6b15db7",
+    "3b313eef-879a-499e-8ad1-df3579a9d221",
+    "3b39b6d4-ed62-4c39-8f8b-3f14f7c5de93",
+    "3b4dfef1-5763-48dd-81f3-2a365042628d",
+    "3be69e62-9514-46c6-827f-8773ad020dff",
+    "3d0a46ea-bffd-4111-a9f7-00daa5e9e48f",
+    "4142506a-e71b-436c-a10c-c967de75092a",
+    "433ee6e6-f523-4f00-9906-51f72f88025a",
+    "458a36f2-a72d-459a-954a-247030a8ac9f",
+    "51c5502e-bf48-4359-8f91-78fbcf145110",
+    "51cc3c43-cd99-401a-9090-839ad83775c0",
+    "56226695-988a-466d-a595-b7b5d6108036",
+    "5d9d1d61-be73-4680-be02-47260a9d2bc2",
+    "63b72565-c24e-416f-9d72-dac1bdf07587",
+    "63ee58bc-3270-4bb9-b469-a5929e4757f9",
+    "64c2b3b4-e571-4cd3-9e23-ab4dce6fdb07",
+    "68ee0d71-d4de-4372-a858-423b73ee41ab",
+    "739fef54-1aed-4643-987e-40c2a5c3b7ba",
+    "746a4724-a039-42dc-84f0-212daa7e1caf",
+    "7867e27f-a7db-4f82-aaee-8b1c39036736",
+    "7a490033-e1e9-4c2b-9864-72c06db41cff",
+    "816a5265-58b1-47dc-aa61-4ebeb93b43f7",
+    "834e4fd3-6833-4da0-8d16-0f2bfdaa4ee7",
+    "8868fb32-1ab7-445d-8fbf-ac88028e05b5",
+    "8cb7699b-205e-4a0b-901a-b8b89aec5fde",
+    "8f88080b-38f7-426b-bfd8-c0aa6980e3d9",
+    "906c963b-a8fd-49a3-a393-c89e1ee3f2ad",
+    "99250d0c-e9c0-4946-9fec-4f15a258dc71",
+    "BOAMP (FR)|epscp ge ensta campus de brest|acquisition d un tour cnc axe y cet quipement est destin tre utilis dans le cadre de proto",
+    "BOAMP (FR)|epscp ge ensta campus de brest|acquisition de centrales inertielles de machines de prototypage lectronique et de machines",
+    "BOAMP (FR)|fondation tara|auvs tara explorer fourniture de drones sous marins scientifiques d un syst me de lancemen",
+    "BOAMP (FR)|institut de recherche pour le developpement|acquisition de charges utiles complementaires pour equiper les drones sous marins de type ",
+    "BOAMP (FR)|la ciotat shipyards|cr ation d un poste transformateur lectrique et de 4 bornes de quais sur la plateforme de ",
+    "BOAMP (FR)|la ciotat shipyards|remise en tat tgbt poste transformateur p15 et pose de bornes de raccordement bateaux tous",
+    "BOAMP (FR)|universite de caen normandie|achat de drone sous marin scientifique rov",
+    "TED-160597-2026",
+    "TED-168111-2026",
+    "TED-228612-2025",
+    "TED-363506-2025",
+    "TED-382576-2026",
+    "TED-390586-2026",
+    "TED-504841-2026",
+    "TED-532320-2025",
+    "a15f77aa-100c-4fa5-ad20-7a25f0e76160",
+    "a4609d4b-4d81-4690-998f-9887f4f5fdb9",
+    "a5c6398d-07bb-44a2-a949-59dc3960914f",
+    "a7c6a707-1c1a-4d1d-9c1b-854549a493d8",
+    "a9515ed2-2360-4d41-ba4f-8c5be8253ef7",
+    "ab4d7a03-941a-4ee8-8958-da6426a4e911",
+    "b1663718-d6ac-4158-ac2f-8c701dc0ed4a",
+    "b1db2721-9454-4e35-8aa4-c20a574f40ac",
+    "b603bd40-eeb6-4c21-9a6d-fe33999320b5",
+    "b8196eec-a90b-4d66-869d-15a35c5be64b",
+    "be1b424c-6600-4907-b9a2-26016b95d455",
+    "c2758514-aaf2-4095-b621-b6cfe4c8cac5",
+    "cba47b37-28cc-49cd-96e2-d273dda4ed14",
+    "cea4a345-1430-4de8-b2fe-6918914c99dd",
+    "d97b8230-7a80-4976-be74-5f7cf59ce6da",
+    "e4273e83-7b61-4ae3-a903-c6aadf830f72",
+    "e5338fd1-8060-493b-b8f8-87411f341587",
+    "e9a112df-57ee-4ddd-a065-aa37b933db5a",
+    "eaeb2cd3-11fb-4ce9-98b3-e44400e7d2cc",
+    "ecb4f0d3-af4a-453d-bd93-deb2213178eb",
+    "ee852fe0-f864-41e4-a2d1-13740937daed",
+    "efece3a2-90fb-48ed-9b8a-f2b510c40729",
+    "f13b6fa5-a2f9-41e9-b5a8-9a6a0d7284a4",
+    "f22a3ff2-e7aa-4ed9-bb2e-12a3c58c1683",
+    "f8afd4d3-cb6e-4584-b911-280cdb79ec55",
+    "fba90846-654a-402f-8333-cb9448aefc66",
+    "ff1af9fe-80bd-4cdc-88dd-7ccc9b4677ca",
+    "ocds-h6vhtk-0502d1",
+    "ocds-h6vhtk-07d1e7",
+    "ocds-h6vhtk-07d54d"
+  ]
+}

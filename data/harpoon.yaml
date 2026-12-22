@@ -1,0 +1,66 @@
+# Ce que vend Arsenals, et où le Harpoon se place sur le marché des drones sous-marins.
+# Tenu à la main, à partir de sources publiques. Chaque fait a sa source.
+
+product:
+  summary: >
+    Le Harpoon est un petit drone sous-marin autonome, pensé pour être produit en série et
+    perdu sans regret. Une même plateforme reçoit des charges utiles interchangeables
+    (autodirecteur, charge militaire, capteurs) et passe d'une mission à l'autre : renseignement,
+    acquisition de cible, leurre ou frappe, et entraînement en temps de paix. Arsenals vise un
+    engin par heure en production.
+  sources:
+    - {label: "Naval News : Arsenals présente le Harpoon (Euronaval 2026)", url: "https://www.navalnews.com/?p=94141"}
+    - {label: "The Defense Post : objectif d'un Harpoon par heure", url: "https://thedefensepost.com/2026/11/28/arsenals-harpoon-underwater-drone/"}
+
+# Cinq segments. Le Harpoon est dans "light" ; "medium" est le segment voisin, où se trouvent
+# aujourd'hui la plupart des budgets (guerre des mines).
+segments:
+  - id: xl
+    name: "Grands drones (XL-UUV)"
+    what: "Plusieurs mètres et plusieurs tonnes, longue endurance, peuvent emporter d'autres engins."
+    who: "Anduril (Ghost Shark), IAI et TKMS (BlueWhale), Naval Group (démonstrateur UCUV)"
+    harpoon: "Porteur possible du Harpoon, pas un concurrent."
+  - id: medium
+    name: "AUV moyens : guerre des mines, renseignement"
+    what: "Engins de 1 à 5 m, récupérés après chaque mission, chers et peu nombreux."
+    who: "Kongsberg (HUGIN), Exail (A18), Saab (AUV62), HII (REMUS 620)"
+    harpoon: "Segment voisin : mêmes acheteurs, mais un engin cher qu'on ne perd pas."
+  - id: light
+    name: "Petits drones consommables : effecteurs, leurres, cibles"
+    what: "Engins légers, nombreux, mis à l'eau à la main, qu'on accepte de perdre."
+    who: "Anduril (Copperhead), destructeurs de mines à usage unique (K-STER C d'Exail), cibles d'entraînement (Gavia)"
+    harpoon: "Le segment du Harpoon."
+  - id: glider
+    name: "Planeurs sous-marins"
+    what: "Très longue endurance, vitesse faible, surveillance acoustique et océanographie."
+    who: "Helsing (SG-1 Fathom), Alseamar (SeaExplorer)"
+    harpoon: "Complémentaire : écoute persistante, pas d'action."
+  - id: rov
+    name: "ROV filoguidés"
+    what: "Reliés au navire par un câble, pilotés à distance, pour inspecter ou neutraliser."
+    who: "Saab Seaeye, Exail (SeaScan), nombreux fabricants civils"
+    harpoon: "Hors sujet, mais souvent achetés par les mêmes unités de guerre des mines."
+
+faceoff:
+  intro: >
+    Le concurrent direct est le Copperhead d'Anduril. Les deux engins partagent la même idée :
+    un drone sous-marin bon marché, fabriqué en masse. Ils divergent sur la façon de le mettre
+    à l'eau et sur ce qu'on en fait.
+  rows:
+    - {label: "Origine", harpoon: "Arsenals, France, fondée en mars 2026", copperhead: "Anduril, États-Unis, présenté en avril 2025"}
+    - {label: "Format", harpoon: "Une plateforme commune, charges utiles interchangeables (autodirecteur, charge militaire, capteurs)", copperhead: "Deux classes (100 et 500 livres), chacune déclinée en munition « M »"}
+    - {label: "Missions", harpoon: "Renseignement, acquisition de cible, leurre, frappe, entraînement", copperhead: "Munition comparable à une torpille, et versions sans charge militaire"}
+    - {label: "Mise à l'eau", harpoon: "À la main, depuis un navire ou par air", copperhead: "Depuis les grands drones Dive-LD et Dive-XL (Ghost Shark), largage aérien envisagé"}
+    - {label: "Vitesse", harpoon: "Non communiquée", copperhead: "Plus de 30 nœuds"}
+    - {label: "Cadence visée", harpoon: "Un engin par heure", copperhead: "« Des centaines à des milliers » par an, coque rectangulaire pour simplifier la fabrication"}
+    - {label: "Pour un acheteur européen", harpoon: "Industriel européen : peut entrer dans un achat commun financé par SAFE", copperhead: "Matériel américain soumis aux règles d'export des États-Unis"}
+  takeaway: >
+    Le Copperhead est d'abord une munition, pensée pour un écosystème Anduril de grands drones
+    porteurs. Le Harpoon se vend comme une flotte autonome, utilisable seule et dès le temps de
+    paix (entraînement, leurres). Ni l'un ni l'autre n'a publié de prix unitaire : c'est là que
+    le face-à-face se jouera.
+  sources:
+    - {label: "Naval News : Arsenals et le Harpoon", url: "https://www.navalnews.com/?p=94141"}
+    - {label: "Naval News : Copperhead-M, une torpille pour drones", url: "https://www.navalnews.com/event-news/sea-air-space-2025/2025/04/anduril-unveils-copperhead-m-a-torpedo-designed-specifically-for-drones/"}
+    - {label: "DefenseScoop : cadence et lancement du Copperhead", url: "https://defensescoop.com/2025/04/07/anduril-copperhead-torpedo-autonomous-underwater-vehicles"}
+    - {label: "Quwa : deux classes, plus de 30 nœuds", url: "https://quwa.org/defense-news/anduril-launches-copperhead-family-of-autonomous-underwater-vehicles-auv-04-08-2025/"}

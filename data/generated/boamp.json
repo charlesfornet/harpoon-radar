@@ -1,0 +1,319 @@
+{
+  "source": "BOAMP open data (DILA) — https://boamp-datadila.opendatasoft.com/explore/dataset/boamp/",
+  "fetched_at": "2026-12-22T00:42:20+00:00",
+  "count": 13,
+  "notices": [
+    {
+      "id": "BOAMP-26-111261",
+      "procedure_id": null,
+      "title": "Acquisition de drones navals et de leurs capteurs aériens et sous-marins",
+      "description": "Matériel de transmission, Construction navale",
+      "buyer": "EPA / ENSTA Campus Brest",
+      "countries": [
+        "FRA"
+      ],
+      "published": "2026-11-18",
+      "deadline": "2026-11-25",
+      "kind_code": "Avis de marché",
+      "kind": "Appel d'offres",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "texte (BOAMP)",
+      "source": "BOAMP (FR)",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111261"
+    },
+    {
+      "id": "BOAMP-26-103497",
+      "procedure_id": null,
+      "title": "Acquisition de drones navals et de leurs capteurs aériens et sous-marins",
+      "description": "Matériel de transmission, Construction navale",
+      "buyer": "EPA / ENSTA Campus Brest",
+      "countries": [
+        "FRA"
+      ],
+      "published": "2026-10-25",
+      "deadline": "2026-11-25",
+      "kind_code": "Avis de marché",
+      "kind": "Appel d'offres",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "texte (BOAMP)",
+      "source": "BOAMP (FR)",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103497"
+    },
+    {
+      "id": "BOAMP-26-46325",
+      "procedure_id": null,
+      "title": "Achat de drone sous-marin scientifique (ROV)",
+      "description": "Laboratoire (matériel)",
+      "buyer": "UNIVERSITE DE CAEN NORMANDIE",
+      "countries": [
+        "FRA"
+      ],
+      "published": "2026-05-08",
+      "deadline": null,
+      "kind_code": "Résultat de marché",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [],
+      "sector": "civil",
+      "winners": [
+        "ESCADRONE"
+      ],
+      "matched_by": "texte (BOAMP)",
+      "source": "BOAMP (FR)",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-46325"
+    },
+    {
+      "id": "BOAMP-26-19766",
+      "procedure_id": null,
+      "title": "Acquisition d’un tour CNC axe Y. Cet équipement est destiné à être utilisé dans le cadre de prototypage rapide de robots marins et sous-marins au laboratoire robotique de l’ENSTA Campus de Brest.",
+      "description": "Machines-outils",
+      "buyer": "EPSCP-GE-ENSTA Campus de Brest",
+      "countries": [
+        "FRA"
+      ],
+      "published": "2026-02-27",
+      "deadline": null,
+      "kind_code": "Résultat de marché",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [],
+      "sector": "defence",
+      "winners": [
+        "PERFORMER CNC"
+      ],
+      "matched_by": "texte (BOAMP)",
+      "source": "BOAMP (FR)",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-19766"
+    },
+    {
+      "id": "BOAMP-26-19856",
+      "procedure_id": null,
+      "title": "AUVs Tara Explorer Fourniture de drones sous-marins scientifiques, d'un système de lancement / récupération et des prestations associées",
+      "description": "Travaux sous-marins",
+      "buyer": "Fondation Tara",
+      "countries": [
+        "FRA"
+      ],
+      "published": "2026-02-27",
+      "deadline": null,
+      "kind_code": "Résultat de marché",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [],
+      "sector": "civil",
+      "winners": [
+        "SEABER"
+      ],
+      "matched_by": "texte (BOAMP)",
+      "source": "BOAMP (FR)",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-19856"
+    },
+    {
+      "id": "BOAMP-26-4471",
+      "procedure_id": null,
+      "title": "ACQUISITION DE CHARGES UTILES COMPLEMENTAIRES POUR EQUIPER LES DRONES SOUS-MARINS DE TYPE SEA EXPLORER DE L’INSTITUT MEDITERRANEEN D’OCEANOLOGIE",
+      "description": "Equipements spécialisés",
+      "buyer": "INSTITUT DE RECHERCHE POUR LE DEVELOPPEMENT",
+      "countries": [
+        "FRA"
+      ],
+      "published": "2026-01-16",
+      "deadline": null,
+      "kind_code": "Résultat de marché",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [],
+      "sector": "civil",
+      "winners": [
+        "ALSEAMAR"
+      ],
+      "matched_by": "texte (BOAMP)",
+      "source": "BOAMP (FR)",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-4471"
+    },
+    {
+      "id": "BOAMP-25-132734",
+      "procedure_id": null,
+      "title": "Achat de drone sous-marin scientifique (ROV)",
+      "description": "Laboratoire (matériel)",
+      "buyer": "UNIVERSITE DE CAEN NORMANDIE",
+      "countries": [
+        "FRA"
+      ],
+      "published": "2025-12-03",
+      "deadline": "2026-01-14",
+      "kind_code": "Avis de marché",
+      "kind": "Appel d'offres",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "texte (BOAMP)",
+      "source": "BOAMP (FR)",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:25-132734"
+    },
+    {
+      "id": "BOAMP-25-117285",
+      "procedure_id": null,
+      "title": "Acquisition de centrales inertielles, de machines de prototypage électronique et de machines-outils pour la réalisation d'une flottille de drones navals",
+      "description": "Machines-outils",
+      "buyer": "EPSCP-GE-ENSTA Campus de Brest",
+      "countries": [
+        "FRA"
+      ],
+      "published": "2025-10-22",
+      "deadline": "2025-11-24",
+      "kind_code": "Avis de marché",
+      "kind": "Appel d'offres",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "texte (BOAMP)",
+      "source": "BOAMP (FR)",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:25-117285"
+    },
+    {
+      "id": "BOAMP-25-89553",
+      "procedure_id": null,
+      "title": "AUVs Tara Explorer Fourniture de drones sous-marins scientifiques, d'un système de lancement / récupération et des prestations associées",
+      "description": "Travaux sous-marins",
+      "buyer": "Fondation Tara",
+      "countries": [
+        "FRA"
+      ],
+      "published": "2025-08-06",
+      "deadline": null,
+      "kind_code": "Avis de marché",
+      "kind": "Appel d'offres",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "texte (BOAMP)",
+      "source": "BOAMP (FR)",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:25-89553"
+    },
+    {
+      "id": "BOAMP-25-70778",
+      "procedure_id": null,
+      "title": "Acquisition de centrales inertielles, de machines de prototypage électronique et de machines-outils pour la réalisation d'une flottille de drones navals",
+      "description": "Machines-outils, Matériel électronique",
+      "buyer": "ESTM/EPA/ENSTA Bretagne",
+      "countries": [
+        "FRA"
+      ],
+      "published": "2025-06-25",
+      "deadline": null,
+      "kind_code": "Résultat de marché",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [],
+      "sector": "defence",
+      "winners": [
+        "ACQUAJET DISTRIBUTOR SERVICE FRANCE\n\"OMAX FRANCE\"",
+        "SOCIETE DE DISTRIBUTION DES FLUX - SODIFLUX",
+        "INOVEOS",
+        "EXAIL"
+      ],
+      "matched_by": "texte (BOAMP)",
+      "source": "BOAMP (FR)",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:25-70778"
+    },
+    {
+      "id": "BOAMP-25-67314",
+      "procedure_id": null,
+      "title": "Remise en état TGBT poste transformateur P15 et pose de bornes de raccordement bateaux tous réseaux sur le Quai 7 des Chantiers Navals de La Ciotat",
+      "description": "Electricité (travaux), Voirie et réseaux divers",
+      "buyer": "La Ciotat Shipyards",
+      "countries": [
+        "FRA"
+      ],
+      "published": "2025-06-16",
+      "deadline": null,
+      "kind_code": "Résultat de marché",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "texte (BOAMP)",
+      "source": "BOAMP (FR)",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:25-67314"
+    },
+    {
+      "id": "BOAMP-25-39067",
+      "procedure_id": null,
+      "title": "Remise en état TGBT poste transformateur P15 et pose de bornes de raccordement bateaux tous réseaux sur le Quai 7 des Chantiers Navals de La Ciotat",
+      "description": "Electricité (travaux), Voirie et réseaux divers",
+      "buyer": "La Ciotat Shipyards",
+      "countries": [
+        "FRA"
+      ],
+      "published": "2025-04-07",
+      "deadline": "2025-04-28",
+      "kind_code": "Avis de marché",
+      "kind": "Appel d'offres",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "texte (BOAMP)",
+      "source": "BOAMP (FR)",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:25-39067"
+    },
+    {
+      "id": "BOAMP-25-8790",
+      "procedure_id": null,
+      "title": "Création d'un poste transformateur électrique et de 4 bornes de quais sur la plateforme de réparation navale Grande Plaisance",
+      "description": "Matériel électrique, Voirie et réseaux divers",
+      "buyer": "La Ciotat Shipyards",
+      "countries": [
+        "FRA"
+      ],
+      "published": "2025-01-24",
+      "deadline": null,
+      "kind_code": "Résultat de marché",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "texte (BOAMP)",
+      "source": "BOAMP (FR)",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:25-8790"
+    }
+  ]
+}

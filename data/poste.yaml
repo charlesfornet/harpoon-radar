@@ -1,11 +1,10 @@
 # Page « Le poste » : ce que j'ai appris et ce que je propose.
 # Dépôt public : aucun nom de personne. Les interlocuteurs sont décrits par leur rôle.
-# Une entrée avec draft: true n'est pas affichée sur le site.
 
 intro: >
   On m'a demandé de revenir avec un projet précis. Plutôt qu'un mail, voici l'outil que je
-  ferais tourner chez Arsenals dès la première semaine, et ce que j'ai retenu des appels passés
-  avec des gens du secteur.
+  ferais tourner chez Arsenals dès la première semaine, et ce que j'ai retenu de mon premier
+  appel avec quelqu'un du secteur.
 
 calls:
   - who: "Directeur commercial d'une start-up de défense (secteur naval et OTAN)"
@@ -16,14 +15,6 @@ calls:
       - "La souveraineté est un argument de vente à part entière en Europe, à condition de pouvoir la prouver composant par composant."
       - "Savoir ce qu'on vient chercher dans ce secteur, et le dire clairement."
     shaped: "La section « Par où passe l'argent » et le critère d'accessibilité de la notation."
-  - who: "Responsable des opérations d'une start-up française de drones"
-    learned: []
-    shaped: ""
-    draft: true
-  - who: "Interlocuteur n°3"
-    learned: []
-    shaped: ""
-    draft: true
 
 role:
   title: "Business developer, marines européennes"
@@ -33,7 +24,7 @@ role:
   missions:
     - "Tenir le radar à jour et en tirer chaque lundi les trois actions de la semaine."
     - "Construire un plan de compte pour chacune des cinq marines prioritaires : décideurs, programmes, calendrier budgétaire, vecteur d'achat."
-    - "Répondre aux appels d'offres et aux dialogues marché publiés, et monter les dossiers d'expérimentation (TFX-Baltic, essais MUST, Marine nationale)."
+    - "Répondre aux appels d'offres et aux dialogues marché publiés, et monter les dossiers d'expérimentation (REPMUS, TFX-Baltic, projets AID, Marine nationale)."
     - "Préparer et suivre les rendez-vous des fondateurs : notes, relances, comptes rendus."
     - "Repérer les consortiums du Fonds européen de la défense et de l'EDIP où le Harpoon a sa place."
 

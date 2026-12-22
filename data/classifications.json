@@ -1,0 +1,762 @@
+{
+ "04240575-45f8-462e-b4a5-41a1160ca2b1": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Canaries : véhicule autonome sans équipage pour un consortium civil.",
+  "summary_en": "Canary Islands: uncrewed autonomous vehicle for a civil consortium.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "05141239-503f-4445-9a0c-6657afe8969d": {
+  "segment": "light",
+  "relevance": 3,
+  "summary_fr": "Le Danemark achète des AUV Gavia servant de cibles sonar d'entraînement, avec leur maintenance.",
+  "summary_en": "Denmark buys Gavia AUVs used as sonar training targets, with their maintenance.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "0733bac0-b4a3-4cf3-85bd-c39d4611caa2": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Allemagne : pièces de sonar, pas un drone.",
+  "summary_en": "Germany: sonar spare parts, not a drone.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "090a4935-b6c4-44b2-91d8-f09f94bd89b9": {
+  "segment": "light",
+  "relevance": 3,
+  "summary_fr": "Système d'achat ouvert de la FMV pour des cibles d'entraînement, dont sous-marines.",
+  "summary_en": "FMV dynamic purchasing system for training targets, underwater ones included.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "0d15821e-3b44-4baa-bda0-96c3beadca91": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Allemagne : condensateurs de refroidissement, pas un drone.",
+  "summary_en": "Germany: cooling condensers, not a drone.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "12a33b90-78d4-4105-8800-2014648a5c9d": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Slovaquie : drones aériens pour la police.",
+  "summary_en": "Slovakia: aerial drones for the police.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "12ab52b5-60da-40f4-a8d4-1d44f56240e2": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Norvège (Statnett) : drones aériens d'inspection du réseau électrique.",
+  "summary_en": "Norway (Statnett): aerial drones for grid inspection.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "1524cbcc-be96-4a9a-8e77-eab04bc29d9f": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Achat civil : hors segment (appel d'offres).",
+  "summary_en": "Civil buyer: other.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "16dee1b7-0bbe-4829-a5e4-445065da253d": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Suède : équipement de plongée pour démineurs, pas un drone.",
+  "summary_en": "Sweden: diving equipment for mine-clearance divers, not a drone.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "1d876db8-1a13-401c-a3e9-ee18c79bdbd1": {
+  "segment": "rov",
+  "relevance": 0,
+  "summary_fr": "EMSA : services d'inspection sous-marine par ROV.",
+  "summary_en": "EMSA: underwater inspection services using ROVs.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "1e6a9bba-cf21-4193-b6a3-818e0a00357d": {
+  "segment": "rov",
+  "relevance": 1,
+  "summary_fr": "Le Danemark attribue des ROV à Saab sans mise en concurrence.",
+  "summary_en": "Denmark awards ROVs to Saab without competition.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "22095ced-513c-4e7d-8a89-6c607d6752fb": {
+  "segment": "rov",
+  "relevance": 1,
+  "summary_fr": "Armada : maintenance et mise à niveau de véhicules sous-marins téléopérés.",
+  "summary_en": "Spanish Navy: maintenance and upgrade of remotely operated vehicles.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "2557bc01-a9e4-4621-a2ac-ed5fc08aa732": {
+  "segment": "rov",
+  "relevance": 1,
+  "summary_fr": "La Marine nationale achète des ROV légers d'intervention (accord-cadre).",
+  "summary_en": "The French Navy buys light intervention ROVs (framework).",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "29314f2a-8893-4ddb-b0a9-85e75a9e006d": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Achat civil : hors segment (appel d'offres).",
+  "summary_en": "Civil buyer: other.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "2dc86e93-7676-4892-b09a-46fbe55a0784": {
+  "segment": "medium",
+  "relevance": 1,
+  "summary_fr": "Achat civil : auv moyen (attribution directe).",
+  "summary_en": "Civil buyer: medium auv.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "3a461f06-3f79-4695-9351-a3b0f6b15db7": {
+  "segment": "medium",
+  "relevance": 2,
+  "summary_fr": "La DGA fait développer des AUV à sonar multi-aspects pour la lutte anti-mines.",
+  "summary_en": "DGA funds development of AUVs with multi-aspect sonar for mine countermeasures.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "3b313eef-879a-499e-8ad1-df3579a9d221": {
+  "segment": "medium",
+  "relevance": 0,
+  "summary_fr": "Allemagne (DLR) : réparation d'un AUV SeaCat.",
+  "summary_en": "Germany (DLR): repair of a SeaCat AUV.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "3b39b6d4-ed62-4c39-8f8b-3f14f7c5de93": {
+  "segment": "rov",
+  "relevance": 1,
+  "summary_fr": "Guardia di Finanza : 16 ROV pour sa composante navale.",
+  "summary_en": "Guardia di Finanza: 16 ROVs for its naval branch.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "3b4dfef1-5763-48dd-81f3-2a365042628d": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Italie : marché de défense restreint sans lien visible avec les drones.",
+  "summary_en": "Italy: restricted defence tender with no visible drone link.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "3be69e62-9514-46c6-827f-8773ad020dff": {
+  "segment": "glider",
+  "relevance": 0,
+  "summary_fr": "Achat civil : planeur (attribution directe).",
+  "summary_en": "Civil buyer: glider.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "3d0a46ea-bffd-4111-a9f7-00daa5e9e48f": {
+  "segment": "light",
+  "relevance": 3,
+  "summary_fr": "La Suède remplace ses AUV portables de guerre des mines (FMV).",
+  "summary_en": "Sweden replaces its man-portable mine-countermeasure AUVs (FMV).",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "4142506a-e71b-436c-a10c-c967de75092a": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Achat civil : hors segment (appel d'offres).",
+  "summary_en": "Civil buyer: other.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "433ee6e6-f523-4f00-9906-51f72f88025a": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Norvège : drones aériens pour une collectivité.",
+  "summary_en": "Norway: aerial drones for a county.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "458a36f2-a72d-459a-954a-247030a8ac9f": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Achat civil : hors segment (marché attribué).",
+  "summary_en": "Civil buyer: other.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "51c5502e-bf48-4359-8f91-78fbcf145110": {
+  "segment": "light",
+  "relevance": 1,
+  "summary_fr": "Le Shom achète des micro-AUV de 200 m pour l'hydrographie.",
+  "summary_en": "SHOM buys 200 m micro-AUVs for hydrography.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "51cc3c43-cd99-401a-9090-839ad83775c0": {
+  "segment": "rov",
+  "relevance": 0,
+  "summary_fr": "Achat civil : rov (marché attribué).",
+  "summary_en": "Civil buyer: rov.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "56226695-988a-466d-a595-b7b5d6108036": {
+  "segment": "glider",
+  "relevance": 0,
+  "summary_fr": "Achat civil : planeur (marché attribué).",
+  "summary_en": "Civil buyer: glider.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "5d9d1d61-be73-4680-be02-47260a9d2bc2": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Achat civil : hors segment (marché attribué).",
+  "summary_en": "Civil buyer: other.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "608fa661-47a6-4e4d-9e26-11ca50cd2897": {
+  "segment": "light",
+  "relevance": 1,
+  "summary_fr": "Le Shom achète des micro-AUV de 200 m pour l'hydrographie.",
+  "summary_en": "SHOM buys 200 m micro-AUVs for hydrography.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "63b72565-c24e-416f-9d72-dac1bdf07587": {
+  "segment": "medium",
+  "relevance": 1,
+  "summary_fr": "Achat civil : auv moyen (appel d'offres).",
+  "summary_en": "Civil buyer: medium auv.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "63ee58bc-3270-4bb9-b469-a5929e4757f9": {
+  "segment": "medium",
+  "relevance": 1,
+  "summary_fr": "Pologne : l'académie militaire WAT achète un drone sous-marin d'inspection.",
+  "summary_en": "Poland: the WAT military academy buys an inspection underwater drone.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "64c2b3b4-e571-4cd3-9e23-ab4dce6fdb07": {
+  "segment": "other",
+  "relevance": 1,
+  "summary_fr": "L'ENSTA Bretagne achète des drones navals de surface avec capteurs aériens et sous-marins.",
+  "summary_en": "ENSTA Bretagne buys surface naval drones with aerial and underwater sensors.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "68ee0d71-d4de-4372-a858-423b73ee41ab": {
+  "segment": "rov",
+  "relevance": 0,
+  "summary_fr": "Achat civil : rov (appel d'offres).",
+  "summary_en": "Civil buyer: rov.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "739fef54-1aed-4643-987e-40c2a5c3b7ba": {
+  "segment": "rov",
+  "relevance": 0,
+  "summary_fr": "Achat civil : rov (attribution directe).",
+  "summary_en": "Civil buyer: rov.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "746a4724-a039-42dc-84f0-212daa7e1caf": {
+  "segment": "rov",
+  "relevance": 0,
+  "summary_fr": "Achat civil : rov (appel d'offres).",
+  "summary_en": "Civil buyer: rov.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "7867e27f-a7db-4f82-aaee-8b1c39036736": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Achat civil : hors segment (marché attribué).",
+  "summary_en": "Civil buyer: other.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "7a490033-e1e9-4c2b-9864-72c06db41cff": {
+  "segment": "light",
+  "relevance": 1,
+  "summary_fr": "Portugal : maintenance d'un petit AUV Gavia de la marine.",
+  "summary_en": "Portugal: upgrade maintenance of a navy Gavia light AUV.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "816a5265-58b1-47dc-aa61-4ebeb93b43f7": {
+  "segment": "medium",
+  "relevance": 1,
+  "summary_fr": "Norvège : l'université NTNU achète un AUV longue portée.",
+  "summary_en": "Norway: NTNU university buys a long-range AUV.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "834e4fd3-6833-4da0-8d16-0f2bfdaa4ee7": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Achat civil : hors segment (marché attribué).",
+  "summary_en": "Civil buyer: other.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "8868fb32-1ab7-445d-8fbf-ac88028e05b5": {
+  "segment": "rov",
+  "relevance": 0,
+  "summary_fr": "Achat civil : rov (appel d'offres).",
+  "summary_en": "Civil buyer: rov.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "8cb7699b-205e-4a0b-901a-b8b89aec5fde": {
+  "segment": "rov",
+  "relevance": 0,
+  "summary_fr": "Achat civil : rov (appel d'offres).",
+  "summary_en": "Civil buyer: rov.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "8f88080b-38f7-426b-bfd8-c0aa6980e3d9": {
+  "segment": "rov",
+  "relevance": 1,
+  "summary_fr": "Irlande : ROV multi-modes pour les forces de défense.",
+  "summary_en": "Ireland: multi-modal ROV for the Defence Forces.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "906c963b-a8fd-49a3-a393-c89e1ee3f2ad": {
+  "segment": "rov",
+  "relevance": 2,
+  "summary_fr": "Le Danemark achète en urgence des petits drones sous-marins portables (Precision Technic Defence).",
+  "summary_en": "Denmark urgently buys small man-portable underwater vehicles (Precision Technic Defence).",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "98933d30-7848-4af7-a7ab-00237e1d0db3": {
+  "segment": "rov",
+  "relevance": 0,
+  "summary_fr": "Achat civil : rov (marché attribué).",
+  "summary_en": "Civil buyer: rov.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "99250d0c-e9c0-4946-9fec-4f15a258dc71": {
+  "segment": "rov",
+  "relevance": 1,
+  "summary_fr": "Pologne : caméras stéréo pour les ROV du port militaire de Gdynia.",
+  "summary_en": "Poland: stereo cameras for Gdynia naval port ROVs.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "9f3a26d6-4ed6-4368-ada1-24eeaf1f5df2": {
+  "segment": "rov",
+  "relevance": 0,
+  "summary_fr": "Achat civil : rov (appel d'offres).",
+  "summary_en": "Civil buyer: rov.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "BOAMP (FR)|epa ensta campus brest|acquisition de drones navals et de leurs capteurs a riens et sous marins": {
+  "segment": "other",
+  "relevance": 1,
+  "summary_fr": "L'ENSTA Bretagne achète des drones navals de surface avec capteurs aériens et sous-marins.",
+  "summary_en": "ENSTA Bretagne buys surface naval drones with aerial and underwater sensors.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "BOAMP (FR)|epscp ge ensta campus de brest|acquisition d un tour cnc axe y cet quipement est destin tre utilis dans le cadre de proto": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "ENSTA : tour à commande numérique, sans rapport.",
+  "summary_en": "ENSTA: CNC lathe, unrelated.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "BOAMP (FR)|epscp ge ensta campus de brest|acquisition de centrales inertielles de machines de prototypage lectronique et de machines": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "ENSTA : centrales inertielles et machines de prototypage pour la robotique.",
+  "summary_en": "ENSTA: inertial units and prototyping machines for robotics.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "BOAMP (FR)|estm epa ensta bretagne|acquisition de centrales inertielles de machines de prototypage lectronique et de machines": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "ENSTA : centrales inertielles et machines de prototypage pour la robotique.",
+  "summary_en": "ENSTA: inertial units and prototyping machines for robotics.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "BOAMP (FR)|fondation tara|auvs tara explorer fourniture de drones sous marins scientifiques d un syst me de lancemen": {
+  "segment": "medium",
+  "relevance": 1,
+  "summary_fr": "Fondation Tara : AUV scientifiques attribués à Seaber, start-up française.",
+  "summary_en": "Tara Foundation: scientific AUVs awarded to Seaber, a French start-up.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "BOAMP (FR)|institut de recherche pour le developpement|acquisition de charges utiles complementaires pour equiper les drones sous marins de type ": {
+  "segment": "glider",
+  "relevance": 0,
+  "summary_fr": "IRD : charges utiles pour des planeurs sous-marins, attribuées à Alseamar.",
+  "summary_en": "IRD: payloads for underwater gliders, awarded to Alseamar.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "BOAMP (FR)|la ciotat shipyards|cr ation d un poste transformateur lectrique et de 4 bornes de quais sur la plateforme de ": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Chantier naval : travaux électriques, sans rapport.",
+  "summary_en": "Shipyard electrical works, unrelated.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "BOAMP (FR)|la ciotat shipyards|remise en tat tgbt poste transformateur p15 et pose de bornes de raccordement bateaux tous": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Chantier naval : travaux électriques, sans rapport.",
+  "summary_en": "Shipyard electrical works, unrelated.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "BOAMP (FR)|universite de caen normandie|achat de drone sous marin scientifique rov": {
+  "segment": "rov",
+  "relevance": 0,
+  "summary_fr": "Université de Caen : ROV scientifique attribué à Escadrone.",
+  "summary_en": "University of Caen: scientific ROV awarded to Escadrone.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "TED-160597-2026": {
+  "segment": "medium",
+  "relevance": 2,
+  "summary_fr": "Dialogue de marché danois sur un ensemble de capteurs et charges utiles sous-marins.",
+  "summary_en": "Danish market dialogue on an underwater sensor and payload package.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "TED-168111-2026": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Italie : propulseurs de plongeurs, pas des drones.",
+  "summary_en": "Italy: diver propulsion vehicles, not drones.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "TED-228612-2025": {
+  "segment": "rov",
+  "relevance": 0,
+  "summary_fr": "Achat civil : rov (pmc).",
+  "summary_en": "Civil buyer: rov.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "TED-363506-2025": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Italie : avis de préinformation sans contenu exploitable.",
+  "summary_en": "Italy: pre-information notice with no usable content.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "TED-382576-2026": {
+  "segment": "medium",
+  "relevance": 2,
+  "summary_fr": "Suède (FOI) : demande d'information avant l'achat d'un AUV.",
+  "summary_en": "Sweden (FOI): request for information ahead of an AUV purchase.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "TED-390586-2026": {
+  "segment": "medium",
+  "relevance": 2,
+  "summary_fr": "Pays-Bas : demande d'information sur un système de drones de guerre des mines.",
+  "summary_en": "Netherlands: request for information on a mine-warfare drone system.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "TED-504841-2026": {
+  "segment": "rov",
+  "relevance": 0,
+  "summary_fr": "Achat civil : rov (pmc).",
+  "summary_en": "Civil buyer: rov.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "TED-532320-2025": {
+  "segment": "other",
+  "relevance": 1,
+  "summary_fr": "Pays-Bas : consultation sur des drones de surface de renseignement.",
+  "summary_en": "Netherlands: market consultation on ISR surface drones.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "a15f77aa-100c-4fa5-ad20-7a25f0e76160": {
+  "segment": "rov",
+  "relevance": 0,
+  "summary_fr": "Achat civil : rov (marché attribué).",
+  "summary_en": "Civil buyer: rov.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "a428ce25-88f6-49ea-9095-a30b3f48eb72": {
+  "segment": "rov",
+  "relevance": 0,
+  "summary_fr": "Achat civil : rov (appel d'offres).",
+  "summary_en": "Civil buyer: rov.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "a4609d4b-4d81-4690-998f-9887f4f5fdb9": {
+  "segment": "light",
+  "relevance": 3,
+  "summary_fr": "La Suède commande d'autres AUV portables de guerre des mines (FMV).",
+  "summary_en": "Sweden orders more man-portable mine-countermeasure AUVs (FMV).",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "a5c6398d-07bb-44a2-a949-59dc3960914f": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Achat civil : hors segment (marché attribué).",
+  "summary_en": "Civil buyer: other.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "a7c6a707-1c1a-4d1d-9c1b-854549a493d8": {
+  "segment": "medium",
+  "relevance": 2,
+  "summary_fr": "L'Espagne achète un AUV pour son navire d'intervention sous-marine (BAM-IS).",
+  "summary_en": "Spain buys an AUV for its underwater intervention vessel (BAM-IS).",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "a9515ed2-2360-4d41-ba4f-8c5be8253ef7": {
+  "segment": "medium",
+  "relevance": 2,
+  "summary_fr": "Pays-Bas : 24 drones sous-marins ROV/AUV pour l'armée de terre et la marine.",
+  "summary_en": "Netherlands: 24 ROV/AUV underwater drones for the army and navy.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "ab4d7a03-941a-4ee8-8958-da6426a4e911": {
+  "segment": "other",
+  "relevance": 1,
+  "summary_fr": "Allemagne : l'université de la Bundeswehr fait évoluer un essaim de drones multi-milieux.",
+  "summary_en": "Germany: the Bundeswehr university develops a multi-domain uncrewed vehicle team.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "b1663718-d6ac-4158-ac2f-8c701dc0ed4a": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Croatie : navire de dépollution, pas un drone.",
+  "summary_en": "Croatia: pollution-removal vessel, not a drone.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "b1db2721-9454-4e35-8aa4-c20a574f40ac": {
+  "segment": "xl",
+  "relevance": 0,
+  "summary_fr": "Université de Brême : AUV de recherche grand fond (6 000 m).",
+  "summary_en": "University of Bremen: deep-sea research AUV (6,000 m).",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "b603bd40-eeb6-4c21-9a6d-fe33999320b5": {
+  "segment": "glider",
+  "relevance": 0,
+  "summary_fr": "Finlande : planeur sous-marin pour l'université de Turku.",
+  "summary_en": "Finland: underwater glider for the University of Turku.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "b8196eec-a90b-4d66-869d-15a35c5be64b": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Italie : cisailles explosives, classées par erreur en drones sous-marins.",
+  "summary_en": "Italy: explosive shears, misfiled as underwater drones.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "be1b424c-6600-4907-b9a2-26016b95d455": {
+  "segment": "rov",
+  "relevance": 0,
+  "summary_fr": "Achat civil : rov (appel d'offres).",
+  "summary_en": "Civil buyer: rov.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "c2758514-aaf2-4095-b621-b6cfe4c8cac5": {
+  "segment": "medium",
+  "relevance": 1,
+  "summary_fr": "Allemagne (DLR) : trois AUV équipés pour la recherche.",
+  "summary_en": "Germany (DLR): three equipped research AUVs.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "cba47b37-28cc-49cd-96e2-d273dda4ed14": {
+  "segment": "rov",
+  "relevance": 0,
+  "summary_fr": "Achat civil : rov (appel d'offres).",
+  "summary_en": "Civil buyer: rov.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "cea4a345-1430-4de8-b2fe-6918914c99dd": {
+  "segment": "light",
+  "relevance": 1,
+  "summary_fr": "Portugal : maintenance d'un petit AUV LAUV de la marine.",
+  "summary_en": "Portugal: upgrade maintenance of a navy LAUV light AUV.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "d97b8230-7a80-4976-be74-5f7cf59ce6da": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Achat civil : hors segment (marché attribué).",
+  "summary_en": "Civil buyer: other.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "e0e0c4be-a41b-499d-8757-54a2cc3d184f": {
+  "segment": "rov",
+  "relevance": 0,
+  "summary_fr": "Achat civil : rov (modification).",
+  "summary_en": "Civil buyer: rov.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "e4273e83-7b61-4ae3-a903-c6aadf830f72": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Achat civil : hors segment (marché attribué).",
+  "summary_en": "Civil buyer: other.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "e5338fd1-8060-493b-b8f8-87411f341587": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Achat civil : hors segment (marché attribué).",
+  "summary_en": "Civil buyer: other.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "e9a112df-57ee-4ddd-a065-aa37b933db5a": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Achat civil : hors segment (marché attribué).",
+  "summary_en": "Civil buyer: other.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "eaeb2cd3-11fb-4ce9-98b3-e44400e7d2cc": {
+  "segment": "rov",
+  "relevance": 1,
+  "summary_fr": "La Belgique achète 12 ROV pour ses plongeurs démineurs.",
+  "summary_en": "Belgium buys 12 ROVs for its mine-clearance divers.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "ecb4f0d3-af4a-453d-bd93-deb2213178eb": {
+  "segment": "rov",
+  "relevance": 0,
+  "summary_fr": "Achat civil : rov (modification).",
+  "summary_en": "Civil buyer: rov.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "ee852fe0-f864-41e4-a2d1-13740937daed": {
+  "segment": "medium",
+  "relevance": 2,
+  "summary_fr": "Le Danemark attribue un système d'AUV à Kongsberg sans mise en concurrence.",
+  "summary_en": "Denmark awards an AUV system to Kongsberg without competition.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "efece3a2-90fb-48ed-9b8a-f2b510c40729": {
+  "segment": "other",
+  "relevance": 0,
+  "summary_fr": "Achat civil : hors segment (appel d'offres).",
+  "summary_en": "Civil buyer: other.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "f13b6fa5-a2f9-41e9-b5a8-9a6a0d7284a4": {
+  "segment": "light",
+  "relevance": 1,
+  "summary_fr": "Irlande : trois micro-AUV pour l'University College Cork.",
+  "summary_en": "Ireland: three micro-AUVs for University College Cork.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "f22a3ff2-e7aa-4ed9-bb2e-12a3c58c1683": {
+  "segment": "rov",
+  "relevance": 0,
+  "summary_fr": "Achat civil : rov (appel d'offres).",
+  "summary_en": "Civil buyer: rov.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "f8afd4d3-cb6e-4584-b911-280cdb79ec55": {
+  "segment": "rov",
+  "relevance": 1,
+  "summary_fr": "Guardia di Finanza : achat de véhicules sous-marins téléopérés.",
+  "summary_en": "Guardia di Finanza: purchase of remotely operated underwater vehicles.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "fba90846-654a-402f-8333-cb9448aefc66": {
+  "segment": "rov",
+  "relevance": 1,
+  "summary_fr": "La marine portugaise achète un ROV de guerre des mines.",
+  "summary_en": "The Portuguese Navy buys a mine-countermeasure ROV.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "ff1af9fe-80bd-4cdc-88dd-7ccc9b4677ca": {
+  "segment": "rov",
+  "relevance": 0,
+  "summary_fr": "Achat civil : rov (appel d'offres).",
+  "summary_en": "Civil buyer: rov.",
+  "by": "règles",
+  "at": "2026-12-22"
+ },
+ "ocds-h6vhtk-0502d1": {
+  "segment": "medium",
+  "relevance": 2,
+  "summary_fr": "Royaume-Uni : drones sous-marins de guerre des mines du programme MHC Block 2, attribués à HII.",
+  "summary_en": "UK: mine-countermeasure UUVs for MHC Block 2, awarded to HII.",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "ocds-h6vhtk-07d1e7": {
+  "segment": "light",
+  "relevance": 1,
+  "summary_fr": "Essai d'un micro-AUV sur un navire scientifique britannique (Cefas).",
+  "summary_en": "Trial of a micro-AUV on a UK fisheries research vessel (Cefas).",
+  "by": "IA",
+  "at": "2026-12-22"
+ },
+ "ocds-h6vhtk-07d54d": {
+  "segment": "medium",
+  "relevance": 2,
+  "summary_fr": "Soutien en service des AUV de la Royal Navy, attribué à Kongsberg.",
+  "summary_en": "In-service support for Royal Navy AUVs, awarded to Kongsberg.",
+  "by": "IA",
+  "at": "2026-12-22"
+ }
+}

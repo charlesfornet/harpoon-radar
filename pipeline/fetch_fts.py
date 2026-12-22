@@ -12,9 +12,9 @@ from __future__ import annotations
 
 import re
 import time
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 
-from common import GENERATED, now_iso, read_json, request_with_retry, write_json
+from common import GENERATED, buyer_sector, clean_amount, now_iso, read_json, request_with_retry, to_eur, write_json
 
 API = "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages"
 OUT = GENERATED / "fts.json"
@@ -29,11 +29,8 @@ KEYWORDS = re.compile(
     r"anti.?submarine|atlantic net|atlantic bastion|undersea (surveillance|infrastructure)|subsea surveillance",
     re.IGNORECASE,
 )
-DEFENCE = re.compile(r"ministry of defence|defence equipment|de&s|royal navy|dstl|defence science|"
-                     r"defence and security accelerator|\bukdi\b|submarine delivery agency|\bmod\b", re.IGNORECASE)
-KIND = {"tender": "Appel d'offres", "planning": "Annonce de préinformation", "award": "Marché attribué",
+KIND = {"tender": "Appel d'offres", "planning": "Préinformation", "award": "Marché attribué",
         "contract": "Marché attribué", "tenderUpdate": "Rectificatif", "awardUpdate": "Marché attribué"}
-GBP_TO_EUR = 1.17
 
 
 def cpvs(tender: dict) -> set[str]:
@@ -55,24 +52,24 @@ def normalise(rel: dict) -> dict | None:
     if "35512400" not in codes and not KEYWORDS.search(text):
         return None
     buyer = (rel.get("buyer") or {}).get("name") or ""
-    value = (tender.get("value") or {}).get("amount")
+    value = clean_amount((tender.get("value") or {}).get("amount"))
     currency = (tender.get("value") or {}).get("currency") or "GBP"
-    if value is not None and value <= 1:
-        value = None
     tags = rel.get("tag") or []
     winners: list[str] = []
     for award in rel.get("awards") or []:
         for supplier in award.get("suppliers") or []:
             if supplier.get("name") and supplier["name"] not in winners:
                 winners.append(supplier["name"])
-        if value is None and (award.get("value") or {}).get("amount"):
-            value = award["value"]["amount"]
+        if value is None and clean_amount((award.get("value") or {}).get("amount")):
+            value = clean_amount(award["value"]["amount"])
             currency = award["value"].get("currency") or currency
     # release ids look like "065740-2025" or "065740-2025-1": the notice page uses the first two parts
     notice_id = "-".join((rel.get("id") or "").split("-")[:2])
     return {
         "id": f"FTS-{rel.get('id')}",
+        "procedure_id": rel.get("ocid") or f"FTS-{notice_id}",
         "title": title.strip(),
+        "description": (tender.get("description") or "").strip()[:1500],
         "buyer": buyer.strip(),
         "countries": ["GBR"],
         "published": (rel.get("date") or "")[:10],
@@ -81,11 +78,11 @@ def normalise(rel: dict) -> dict | None:
         "kind": KIND.get(tags[0], "Avis") if tags else "Avis",
         "value": value,
         "currency": currency if value is not None else None,
-        "value_eur": round(value * GBP_TO_EUR) if value is not None and currency == "GBP" else value,
+        "value_eur": to_eur(value, currency),
         "cpv": sorted(codes),
-        "sector": "defence" if DEFENCE.search(buyer) else "civil",
+        "sector": buyer_sector(buyer),
         "winners": winners[:6],
-        "matched_by": "CPV 35512400 (drones sous-marins)" if "35512400" in codes else "texte (Find a Tender)",
+        "matched_by": "CPV 35512400" if "35512400" in codes else "texte (Find a Tender)",
         "url": f"https://www.find-tender.service.gov.uk/Notice/{notice_id}",
         "source": "Find a Tender (UK)",
     }
@@ -93,8 +90,8 @@ def normalise(rel: dict) -> dict | None:
 
 def main() -> None:
     previous = read_json(OUT, default={"notices": [], "watermark": None})
-    start = previous.get("watermark") or (datetime.now(timezone.utc) - timedelta(days=FIRST_RUN_DAYS)).strftime("%Y-%m-%dT%H:%M:%S")
-    started_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S")
+    start = previous.get("watermark") or (datetime.now(UTC) - timedelta(days=FIRST_RUN_DAYS)).strftime("%Y-%m-%dT%H:%M:%S")
+    started_at = datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%S")
 
     found = {n["id"]: n for n in previous.get("notices", [])}
     # Resume an interrupted window if the last run stopped half-way.

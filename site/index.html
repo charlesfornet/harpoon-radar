@@ -4,45 +4,60 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Harpoon Radar : où vendre un drone sous-marin européen</title>
-<meta name="description" content="Les cinq marines où vendre le Harpoon en premier, et le suivi chaque semaine des marchés publics, des financements européens et des budgets militaires.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Fraunces:opsz,wght,SOFT@9..144,300..700,50&display=swap" rel="stylesheet">
+<meta name="description" content="Les cinq marines européennes où vendre le Harpoon en premier, et le suivi chaque semaine des marchés publics, des financements européens et des budgets militaires.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Harpoon Radar : où vendre le Harpoon en premier">
+<meta property="og:description" content="Quinze marines européennes classées, les marchés de drones sous-marins de la semaine et le face-à-face avec le Copperhead d'Anduril. Par Charles Fornet.">
+<meta property="og:url" content="https://charlesfornet.github.io/harpoon-radar/">
+<meta property="og:image" content="https://charlesfornet.github.io/harpoon-radar/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Harpoon Radar : marchés publics" href="feed.xml">
+<link rel="preload" href="fonts/Jost_500Medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Fraunces_400Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2214%22 fill=%22%23131459%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%23d0693f%22/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <svg class="grain" aria-hidden="true"><filter id="noise"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.55 0"/></filter><rect width="100%" height="100%" filter="url(#noise)"/></svg>
-<a class="skip" href="#cibles">Aller aux cibles</a>
+<a class="skip" href="#cibles" data-i18n="skip">Aller aux cibles</a>
 <header class="top">
   <div class="wrap top-inner">
-    <a class="brand" href="#">Harpoon Radar<span>par Charles Fornet</span></a>
+    <a class="brand" href="#">Harpoon Radar<span data-i18n="byline">par Charles Fornet</span></a>
     <nav aria-label="Sections">
-      <a href="#cibles">Les cibles</a>
-      <a href="#semaine">Cette semaine</a>
-      <a href="#marches">Les marchés</a>
-      <a href="#concurrents">Les concurrents</a>
-      <a href="#argent">L'argent</a>
-      <a href="#poste">Le poste</a>
+      <a href="#cibles" data-i18n="nav_targets">Les cibles</a>
+      <a href="#semaine" data-i18n="nav_week">Cette semaine</a>
+      <a href="#harpoon" data-i18n="nav_harpoon">Le Harpoon</a>
+      <a href="#marches" data-i18n="nav_markets">Les marchés</a>
+      <a href="#concurrents" data-i18n="nav_comp">Les concurrents</a>
+      <a href="#argent" data-i18n="nav_money">L'argent</a>
+      <a href="#poste" data-i18n="nav_job">Le poste</a>
     </nav>
-    <p class="updated" id="updated">Chargement…</p>
+    <div class="lang" role="group" aria-label="Langue / Language">
+      <button type="button" data-lang="fr" aria-pressed="true">FR</button><button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <p class="updated" id="updated" data-i18n="loading">Chargement…</p>
   </div>
 </header>
 
 <main>
   <section class="hero" id="cibles" aria-labelledby="h-hero">
     <div class="wrap">
-      <h1 id="h-hero"><span>Où vendre le Harpoon</span> <span>en premier</span></h1>
-      <p class="lede"><span class="drop">M</span>es cinq marines prioritaires, choisies parmi quinze. Cliquez sur un pays, sur la liste ou sur la carte, pour voir pourquoi il est là et par quelle porte entrer.</p>
+      <h1 id="h-hero"><span data-i18n="h1a">Où vendre le Harpoon</span> <span data-i18n="h1b">en premier</span></h1>
+      <p class="lede" data-i18n="lede"></p>
     </div>
     <div class="wrap hero-grid">
       <div class="hero-text">
         <ol class="top5" id="top5"></ol>
-        <p class="custom-note" id="custom-note" hidden>Classement recalculé avec vos priorités. <button type="button" class="link-btn" data-reset>Revenir au mien</button></p>
+        <p class="custom-note" id="custom-note" hidden><span data-i18n="custom_note"></span> <button type="button" class="link-btn" data-reset data-i18n="back_mine"></button></p>
       </div>
       <figure class="map-fig">
-        <svg id="map" role="img" aria-labelledby="map-title"><title id="map-title">Carte de l'Europe : les cinq marines prioritaires sont numérotées</title></svg>
-        <figcaption>Numérotées : mes cinq cibles. Points : les autres marines suivies. Japon, Australie et Singapour sont dans le tableau.</figcaption>
+        <svg id="map" role="img" aria-labelledby="map-title"><title id="map-title">Carte de l'Europe</title></svg>
+        <figcaption><span data-i18n="map_caption"></span> <span class="attrib" id="map-attrib"></span></figcaption>
+        <fieldset class="layers" id="layers"></fieldset>
       </figure>
     </div>
   </section>
@@ -52,8 +67,8 @@
   </section>
 
   <section class="wrap section" aria-labelledby="h-others">
-    <h2 id="h-others">Les quinze marines</h2>
-    <p class="section-lede">Chaque marine est notée sur quatre questions. Le score sur 100 en fait la moyenne pondérée : la porte d'entrée compte pour 30&nbsp;%, le besoin et les achats en cours pour 25&nbsp;% chacun, l'argent pour 20&nbsp;%. Cliquez sur une ligne pour ouvrir la fiche.</p>
+    <h2 id="h-others" data-i18n="h_navies">Les quinze marines</h2>
+    <p class="section-lede" data-i18n="navies_lede"></p>
     <dl class="criteria" id="criteria"></dl>
     <div class="table-wrap">
       <table class="navies">
@@ -62,65 +77,86 @@
       </table>
     </div>
     <details class="tune" id="tune">
-      <summary>Tester avec d'autres priorités</summary>
-      <p>Si vous pondérez autrement les quatre questions, le classement, la carte et la liste se recalculent.</p>
+      <summary data-i18n="tune">Tester avec d'autres priorités</summary>
+      <p data-i18n="tune_lede"></p>
       <div class="weights-grid" id="weights-grid"></div>
-      <button type="button" class="link-btn" data-reset>Revenir à mes priorités</button>
+      <button type="button" class="link-btn" data-reset data-i18n="back_priorities"></button>
     </details>
+    <h3 data-i18n="bench_h">Repères hors Europe</h3>
+    <p class="section-lede" data-i18n="bench_lede"></p>
+    <div class="benchmarks" id="benchmarks"></div>
   </section>
 
   <section class="wrap section" id="semaine" aria-labelledby="h-week">
-    <h2 id="h-week">Cette semaine</h2>
-    <p class="section-lede">Trois actions tirées automatiquement des données du lundi.</p>
+    <h2 id="h-week" data-i18n="h_week">Cette semaine</h2>
+    <p class="section-lede" data-i18n="week_lede"></p>
     <ol class="actions" id="actions"></ol>
   </section>
 
+  <section class="harpoon-band" id="harpoon" aria-labelledby="h-harpoon">
+    <div class="wrap section">
+      <h2 id="h-harpoon" data-i18n="h_harpoon">Le Harpoon face au marché</h2>
+      <p class="harpoon-summary" id="harpoon-summary"></p>
+      <ul class="srcs" id="harpoon-sources"></ul>
+      <h3 data-i18n="seg_h">Cinq segments</h3>
+      <p class="section-lede" data-i18n="seg_lede"></p>
+      <div class="segments" id="segments"></div>
+      <h3 data-i18n="faceoff_h">Face-à-face avec le Copperhead</h3>
+      <p class="section-lede" id="faceoff-intro"></p>
+      <div class="table-wrap"><table class="faceoff" id="faceoff"></table></div>
+      <p class="takeaway" id="faceoff-takeaway"></p>
+      <ul class="srcs" id="faceoff-sources"></ul>
+    </div>
+  </section>
+
   <section class="wrap section" id="marches" aria-labelledby="h-opp">
-    <h2 id="h-opp">Les marchés publiés</h2>
-    <p class="section-lede">Les appels d'offres sur les drones sous-marins publiés en Europe (TED) et au Royaume-Uni (Find a Tender) depuis deux ans, avec le gagnant quand le marché est attribué.</p>
-    <div class="filters" role="group" aria-label="Filtrer les marchés">
-      <label class="toggle"><input type="checkbox" id="f-defence" checked> Acheteurs militaires seulement</label>
-      <label>Pays <select id="f-country"><option value="">Tous</option></select></label>
-      <label class="grow">Rechercher <input type="search" id="f-search" placeholder="AUV, ROV, mines, FMV…"></label>
+    <h2 id="h-opp" data-i18n="h_markets">Les marchés publiés</h2>
+    <p class="section-lede"><span data-i18n="markets_lede"></span> <a class="rss" href="feed.xml" data-i18n="rss">Suivre ce fil en RSS</a></p>
+    <div class="filters" role="group" aria-label="Filtres">
+      <label><span data-i18n="f_relevance">Pertinence</span> <select id="f-rel"></select></label>
+      <label><span data-i18n="f_segment">Engin</span> <select id="f-seg"></select></label>
+      <label><span data-i18n="f_country">Pays</span> <select id="f-country"></select></label>
+      <label class="grow"><span data-i18n="f_search">Rechercher</span> <input type="search" id="f-search" data-i18n-ph="f_search_ph"></label>
     </div>
     <div class="table-wrap">
       <table class="feed">
-        <thead><tr><th scope="col">Date</th><th scope="col">Pays</th><th scope="col">Objet et acheteur</th><th scope="col">Étape</th><th scope="col" class="num">Montant</th><th scope="col">Gagnant</th></tr></thead>
+        <thead><tr><th scope="col" data-i18n="th_date">Date</th><th scope="col" data-i18n="th_country">Pays</th><th scope="col" data-i18n="th_object">Objet et acheteur</th><th scope="col" data-i18n="th_rel">Pertinence</th><th scope="col" data-i18n="th_stage">Étape</th><th scope="col" class="num" data-i18n="th_amount">Montant</th><th scope="col" data-i18n="th_winner">Gagnant</th></tr></thead>
         <tbody id="feed-body"></tbody>
       </table>
     </div>
     <p class="note" id="feed-count"></p>
 
-    <h3>Appels européens : Fonds européen de la défense et EDIP</h3>
-    <p class="section-lede">Sujets navals et sous-marins. Le montant est celui de l'appel entier, partagé entre ses sujets.</p>
+    <h3 data-i18n="edf_h">Appels européens</h3>
+    <p class="section-lede" data-i18n="edf_lede"></p>
     <ul class="edf" id="edf"></ul>
   </section>
 
   <section class="wrap section" id="concurrents" aria-labelledby="h-comp">
-    <h2 id="h-comp">Les concurrents</h2>
-    <p class="section-lede">À gauche, qui remporte réellement les marchés militaires du fil. À droite, les acteurs que je surveille et ce que leurs succès apprennent.</p>
+    <h2 id="h-comp" data-i18n="h_comp">Les concurrents</h2>
+    <p class="section-lede" data-i18n="comp_lede"></p>
     <div class="comp-layout">
       <div>
-        <h3>Gagnants des marchés militaires</h3>
-        <table class="winners"><thead><tr><th scope="col">Entreprise</th><th scope="col" class="num">Marchés</th><th scope="col">Pays</th></tr></thead><tbody id="winners"></tbody></table>
+        <h3 data-i18n="winners_h">Gagnants des marchés militaires</h3>
+        <table class="winners"><thead><tr><th scope="col" data-i18n="th_company">Entreprise</th><th scope="col" class="num" data-i18n="th_contracts">Marchés</th><th scope="col" class="num" data-i18n="th_value">Montant</th><th scope="col" data-i18n="th_country">Pays</th></tr></thead><tbody id="winners"></tbody></table>
+        <p class="note" data-i18n="shared_note"></p>
       </div>
       <div id="competitors"></div>
     </div>
   </section>
 
   <section class="wrap section" id="argent" aria-labelledby="h-money">
-    <h2 id="h-money">Par où l'argent arrive</h2>
-    <p class="section-lede">Un bon produit ne suffit pas : il faut savoir par quel contrat et quel financement la commande arrive. Les six canaux que je suivrais en priorité.</p>
+    <h2 id="h-money" data-i18n="h_money">Par où l'argent arrive</h2>
+    <p class="section-lede" data-i18n="money_lede"></p>
     <dl class="watch" id="watchlist"></dl>
   </section>
 
   <section class="poste" id="poste" aria-labelledby="h-poste">
     <div class="wrap section">
-      <h2 id="h-poste">Le poste</h2>
+      <h2 id="h-poste" data-i18n="h_job">Le poste</h2>
       <p class="poste-intro" id="poste-intro"></p>
       <div class="poste-grid">
         <div>
-          <h3>Ce que mes appels m'ont appris</h3>
+          <h3 id="calls-h"></h3>
           <div id="calls"></div>
         </div>
         <div>
@@ -129,31 +165,27 @@
           <ul class="missions" id="missions"></ul>
         </div>
       </div>
-      <h3>Mes 90 premiers jours</h3>
+      <h3 data-i18n="plan_h">Mes 90 premiers jours</h3>
       <ol class="plan" id="plan"></ol>
-      <h3>Ce que j'apporte</h3>
+      <h3 data-i18n="me_h">Ce que j'apporte</h3>
       <div class="me" id="me"></div>
     </div>
   </section>
 
   <section class="wrap section" id="methode" aria-labelledby="h-method">
-    <h2 id="h-method">Méthode et limites</h2>
+    <h2 id="h-method" data-i18n="h_method">Méthode et limites</h2>
     <div class="method">
       <div>
-        <h3>Comment les notes sont faites</h3>
-        <p>Le besoin, les achats en cours et la porte d'entrée sont des notes d'analyste, justifiées et sourcées dans chaque fiche. L'argent est calculé chaque semaine à partir du SIPRI : niveau de dépense, croissance sur cinq ans et part du PIB. Une marine qui publie des marchés de drones sous-marins dans l'année gagne jusqu'à un demi-point sur ses achats en cours.</p>
-        <h3>Sources mises à jour chaque lundi</h3>
+        <h3 data-i18n="method_h1">Comment les notes sont faites</h3>
+        <p data-i18n="method_p1"></p>
+        <h3 data-i18n="method_h2">Comment les marchés sont classés</h3>
+        <p data-i18n="method_p2"></p>
+        <h3 data-i18n="method_h3">Sources mises à jour chaque lundi</h3>
         <ul class="sources" id="sources-status"></ul>
       </div>
       <div>
-        <h3>Ce que ce radar ne voit pas</h3>
-        <ul class="limits">
-          <li>La plupart des achats militaires sensibles échappent à la publicité (marchés classifiés, accords d'État à État). Le fil montre la partie visible du marché, pas tout le marché.</li>
-          <li>Les notes d'analyste sont mon jugement à partir de sources ouvertes, faites pour être contestées.</li>
-          <li>Le budget SIPRI est la dépense militaire totale, pas celle de la marine ni celle des drones.</li>
-          <li>Les montants en devises sont convertis en euros à un taux arrondi.</li>
-          <li>Prochaines sources à brancher : Doffin (Norvège), BOAMP (France), et les portails coréen et japonais.</li>
-        </ul>
+        <h3 data-i18n="method_h4">Ce que ce radar ne voit pas</h3>
+        <ul class="limits" id="limits"></ul>
       </div>
     </div>
   </section>
@@ -161,7 +193,7 @@
 
 <footer class="foot">
   <div class="wrap">
-    <p>Construit par Charles Fornet à partir de données publiques. Code et données : <a href="https://github.com/charlesfornet/harpoon-radar">github.com/charlesfornet/harpoon-radar</a>.</p>
+    <p><span data-i18n="footer">Construit par Charles Fornet à partir de données publiques. Code et données : </span><a href="https://github.com/charlesfornet/harpoon-radar">github.com/charlesfornet/harpoon-radar</a>. Licence MIT.</p>
   </div>
 </footer>
 <div class="tooltip" id="tooltip" role="tooltip" hidden></div>

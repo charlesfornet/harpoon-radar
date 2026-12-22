@@ -60,3 +60,38 @@
     ouvert jusqu'en février 2027. Le détail est collecté automatiquement plus bas.
   action: "Entrer dans un consortium porté par un grand maître d'œuvre plutôt que porter seul."
   url: "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/programmes/edf"
+
+- name: "Agence de l'innovation de défense (AID)"
+  kind: "Financement et expérimentation"
+  scope: "France"
+  why: >
+    L'AID finance les projets d'accélération de l'innovation qui mettent un drone entre les mains
+    de la Marine en quelques mois. Elle l'a fait pour les drones de surface armés DANAE (essais
+    à Toulon en janvier 2026, trois équipes retenues en octobre) et cofinance avec Naval Group un
+    démonstrateur de grand drone sous-marin de combat (UCUV). À Euronaval 2026, son guichet
+    unique accueillait les start-ups sur le stand du ministère.
+  action: "Proposer un projet d'accélération sur le modèle de DANAE, centré sur une flotte de Harpoon pour l'entraînement et le leurrage."
+  url: "https://www.defense.gouv.fr/aid/actualites/dronisation-ruptures-technologiques-innovations-dga-laid-euronaval-2026"
+
+- name: "NATO DIANA"
+  kind: "Accélérateur OTAN"
+  scope: "Pays de l'OTAN"
+  why: >
+    L'accélérateur de l'OTAN a retenu en décembre 2026 140 innovateurs de 22 pays pour sa
+    promotion 2027, qui démarre en janvier pour six mois, avec 100 000 € chacun. Un des six défis
+    porte sur l'autonomie multi-milieux des systèmes sans équipage. Un nouveau défi « Ignite »
+    est prévu à l'automne 2027, et des défis « dynamiques » sont lancés en cours d'année pour des
+    besoins urgents.
+  action: "Surveiller les défis dynamiques 2027 et préparer la candidature à la promotion 2028."
+  url: "https://www.nato.int/en/news-and-events/articles/news/2026/12/10/nato-defence-innovation-accelerator-announces-2027-cohort-to-help-deliver-allied-capability-needs"
+
+- name: "REPMUS (Portugal, chaque septembre)"
+  kind: "Vitrine OTAN"
+  scope: "36 marines"
+  why: >
+    Le plus grand exercice de drones maritimes de l'OTAN, mené par la marine portugaise avec le
+    centre de recherche de l'OTAN (CMRE) et l'Agence européenne de défense. En 2026 : plus de
+    3 700 participants, environ 300 systèmes, 36 marines, avec un volet guerre des mines à
+    Sesimbra. C'est là que les marines voient les drones fonctionner, avant d'acheter.
+  action: "Inscrire le Harpoon à REPMUS 2027 (fin août à fin septembre), sur un scénario de leurrage ou de cible."
+  url: "https://www.nato.int/en/news-and-events/articles/news/2026/10/08/repmus-2026-in-portugal-brings-together-nato-allies-to-test-uncrewed-maritime-systems"

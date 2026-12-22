@@ -1,0 +1,508 @@
+# English version of the curated texts. The French files remain the reference:
+# when a field is missing here, the site shows the French one.
+
+navies:
+  FRA:
+    name: "France"
+    zone: "Atlantic / Mediterranean"
+    headline: "Home market, and Europe's most structured on seabed warfare."
+    why: >
+      On 21 July 2026 the DGA ordered twelve more surface and underwater drones for the SLAM-F mine
+      countermeasures programme, on top of eight next-generation underwater drones from Thales and
+      Exail. France works with the UK on the drones and with Belgium and the Netherlands on the
+      motherships. The flip side: the big programmes belong to Exail, Thales and Naval Group, so the
+      way in is through trials, subcontracting or calls for projects from the Defence Innovation
+      Agency (AID).
+    angle: "Prove the capability in France (Navy trials, AID) and use it as the export reference."
+    naval_focus_why: "Full blue-water navy (deterrence, carrier) and the SLAM-F mine countermeasures programme under way."
+  GBR:
+    name: "United Kingdom"
+    zone: "North Atlantic / GIUK gap"
+    headline: "Atlantic Bastion buys a service, not just vehicles."
+    why: >
+      Atlantic Bastion aims at an anti-submarine surveillance network across the North Atlantic. Its
+      first strand, Atlantic Net (framework of up to £90m), went to Ocean Infinity in November 2026,
+      chosen among 26 bids, on a model where the contractor owns and operates the assets. BAE
+      Systems, Anduril and Helsing are also programme partners. A second lot gathers unsuccessful
+      bidders whose offer interests the Royal Navy. In November 2026 the MoD also awarded lot 2 of
+      mine hunting to the American firm HII (eight systems with underwater drones, about £303m). A
+      market open to newcomers, with a strong preference for an industrial presence in the UK.
+    angle: "Become a vehicle supplier to Ocean Infinity, or join the lot 2 supplier pool."
+    naval_focus_why: "A maritime nation: the Navy and North Atlantic protection (Atlantic Bastion) are central to the defence review."
+  DEU:
+    name: "Germany"
+    zone: "Baltic / North Sea"
+    headline: "Europe's largest military budget, but incumbents already in place."
+    why: >
+      The large BlueWhale underwater drone (IAI / TKMS) was delivered on 25 February 2026 under the
+      Kurs Marine 2035+ plan, which bets on fast adoption of uncrewed systems. Military spending grew
+      by about 77% in five years according to SIPRI, to over $100bn. TKMS, Atlas Elektronik and the
+      BAAINBw form a closed ecosystem, but Baltic urgency pushes for fast buying.
+    angle: "Go through a partnership with a German integrator rather than directly."
+    naval_focus_why: "Rearmament goes to the Army first (brigade in Lithuania, tanks, artillery)."
+  POL:
+    name: "Poland"
+    zone: "Baltic"
+    headline: "Maximum threat in the Baltic, and a navy that buys abroad."
+    why: >
+      Kormoran II mine hunters no. 4 to 6 enter service in 2026-2027, fitted with HUGIN (Kongsberg,
+      over €10m), KATFISH (Kraken) and Gavia (Teledyne). Poland chose three Saab A26 submarines in
+      2026. Its military spending more than doubled in five years and exceeds 4% of GDP, but most of
+      it goes to the Army: the radar only counts part of it. It readily buys outside its national
+      industry and can draw on the EU's SAFE loans.
+    angle: "Offer a sovereign European vehicle, ITAR-free, alongside the Kongsberg and Teledyne fleets already in service."
+    naval_focus_why: "Most of the increase goes to the Army (K2 and Abrams tanks, artillery); the Navy remains a small item."
+  NLD:
+    name: "Netherlands"
+    zone: "North Sea"
+    headline: "The navy most open to start-ups, with a real fast-adoption track."
+    why: >
+      The Royal Netherlands Navy signed a fast-adoption agreement with the start-up Lobster Robotics
+      (Scout drone) at the NATO summit in The Hague, and tests its aerial, surface and underwater
+      drones together in the MUST 2026 trials, run by in-house command software (IDUS). North Sea
+      infrastructure (cables, wind farms, pipelines) creates a permanent need for seabed surveillance.
+    angle: "Propose a MUST / SeaSEC trial, on the model of the Lobster Robotics agreement."
+    naval_focus_why: "The Navy is central for a North Sea country, with a mine countermeasures programme shared with Belgium."
+  ITA:
+    name: "Italy"
+    zone: "Mediterranean"
+    headline: "A national underwater hub that favours Italian industry."
+    why: >
+      The Marina Militare plans three large autonomous underwater drones (LDAUV) and platforms
+      dedicated to protecting undersea infrastructure. Fincantieri launched in La Spezia an integrated
+      protection system based on GraalTech drones. The Polo Nazionale della dimensione Subacquea
+      organises the sector around national players.
+    angle: "A partnership market (components, swarms) rather than a direct sales market."
+    naval_focus_why: "A large navy, but a budget spread without a marked maritime priority."
+  GRC:
+    name: "Greece"
+    zone: "Aegean / Eastern Mediterranean"
+    headline: "Wants its navy to be Europe's drone reference by 2030."
+    why: >
+      Minister Dendias opened a training centre for autonomous maritime systems in October 2026 and
+      set the 2030 goal. The navy is considering leasing three Israeli BlueWhale underwater drones,
+      operates Italian Pluto vehicles and unveiled a Greek-designed surface drone. A limited budget,
+      but a fast-buying logic and a long-standing strategic partner of France.
+    angle: "Build on the Franco-Greek relationship (FDI frigates) for a lease or service offer."
+    naval_focus_why: "A large navy facing Turkey, on a par with the Air Force."
+  ROU:
+    name: "Romania"
+    zone: "Black Sea"
+    headline: "The threat is daily in the Black Sea; the capability is still to be built."
+    why: >
+      Incidents involving drones, mines and merchant ships rose almost tenfold in 2026 according to
+      NATO. Romania, Bulgaria and Turkey extended their mine-clearance group to undersea
+      infrastructure protection in July 2026, notably around the Neptun Deep gas field. The country
+      can draw on €16.6bn of SAFE loans over 2026-2030.
+    angle: "A turnkey offer financed by SAFE, with local industrial cooperation."
+    naval_focus_why: "Spending goes to land forces and air defence; the Black Sea navy is small."
+  UKR:
+    name: "Ukraine"
+    zone: "Black Sea"
+    headline: "The laboratory of uncrewed naval combat, but a competitor as much as a customer."
+    why: >
+      The Sub Sea Baby underwater drone hit a Russian submarine in port in Novorossiysk in December
+      2025. The Toloka and Marichka families are ramping up. The Ukrainian navy beat NATO in all five
+      scenarios of the REPMUS 2026 exercise. Its national industry is very fast and cheap, which makes
+      Ukraine more of a co-development partner than a customer.
+    angle: "Lessons learned and co-development, possibly through SAFE (purchases from Ukrainian industry are allowed)."
+    unranked_reason: "Not ranked: the war budget distorts the comparison, and its national industry makes Ukraine a co-development partner more than a customer."
+    naval_focus_why: "Not ranked."
+  SWE:
+    name: "Sweden"
+    zone: "Baltic"
+    headline: "An active, regular buyer, but Saab plays at home."
+    why: >
+      FMV ordered more Gavia vehicles (Teledyne) in March 2026 under a multi-year agreement, expects
+      Saab's AUV62-MR in 2027 and opened in 2026 a dynamic purchasing system for targets, plus a call
+      for a mine-clearance diving system. FMV's TED notices are among the most numerous in the radar.
+    angle: "Target the niches Saab does not cover (swarms, expendable vehicles) and FMV framework agreements."
+    naval_focus_why: "Effort spread across the three services, with new A26 submarines."
+  NOR:
+    name: "Norway"
+    zone: "Norwegian Sea / Arctic"
+    headline: "Kongsberg's home: the navy buys Norwegian."
+    why: >
+      The Royal Norwegian Navy is moving to autonomous mine warfare around Kongsberg's HUGIN, whose
+      AUV contracts reached NOK 1.7bn in 2026. A large budget per capita and strong exposure to
+      Russia's Northern Fleet, but a national champion that is very hard to dislodge.
+    angle: "Low commercial priority. Worth following as a technology benchmark."
+    naval_focus_why: "A maritime nation: frigates, submarines and seabed surveillance are national priorities."
+  DNK:
+    name: "Denmark"
+    zone: "Baltic straits"
+    headline: "Buys a lot, often, and publishes everything on TED."
+    why: >
+      Denmark controls the straits that close the Baltic. Its acquisition agency published a series
+      of underwater drone notices in 2026 (AUV, man-portable ROVs, a market dialogue on sensors). Its
+      military spending grew by about 164% in five years according to SIPRI. Tenders are open and
+      procedures readable.
+    angle: "Answer the market dialogues and published tenders with a turnkey offer."
+    naval_focus_why: "The straits and the Baltic make the Navy a priority of the acceleration plans."
+  FIN:
+    name: "Finland"
+    zone: "Gulf of Finland / Baltic"
+    headline: "A naval drone company created in early 2027, in a gulf where cables are already targeted."
+    why: >
+      The Finnish Navy is creating an Unmanned Systems Company in the Coastal Brigade at Upinniemi in
+      early 2027, with conscripts trained in waves through the year. It is to work with industry and
+      foreign partners. Finland hosted NATO's first large maritime drone trial in its waters in 2025
+      (Task Force X Baltic). Cables and gas pipelines in the Gulf of Finland have been damaged several
+      times since 2023. Patria remains the national partner, mainly for surface and aerial drones.
+    angle: "Offer Harpoons for the new company's training and experimentation, alongside Patria's surface drones."
+    naval_focus_why: "Land-first defence, but a coastal navy and protection of the Gulf of Finland cables."
+  PRT:
+    name: "Portugal"
+    zone: "Atlantic"
+    headline: "Host of NATO's naval drone showcase, and of the EU's first drone carrier."
+    why: >
+      The Portuguese Navy runs REPMUS, NATO's largest maritime drone exercise: in 2026, over 3,700
+      participants, about 300 systems and 36 navies at Tróia and Sesimbra. It has an operational
+      experimentation centre (CEOM) and expects the NRP D. João II, a drone carrier built by Damen,
+      in April 2027. Its published purchases remain modest (mine countermeasures ROV, AUV
+      maintenance), but it is the gateway to 36 navies.
+    angle: "Be at REPMUS 2027: that is where navies compare drones in real conditions."
+    naval_focus_why: "An Atlantic country with a very large maritime zone; the Navy carries most drone projects."
+  BEL:
+    name: "Belgium"
+    zone: "North Sea / Channel"
+    headline: "Europe's largest mine countermeasures drone programme, already awarded to Naval Group and Exail."
+    why: >
+      The Belgian-Dutch rMCM programme covers 12 motherships and around 120 drones, awarded in 2019
+      to Belgium Naval & Robotics (Naval Group and Exail). The first drone "toolbox" was delivered in
+      Zeebrugge in March 2026; the drones are built by Exail in Ostend. Belgium also buys directly:
+      12 ROVs for its mine-clearance divers in 2026. The core programme is locked, but Ostend hosts
+      NATO's naval mine warfare centre of excellence (Eguermin).
+    angle: "Aim at training (targets, decoys) and trials with Eguermin, not the core of rMCM."
+    naval_focus_why: "A small navy, but the rMCM programme is the country's first naval investment."
+  ESP:
+    name: "Spain"
+    zone: "Atlantic / Mediterranean"
+    headline: "A navy that wants underwater drones, preferably Spanish ones."
+    why: >
+      The Armada set up a drone experimentation centre (CEVENTA) in Rota and integrates its drones
+      through Navantia's NAIAD system. It bought a Kongsberg AUV for its BAM-IS vessel (€6.34m) and is
+      looking for an underwater drone for its S-80 submarines, preferably developed nationally.
+      Navantia and Kongsberg signed an agreement on HUGIN integration at Euronaval 2026. National
+      preference makes direct access difficult.
+    angle: "Go through a Spanish industrial partner (Navantia, Arquimea) rather than directly."
+    naval_focus_why: "A large navy (S-80 submarines, F-110 frigates), with no marked priority over the other services."
+
+benchmarks:
+  JPN:
+    name: "Japan"
+    headline: "A massive SHIELD programme, but a very national and distant market."
+    why: >
+      The 2026 budget allocates ¥128.7bn to the SHIELD littoral defence system (aerial, surface and
+      underwater drones), with a capability targeted for end 2027. The 2027 request adds research on
+      missile-launching underwater drones. Access for a European start-up remains very hard.
+    lesson: "The need for armed underwater drones is global."
+  AUS:
+    name: "Australia"
+    headline: "Proof that an underwater drone can go from prototype to series in three years."
+    why: >
+      An A$1.7bn five-year contract with Anduril for a Ghost Shark fleet, built in Sydney, with a
+      first vehicle delivered in early 2026. The market is locked by this programme, but it is the
+      best argument to convince a European navy to move fast.
+    lesson: "An underwater drone can go from prototype to series in three years."
+  SGP:
+    name: "Singapore"
+    headline: "The first navy to replace its mine hunters with drones, and a customer of a French SME."
+    why: >
+      Singapore is replacing its Bedok mine hunters with an uncrewed fleet (ST Engineering) delivered
+      from 2027, and put the French firm RTsys's COMET-MCM drones into service in 2026. A useful
+      precedent: a French SME can win a demanding navy.
+    lesson: "A French SME (RTsys) can win a demanding navy."
+
+competitors:
+  "Exail":
+    country: "France"
+    type: "Listed mid-cap"
+    products: "UMIS (A18-M, SEASCAN, K-STER), DriX surface drones"
+    where: "Belgium, Netherlands, France (SLAM-F), Singapore and several NATO navies through NSPA"
+    signal: >
+      Record 2025 order intake of €844m (+87%), backlog above €1bn. In January 2026 NSPA ordered
+      several hundred K-STERs for European navies, under a 2024 framework agreement.
+    takeaway: >
+      Europe's mine warfare leader. The NSPA framework shows the right contract vehicle: one
+      contract, several customer navies.
+  "Kongsberg":
+    country: "Norway"
+    type: "Listed group"
+    products: "HUGIN (Superior, Endurance, Edge), MUNIN"
+    where: "Norway, Poland (Kormoran II), United States (DIU), a dozen navies"
+    signal: >
+      2026 AUV contracts up to NOK 1.7bn, including a $54m extension from the US DIU in October 2026.
+      HUGIN production started in the United States.
+    takeaway: >
+      The high-end reference. A newcomer does not win on unit performance but on price, rate and
+      sovereignty.
+  "Saab":
+    country: "Sweden"
+    type: "Listed group"
+    products: "AUV62-MR, Sabertooth, Double Eagle"
+    where: "Sweden (AUV62-MR deliveries in 2027), Poland (Double Eagle), civil offshore"
+    signal: >
+      A new AUV62-MR version with synthetic aperture sonar launched for export in February 2026.
+      Poland chose Saab's A26 submarines in 2026, strengthening its Baltic position.
+    takeaway: "Unshakeable in Sweden. Elsewhere it sells high-end: the mass-produced niche remains open."
+  "Teledyne Gavia":
+    country: "United States / Iceland"
+    type: "Subsidiary of a listed group"
+    products: "GAVIA (modular man-portable AUV)"
+    where: "18 countries, including Sweden, Denmark, Poland and Portugal"
+    signal: >
+      Sweden's FMV placed a follow-on order in March 2026 under a multi-year agreement. Denmark buys
+      Gavia training targets and their maintenance.
+    takeaway: >
+      The most widespread portable format in Northern Europe. Its weak spot: US dependence for buyers
+      who want European sovereignty.
+  "HII Unmanned Systems":
+    country: "United States"
+    type: "Subsidiary of a listed group"
+    products: "REMUS (100, 300, 620)"
+    where: "United Kingdom (mine hunting), United States, many NATO navies"
+    signal: >
+      In November 2026 the UK MoD awarded it lot 2 of the mine hunting programme (MHC Block 2): eight
+      systems with underwater drones, launch and recovery and support, for about £303m. Contract
+      picked up automatically by the radar.
+    takeaway: >
+      The largest contract in the feed went to an American supplier. For a European, the argument
+      will not be "nothing else exists" but price, rate and no ITAR.
+  "Euroatlas / EvoLogics (Greyshark)":
+    country: "Germany"
+    type: "SME"
+    products: "Greyshark S1-Bravo"
+    where: "Two European governments, for over €100m in total"
+    signal: >
+      Moving to series production at the end of 2026, with first deliveries before year end. The
+      European competitor closest to a series logic.
+    takeaway: "Watch closely: same promise (series, Europe), one year ahead commercially."
+  "Anduril":
+    country: "United States"
+    type: "Scale-up"
+    products: "Ghost Shark / Dive-XL, Dive-LD, Copperhead"
+    where: "Australia (A$1.7bn programme), United States, Atlantic Bastion partner in the UK"
+    signal: >
+      Ghost Shark went from prototype to programme of record in three years, with a factory in
+      Sydney. Agreement with HD Hyundai in 2026 to co-develop underwater drones.
+    takeaway: >
+      The model to copy for speed. Its limit in Europe: US export rules (ITAR) and the European
+      preference in SAFE and EDIP.
+  "Helsing":
+    country: "Germany / United Kingdom"
+    type: "Scale-up"
+    products: "SG-1 Fathom glider, Lura acoustic software"
+    where: "United Kingdom (Royal Navy demonstration, Plymouth factory), two other allied navies"
+    signal: >
+      SG-1 production in Plymouth since November 2025, acquisition of drone maker Blue Ocean, Atlantic
+      Bastion partner. Sells the software as much as the vehicle.
+    takeaway: >
+      A competitor on persistent surveillance. On the vehicle itself, Helsing could also become a
+      customer or a software partner.
+  "Pelagon":
+    country: "Netherlands / France"
+    type: "Seed-stage start-up"
+    products: "Underwater protection zones: acoustic sensors, AI, interceptor"
+    where: "Ports, naval bases, offshore installations"
+    signal: >
+      Came out of stealth in November 2026 with a seed round (Bpifrance, Elaia, Hexa). Technology
+      presented as ITAR-free. Offices in Rotterdam, Marseille and Paris.
+    takeaway: >
+      Not a head-on competitor: Pelagon protects a fixed site, a series drone covers an area. A
+      natural partner (the interceptor can be a third-party drone).
+  "Kraken Robotics":
+    country: "Canada"
+    type: "Listed SME"
+    products: "KATFISH sonar, synthetic aperture sonar, SeaPower batteries, Sonardyne (acquired 2026)"
+    where: "Poland (KATFISH), Canada, integrated on many underwater drones"
+    signal: >
+      $327m of orders announced in 2026 after the acquisition of Covelya (Sonardyne, EIVA). Supplies
+      batteries and sonars to several underwater drone makers.
+    takeaway: "A potential supplier rather than a competitor: sensors and energy."
+
+watchlist:
+  "Accords-cadres OTAN (NSPA)":
+    name: "NATO framework agreements (NSPA)"
+    kind: "Purchasing vehicle"
+    scope: "All NATO navies"
+    why: >
+      One framework contract lets several navies order without each launching a tender. Exail uses it
+      to sell K-STERs to several European navies (an order of about €40m in January 2026, under a
+      2024 agreement).
+    action: "Aim for an NSPA listing as soon as a product is qualified by a first navy."
+  "SAFE : 150 Md€ de prêts européens":
+    name: "SAFE: €150bn of EU loans"
+    kind: "Funding"
+    scope: "EU member states; Ukraine and EEA/EFTA countries can join common purchases"
+    why: >
+      Long-term loans for defence purchases, in principle common to at least two countries, with at
+      most 35% of component value from outside the EU, Ukraine and the EEA/EFTA. A drone with no ITAR
+      component ticks this box naturally.
+    action: "Build the offer with a second buyer country to enter a common purchase financed by SAFE."
+  "Atlantic Net, lot 2 (vivier de fournisseurs)":
+    name: "Atlantic Net, lot 2 (supplier pool)"
+    kind: "Access to the UK market"
+    scope: "Royal Navy"
+    why: >
+      Lot 2 of Atlantic Net gathers qualified suppliers whose offer may interest the Royal Navy
+      without being prime operator. The selected operator, Ocean Infinity, will have to buy vehicles
+      and sensors.
+    action: "Check the entry conditions for the pool and approach Ocean Infinity as a customer."
+  "TFX-Baltic, phase II":
+    name: "TFX-Baltic, phase II"
+    kind: "From experimentation to acquisition"
+    scope: "Denmark, Estonia, Finland, Germany, Latvia, Lithuania, Poland, Sweden"
+    why: >
+      In February 2026 eight Baltic allies signed a letter of intent to move from experimentation
+      fleets to nationally owned capabilities. In 2025 the task force tested 70 aerial and maritime
+      drones.
+    action: "Get on the experimentation campaigns: they are the antechamber of national purchases."
+  "Adoption rapide néerlandaise (RAAP)":
+    name: "Dutch rapid adoption (RAAP)"
+    kind: "From experimentation to acquisition"
+    scope: "Royal Netherlands Navy"
+    why: >
+      The Dutch MoD signed a 15 to 20-month prototyping contract with the start-up Lobster Robotics,
+      followed by integration into the MUST trials. The model can be repeated.
+    action: "Propose a similar agreement, backed by a North Sea demonstration."
+  "Fonds européen de la défense et EDIP":
+    name: "European Defence Fund and EDIP"
+    kind: "R&D and industrialisation funding"
+    scope: "Consortia of at least three entities from three eligible countries"
+    why: >
+      "Underwater warfare" topics come back every year (underwater networks, swarms, seabed
+      protection). The EDIP 2027 "ground and naval platforms" call is open until February 2027.
+      Details are collected automatically further down.
+    action: "Join a consortium led by a large prime rather than lead alone."
+  "Agence de l'innovation de défense (AID)":
+    name: "French Defence Innovation Agency (AID)"
+    kind: "Funding and experimentation"
+    scope: "France"
+    why: >
+      AID funds innovation acceleration projects that put a drone in the Navy's hands within months.
+      It did so for the DANAE armed surface drones (trials off Toulon in January 2026, three teams
+      selected in October) and co-funds with Naval Group a large underwater combat drone demonstrator
+      (UCUV). At Euronaval 2026, its one-stop desk welcomed start-ups on the ministry's stand.
+    action: "Propose an acceleration project on the DANAE model, centred on a Harpoon fleet for training and decoys."
+  "NATO DIANA":
+    name: "NATO DIANA"
+    kind: "NATO accelerator"
+    scope: "NATO countries"
+    why: >
+      NATO's accelerator selected 140 innovators from 22 countries in December 2026 for its 2027
+      cohort, starting in January for six months, with €100,000 each. One of the six challenges is
+      multi-domain autonomy of uncrewed systems. A new "Ignite" challenge is planned for autumn 2027,
+      and "dynamic" challenges are launched during the year for urgent needs.
+    action: "Watch the 2027 dynamic challenges and prepare the application for the 2028 cohort."
+  "REPMUS (Portugal, chaque septembre)":
+    name: "REPMUS (Portugal, every September)"
+    kind: "NATO showcase"
+    scope: "36 navies"
+    why: >
+      NATO's largest maritime drone exercise, led by the Portuguese Navy with NATO's research centre
+      (CMRE) and the European Defence Agency. In 2026: over 3,700 participants, about 300 systems,
+      36 navies, with a mine warfare strand at Sesimbra. This is where navies see drones work before
+      buying.
+    action: "Enter the Harpoon at REPMUS 2027 (late August to late September), on a decoy or target scenario."
+
+harpoon:
+  product:
+    summary: >
+      The Harpoon is a small autonomous underwater drone, designed to be built in series and lost
+      without regret. One platform takes interchangeable payloads (seeker, warhead, sensors) and
+      switches mission: intelligence, target acquisition, decoy or strike, and training in peacetime.
+      Arsenals aims to build one vehicle per hour.
+  segments:
+    - name: "Extra-large drones (XL-UUV)"
+      what: "Several metres and tonnes, long endurance, can carry other vehicles."
+      who: "Anduril (Ghost Shark), IAI and TKMS (BlueWhale), Naval Group (UCUV demonstrator)"
+      harpoon: "A possible carrier for the Harpoon, not a competitor."
+    - name: "Medium AUVs: mine warfare, ISR"
+      what: "1 to 5 m vehicles, recovered after each mission, expensive and few."
+      who: "Kongsberg (HUGIN), Exail (A18), Saab (AUV62), HII (REMUS 620)"
+      harpoon: "The adjacent segment: same buyers, but an expensive vehicle you do not lose."
+    - name: "Small expendable drones: effectors, decoys, targets"
+      what: "Light, numerous vehicles, launched by hand, that you accept to lose."
+      who: "Anduril (Copperhead), single-use mine disposal vehicles (Exail's K-STER C), training targets (Gavia)"
+      harpoon: "The Harpoon's segment."
+    - name: "Underwater gliders"
+      what: "Very long endurance, low speed, acoustic surveillance and oceanography."
+      who: "Helsing (SG-1 Fathom), Alseamar (SeaExplorer)"
+      harpoon: "Complementary: persistent listening, no action."
+    - name: "Tethered ROVs"
+      what: "Linked to the ship by a cable, piloted remotely, to inspect or neutralise."
+      who: "Saab Seaeye, Exail (SeaScan), many civil makers"
+      harpoon: "Off-topic, but often bought by the same mine warfare units."
+  faceoff:
+    intro: >
+      The direct competitor is Anduril's Copperhead. Both vehicles share one idea: a cheap underwater
+      drone, built in mass. They differ on how it is launched and what it is for.
+    rows:
+      - {label: "Origin", harpoon: "Arsenals, France, founded in March 2026", copperhead: "Anduril, United States, unveiled in April 2025"}
+      - {label: "Format", harpoon: "One common platform, interchangeable payloads (seeker, warhead, sensors)", copperhead: "Two classes (100 and 500 lb), each with a munition \"M\" version"}
+      - {label: "Missions", harpoon: "Intelligence, target acquisition, decoy, strike, training", copperhead: "Torpedo-like munition, and versions without a warhead"}
+      - {label: "Launch", harpoon: "By hand, from a ship or by air", copperhead: "From the large Dive-LD and Dive-XL (Ghost Shark) drones, air launch considered"}
+      - {label: "Speed", harpoon: "Not disclosed", copperhead: "Over 30 knots"}
+      - {label: "Target rate", harpoon: "One vehicle per hour", copperhead: "\"High hundreds to thousands\" a year, rectangular hull to simplify manufacturing"}
+      - {label: "For a European buyer", harpoon: "European manufacturer: can enter a common purchase financed by SAFE", copperhead: "American equipment subject to US export rules"}
+    takeaway: >
+      Copperhead is first a munition, designed for an Anduril ecosystem of large carrier drones. The
+      Harpoon is sold as an autonomous fleet, usable on its own and from peacetime (training, decoys).
+      Neither has published a unit price: that is where the contest will be decided.
+
+poste:
+  intro: >
+    I was asked to come back with a precise project. Rather than an email, here is the tool I would
+    run at Arsenals from the first week, and what I took from my first call with someone in the sector.
+  calls:
+    - who: "Sales director of a defence start-up (naval sector and NATO)"
+      learned:
+        - "The product is not enough: you need to know the contract vehicles (framework agreements, pooled purchases, European funding) through which the money actually arrives."
+        - "A programme only exists once its commitment authorisations are voted: follow budgets, not just announcements."
+        - "Industrial alliances (large primes, national integrators) open doors a start-up cannot open alone."
+        - "Sovereignty is a selling point in its own right in Europe, provided you can prove it component by component."
+        - "Know what you come looking for in this sector, and say it clearly."
+      shaped: "The \"Where the money comes from\" section and the open-door criterion of the scoring."
+  role:
+    title: "Business developer, European navies"
+    summary: >
+      Turn interest in the Harpoon into first orders, starting with the navies where need, budget and
+      a way in come together.
+    missions:
+      - "Keep the radar up to date and draw the three actions of the week from it every Monday."
+      - "Build an account plan for each of the five priority navies: decision makers, programmes, budget calendar, purchasing vehicle."
+      - "Answer published tenders and market dialogues, and put together trial applications (REPMUS, TFX-Baltic, AID projects, French Navy)."
+      - "Prepare and follow up the founders' meetings: notes, follow-ups, reports."
+      - "Spot the European Defence Fund and EDIP consortia where the Harpoon belongs."
+  plan:
+    - phase: "Days 1 to 30"
+      title: "Learn and map"
+      items:
+        - "Learn the product with the technical team: what the Harpoon does, does not do, and at what cost."
+        - "Validate or correct the radar's scoring with the founders."
+        - "Write the five priority account plans."
+      output: "A shared pipeline, each account with a dated next step."
+    - phase: "Days 31 to 60"
+      title: "Open doors"
+      items:
+        - "Get at least one qualified meeting per priority navy."
+        - "Apply to an experimentation campaign."
+        - "Identify one industrial partner per target country."
+      output: "Meetings held and a trial in preparation."
+    - phase: "Days 61 to 90"
+      title: "Convert"
+      items:
+        - "Turn a trial or a market dialogue into a priced proposal."
+        - "Prepare the listing on a framework agreement (NSPA or national)."
+        - "Review with the founders: what works, what we stop."
+      output: "A first commercial proposal submitted."
+  me:
+    - title: "I know the user"
+      text: "Saint-Cyr, Engineers branch, reserve second lieutenant in the 1st Parachute Hussar Regiment. I know what a platoon leader expects from equipment, and how to talk to the military."
+    - title: "I have sold from scratch"
+      text: "At SetMeUp (Station F), right hand to the CEO: cold prospecting and the full sales funnel, through to signed partnerships."
+    - title: "I can read a financing"
+      text: "M2 in Corporate Finance at EDHEC and an internship at WE DO GOOD: modelling financings presented to the investment committee. Useful for SAFE, the EDF and buyers' files."
+    - title: "I build my own tools"
+      text: "This radar is the proof: automatic collection, transparent scoring, updated every week without intervention."

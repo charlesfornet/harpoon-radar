@@ -1,0 +1,51 @@
+# Repères hors Europe : affichés à part, hors classement. Ils montrent que le besoin est mondial
+# et servent d'arguments face aux marines européennes.
+
+- code: JPN
+  name: Japon
+  flag: 🇯🇵
+  headline: Programme SHIELD massif, mais un marché très national et lointain.
+  why: 'Le budget 2026 consacre 128,7 Md¥ au système de défense littorale SHIELD (drones aériens, de surface
+    et sous-marins), avec une capacité visée pour fin 2027. La demande 2027 ajoute des recherches sur
+    des drones sous-marins lanceurs de missiles. L''accès pour une start-up européenne reste très difficile.
+
+    '
+  sources:
+  - label: 'Naval News : demande budgétaire 2027'
+    url: https://www.navalnews.com/naval-news/2026/08/japan-record-fy2027-defense-budget-new-ffm-submarines/
+  - label: 'Army Recognition : SHIELD dans le budget 2026'
+    url: https://armyrecognition.com/focus-analysis-conflicts/army/analysis-defense-and-security-industry/japan-fy2026-defense-budget-positions-shield-drones-as-core-pillar-of-southwestern-island-defense
+  lesson: Le besoin de drones sous-marins armés est mondial.
+
+- code: AUS
+  name: Australie
+  flag: 🇦🇺
+  headline: La preuve qu'un drone sous-marin peut passer du prototype à la série en trois ans.
+  why: 'Contrat de 1,7 Md A$ sur cinq ans avec Anduril pour une flotte de Ghost Shark, produite à Sydney,
+    avec un premier engin livré début 2026. Le marché est verrouillé par ce programme, mais c''est le
+    meilleur argument pour convaincre une marine européenne d''aller vite.
+
+    '
+  sources:
+  - label: 'Defense News : commande Ghost Shark'
+    url: https://defensenews.com/global/asia-pacific/2025/09/10/australia-orders-fleet-of-large-unmanned-submarines-from-anduril/
+  - label: 'Breaking Defense : première livraison'
+    url: https://breakingdefense.com/2025/11/first-ghost-shark-extra-large-auv-delivered-to-australian-navy/
+  lesson: Un drone sous-marin peut passer du prototype à la série en trois ans.
+
+- code: SGP
+  name: Singapour
+  flag: 🇸🇬
+  headline: Première marine à remplacer ses chasseurs de mines par des drones, et cliente d'une PME française.
+  why: 'Singapour remplace ses chasseurs de mines Bedok par une flotte sans équipage (ST Engineering),
+    livrée à partir de 2027, et a mis en service en 2026 les drones COMET-MCM du français RTsys. Un précédent
+    utile : une PME française peut gagner une marine asiatique exigeante.
+
+    '
+  sources:
+  - label: 'MINDEF : contrat drones de guerre des mines'
+    url: https://www.mindef.gov.sg/news-and-events/latest-releases/7may25_nr/
+  - label: 'Naval News : RTsys COMET-MCM à Singapour'
+    url: https://www.navalnews.com/naval-news/2026/08/singapore-navy-deploys-rtsys-comet-mcm-auvs-for-mine-countermeasures/
+  lesson: Une PME française (RTsys) peut gagner une marine exigeante.
+

@@ -1,0 +1,19 @@
+[project]
+name = "harpoon-radar"
+version = "1.0.0"
+description = "Where to sell a European underwater drone first: navy scoring and weekly tender watch."
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.ruff]
+line-length = 130
+target-version = "py311"
+src = ["pipeline"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E731", "E501"]  # long f-strings and HTML templates read better on one line
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["pipeline"]

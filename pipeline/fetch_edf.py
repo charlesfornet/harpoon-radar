@@ -15,11 +15,15 @@ from common import GENERATED, now_iso, request_with_retry, write_json
 API = "https://api.tech.ec.europa.eu/search-api/prod/rest/search"
 EDF_PROGRAMME = "44181033"
 TERMS = ["underwater", "naval", "maritime", "mine countermeasures", "seabed", "submarine", "unmanned"]
-# Only keep topics whose title or identifier clearly touch the naval / underwater domain.
+# Only keep topics that clearly touch the underwater / mine-warfare / unmanned-maritime domain.
+# Word boundaries matter: a bare "sea", "port" or "ship" would let in corvettes and hull monitoring.
 RELEVANT = re.compile(
-    r"underwater|naval|maritime|sea|mine|submarine|subsea|uww|nav|harbour|port|ship|anti-submarine|asw",
+    r"\buww\b|underwater|subsea|seabed|sub-sea|anti-submarine|\basw\b|mine counter|\bmcm\b|"
+    r"unmanned[^.]{0,40}(maritime|naval|underwater)|autonomous[^.]{0,40}(underwater|maritime)|"
+    r"uncrewed[^.]{0,40}(maritime|naval|underwater)|harbour protection|naval mine|naval platforms",
     re.IGNORECASE,
 )
+YEAR = re.compile(r"\b(20\d{2})\b")
 STATUS = {"31094501": "À venir", "31094502": "Ouvert", "31094503": "Clos"}
 
 
@@ -81,9 +85,10 @@ def main() -> None:
             meta = res.get("metadata", {})
             identifier = first(meta, "identifier")
             title = first(meta, "title", "")
-            if not identifier or not identifier.startswith("EDF-") or "-SPACE-" in identifier:
+            if not identifier or not identifier.startswith("EDF-") or "-SPACE-" in identifier or "MCBRN" in identifier:
                 continue
-            if not RELEVANT.search(f"{identifier} {title}"):
+            summary = (res.get("summary") or "")[:400]
+            if not RELEVANT.search(f"{identifier} {title} {summary}"):
                 continue
             deadline = (first(meta, "deadlineDate") or "")[:10] or None
             item = {
@@ -95,7 +100,7 @@ def main() -> None:
                 "opening": (first(meta, "startDate") or "")[:10] or None,
                 "deadline": deadline,
                 "call_budget_eur": topic_budget(meta, identifier),
-                "year": int(identifier.split("-")[1]) if identifier.split("-")[1].isdigit() else None,
+                "year": int(YEAR.search(identifier).group(1)) if YEAR.search(identifier) else None,
                 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/"
                 + identifier,
             }

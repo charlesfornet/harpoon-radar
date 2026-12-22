@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["data/*.yaml", "site/**", "pipeline/**", ".github/workflows/**"]
+    paths: ["data/*.yaml", "data/classifications.json", "site/**", "pipeline/**", "tests/**", "pyproject.toml", ".github/workflows/**"]
 
 permissions:
   contents: write
@@ -18,7 +18,22 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  qualite:
+    name: Lint et tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements-dev.txt
+      - run: ruff check pipeline tests
+      - run: pytest -q
+
   update:
+    name: Collecte, notation et déploiement
+    needs: qualite
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -29,35 +44,60 @@ jobs:
           python-version: "3.12"
           cache: pip
 
-      - run: pip install -r requirements.txt
+      - run: pip install -r requirements-dev.txt
 
       # Each source runs on its own: if one portal is down, the others still refresh
       # and the site keeps the last good file for the failing one.
+      # A push only rebuilds the site from the data already collected.
       - name: Appels d'offres UE (TED)
+        if: github.event_name != 'push'
         run: python pipeline/fetch_ted.py
         continue-on-error: true
+      - name: Appels d'offres français (BOAMP)
+        if: github.event_name != 'push'
+        run: python pipeline/fetch_boamp.py
+        continue-on-error: true
+      - name: Appels d'offres norvégiens (Doffin)
+        if: github.event_name != 'push'
+        run: python pipeline/fetch_doffin.py
+        env:
+          DOFFIN_API_KEY: ${{ secrets.DOFFIN_API_KEY }}
+        continue-on-error: true
       - name: Appels d'offres britanniques (Find a Tender)
+        if: github.event_name != 'push'
         run: python pipeline/fetch_fts.py
         timeout-minutes: 40
         continue-on-error: true
       - name: Fonds européen de la défense
+        if: github.event_name != 'push'
         run: python pipeline/fetch_edf.py
         continue-on-error: true
       - name: Budgets SIPRI
+        if: github.event_name != 'push'
         run: python pipeline/fetch_budgets.py
         continue-on-error: true
 
-      - name: Notation et données du site
+      - name: Classement des marchés, notation et données du site
         run: python pipeline/build.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
 
       - name: Contrôles qualité
         run: python pipeline/check.py
+
+      - name: Flux RSS et alerte Slack
+        run: python pipeline/notify.py
+        env:
+          SLACK_WEBHOOK_URL: ${{ github.event_name == 'schedule' && secrets.SLACK_WEBHOOK_URL || '' }}
+
+      - name: Fiches PDF par marine
+        run: python pipeline/briefs.py
 
       - name: Enregistrer les données
         run: |
           git config user.name "harpoon-radar-bot"
           git config user.email "harpoon-radar-bot@users.noreply.github.com"
-          git add data/generated site/data.json
+          git add data/generated data/classifications.json data/history site/data.json site/feed.xml
           git diff --cached --quiet || git commit -m "Données du $(date -u +%Y-%m-%d)"
           git pull --rebase -X theirs origin main
           git push

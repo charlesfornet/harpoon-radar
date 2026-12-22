@@ -1,149 +1,161 @@
 {
-  "source": "Find a Tender OCDS API — https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
-  "fetched_at": "2026-12-22T00:07:51+00:00",
-  "watermark": "2026-12-22T00:07:48",
-  "resume_url": null,
-  "window_end": null,
-  "scanned_last_run": 0,
-  "count": 6,
-  "notices": [
-    {
-      "id": "FTS-119734-2026",
-      "title": "715854517 - AUV In Service Support - TN",
-      "buyer": "Ministry of Defence",
-      "countries": [
-        "GBR"
-      ],
-      "published": "2026-12-17",
-      "deadline": null,
-      "kind_code": "award",
-      "kind": "Marché attribué",
-      "value": 4160000,
-      "currency": "GBP",
-      "value_eur": 4867200,
-      "cpv": [],
-      "sector": "defence",
-      "winners": [
-        "KONGSBERG DISCOVERY AS"
-      ],
-      "matched_by": "texte (Find a Tender)",
-      "url": "https://www.find-tender.service.gov.uk/Notice/119734-2026",
-      "source": "Find a Tender (UK)"
-    },
-    {
-      "id": "FTS-118222-2026",
-      "title": "CEFAS26-113 Collaboration Agreement for trialling and use of a micro-AUV on Cefas vessel surveys",
-      "buyer": "Centre for Environment, Fisheries and Aquaculture Science",
-      "countries": [
-        "GBR"
-      ],
-      "published": "2026-12-14",
-      "deadline": null,
-      "kind_code": "award",
-      "kind": "Marché attribué",
-      "value": null,
-      "currency": null,
-      "value_eur": null,
-      "cpv": [],
-      "sector": "civil",
-      "winners": [
-        "University of Southampton"
-      ],
-      "matched_by": "texte (Find a Tender)",
-      "url": "https://www.find-tender.service.gov.uk/Notice/118222-2026",
-      "source": "Find a Tender (UK)"
-    },
-    {
-      "id": "FTS-111427-2026",
-      "title": "MHC Block 2 Procurement of Unmanned Underwater Vehicles (UUVs), Associated Equipment and Support",
-      "buyer": "Defence Equipment and Support",
-      "countries": [
-        "GBR"
-      ],
-      "published": "2026-11-25",
-      "deadline": null,
-      "kind_code": "award",
-      "kind": "Marché attribué",
-      "value": null,
-      "currency": null,
-      "value_eur": null,
-      "cpv": [],
-      "sector": "defence",
-      "winners": [
-        "HII UNMANNED SYSTEMS, INC"
-      ],
-      "matched_by": "texte (Find a Tender)",
-      "url": "https://www.find-tender.service.gov.uk/Notice/111427-2026",
-      "source": "Find a Tender (UK)"
-    },
-    {
-      "id": "FTS-109340-2026",
-      "title": "MHC Block 2 Procurement of Unmanned Underwater Vehicles (UUVs), Associated Equipment and Support",
-      "buyer": "Defence Equipment and Support",
-      "countries": [
-        "GBR"
-      ],
-      "published": "2026-11-18",
-      "deadline": null,
-      "kind_code": "awardUpdate",
-      "kind": "Marché attribué",
-      "value": 303000000,
-      "currency": "GBP",
-      "value_eur": 354510000,
-      "cpv": [],
-      "sector": "defence",
-      "winners": [
-        "HII UNMANNED SYSTEMS, INC"
-      ],
-      "matched_by": "texte (Find a Tender)",
-      "url": "https://www.find-tender.service.gov.uk/Notice/109340-2026",
-      "source": "Find a Tender (UK)"
-    },
-    {
-      "id": "FTS-107786-2026",
-      "title": "MHC Block 2 Procurement of Unmanned Underwater Vehicles (UUVs), Associated Equipment and Support",
-      "buyer": "Defence Equipment and Support",
-      "countries": [
-        "GBR"
-      ],
-      "published": "2026-11-12",
-      "deadline": null,
-      "kind_code": "awardUpdate",
-      "kind": "Marché attribué",
-      "value": 303000000,
-      "currency": "GBP",
-      "value_eur": 354510000,
-      "cpv": [],
-      "sector": "defence",
-      "winners": [
-        "HII UNMANNED SYSTEMS, INC"
-      ],
-      "matched_by": "texte (Find a Tender)",
-      "url": "https://www.find-tender.service.gov.uk/Notice/107786-2026",
-      "source": "Find a Tender (UK)"
-    },
-    {
-      "id": "FTS-104308-2026",
-      "title": "MHC Block 2 Procurement of Unmanned Underwater Vehicles (UUVs), Associated Equipment and Support",
-      "buyer": "Defence Equipment and Support",
-      "countries": [
-        "GBR"
-      ],
-      "published": "2026-11-03",
-      "deadline": null,
-      "kind_code": "award",
-      "kind": "Marché attribué",
-      "value": 303000000,
-      "currency": "GBP",
-      "value_eur": 354510000,
-      "cpv": [],
-      "sector": "defence",
-      "winners": [
-        "HII UNMANNED SYSTEMS, INC"
-      ],
-      "matched_by": "texte (Find a Tender)",
-      "url": "https://www.find-tender.service.gov.uk/Notice/104308-2026",
-      "source": "Find a Tender (UK)"
-    }
-  ]
+ "source": "Find a Tender OCDS API — https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
+ "fetched_at": "2026-12-22T00:07:51+00:00",
+ "watermark": "2026-12-22T00:07:48",
+ "resume_url": null,
+ "window_end": null,
+ "scanned_last_run": 0,
+ "count": 6,
+ "notices": [
+  {
+   "id": "FTS-119734-2026",
+   "procedure_id": "ocds-h6vhtk-07d54d",
+   "title": "715854517 - AUV In Service Support - TN",
+   "description": "Salvage and Marine Operations (SALMO), part of the United Kingdom Ministry of Defence, intends to award a defence and security contract to Kongsberg Discovery Ltd (‘Kongsberg’) for the maintenance and support of Autonomous Underwater Vehicles (AUVs), to include support of the Acoustic Positioning Operating System and High Precision Acoustic Positioning system used by other Authority capabilities, for which Kongsberg is the Original Equipment Manufacturer (the “Requirement”).  \nThe estimated value of the contract is up to £4.16M (ex VAT), and the contract duration will be up to 5 years\nThe contract is to provide in-service support for HUGIN Superior AUV systems. The support covers telephone and email support, re-provisioning of spares, obsolescence management, vehicle mid-life refits, training and documentation. Support to Seabed Operations (which includes AUV and ROV), on Kongsberg Discovery OEM products (e.g. APOS).",
+   "buyer": "Ministry of Defence",
+   "countries": [
+    "GBR"
+   ],
+   "published": "2026-12-17",
+   "deadline": null,
+   "kind_code": "award",
+   "kind": "Marché attribué",
+   "value": 4160000.0,
+   "currency": "GBP",
+   "value_eur": 4967579,
+   "cpv": [],
+   "sector": "defence",
+   "winners": [
+    "KONGSBERG DISCOVERY AS"
+   ],
+   "matched_by": "texte (Find a Tender)",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119734-2026",
+   "source": "Find a Tender (UK)"
+  },
+  {
+   "id": "FTS-118222-2026",
+   "procedure_id": "ocds-h6vhtk-07d1e7",
+   "title": "CEFAS26-113 Collaboration Agreement for trialling and use of a micro-AUV on Cefas vessel surveys",
+   "description": "Acquisition of key marine environmental and ecological data is constrained by the cost and limited spatial/temporal coverage of traditional towed seabed imaging equipment deployed from large research vessels. Recent advances in low cost, small form-factor Autonomous Underwater Vehicles (AUVs) and their sensor payloads (imaging, bathymetric, geophysical, oceanographic and eDNA) have opened the door to their incorporation into \"business as usual\" operations, integrated with Cefas' core biodiversity and fisheries monitoring programmes. The Defra R&D funded \"Large Collaborative Project 006\" case study will trial the integration of a micro-AUV with R.V. Cefas Endeavour operations. This will look to demonstrate the ability of this technology in force-multiplying the UK governments benthic imaging and broader marine environmental data acquisition capability. \nCefas require use of a small form-factor (micro) AUV, complete with operator support, for use in Phase 1 (initial wet testing) and Phase 2 (demonstration campaign) of the MARVEL case study. This follows a successful initial concept trial of micro-AUV deployment and recovery from R.V. Cefas Endeavour's workboat, conducted during survey CEND092025, which proved deployment and recovery to be operationally viable to 160 m depth.  \nThis will allow further testing and refinement of the concept, in liaison with JNCC and Natural England, targeting MPA features and co-located fisheries monitoring objectives in the Celtic Sea, South West",
+   "buyer": "Centre for Environment, Fisheries and Aquaculture Science",
+   "countries": [
+    "GBR"
+   ],
+   "published": "2026-12-14",
+   "deadline": null,
+   "kind_code": "award",
+   "kind": "Marché attribué",
+   "value": null,
+   "currency": null,
+   "value_eur": null,
+   "cpv": [],
+   "sector": "civil",
+   "winners": [
+    "University of Southampton"
+   ],
+   "matched_by": "texte (Find a Tender)",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118222-2026",
+   "source": "Find a Tender (UK)"
+  },
+  {
+   "id": "FTS-111427-2026",
+   "procedure_id": "ocds-h6vhtk-0502d1",
+   "title": "MHC Block 2 Procurement of Unmanned Underwater Vehicles (UUVs), Associated Equipment and Support",
+   "description": "Mine Hunting Capability (MHC) Team Block 2 procurement of 8 Mission Systems, including Unmanned Underwater Vehicles, Launch and Recovery Systems, associated equipment and in-service support.",
+   "buyer": "Defence Equipment and Support",
+   "countries": [
+    "GBR"
+   ],
+   "published": "2026-11-25",
+   "deadline": null,
+   "kind_code": "award",
+   "kind": "Marché attribué",
+   "value": null,
+   "currency": null,
+   "value_eur": null,
+   "cpv": [],
+   "sector": "defence",
+   "winners": [
+    "HII UNMANNED SYSTEMS, INC"
+   ],
+   "matched_by": "texte (Find a Tender)",
+   "url": "https://www.find-tender.service.gov.uk/Notice/111427-2026",
+   "source": "Find a Tender (UK)"
+  },
+  {
+   "id": "FTS-109340-2026",
+   "procedure_id": "ocds-h6vhtk-0502d1",
+   "title": "MHC Block 2 Procurement of Unmanned Underwater Vehicles (UUVs), Associated Equipment and Support",
+   "description": "Mine Hunting Capability (MHC) Team Block 2 procurement of 8 Mission Systems, including Unmanned Underwater Vehicles, Launch and Recovery Systems, associated equipment and in-service support.",
+   "buyer": "Defence Equipment and Support",
+   "countries": [
+    "GBR"
+   ],
+   "published": "2026-11-18",
+   "deadline": null,
+   "kind_code": "awardUpdate",
+   "kind": "Marché attribué",
+   "value": 303000000.0,
+   "currency": "GBP",
+   "value_eur": 361821287,
+   "cpv": [],
+   "sector": "defence",
+   "winners": [
+    "HII UNMANNED SYSTEMS, INC"
+   ],
+   "matched_by": "texte (Find a Tender)",
+   "url": "https://www.find-tender.service.gov.uk/Notice/109340-2026",
+   "source": "Find a Tender (UK)"
+  },
+  {
+   "id": "FTS-107786-2026",
+   "procedure_id": "ocds-h6vhtk-0502d1",
+   "title": "MHC Block 2 Procurement of Unmanned Underwater Vehicles (UUVs), Associated Equipment and Support",
+   "description": "Mine Hunting Capability (MHC) Team Block 2 procurement of 8 Mission Systems, including Unmanned Underwater Vehicles, Launch and Recovery Systems, associated equipment and in-service support.",
+   "buyer": "Defence Equipment and Support",
+   "countries": [
+    "GBR"
+   ],
+   "published": "2026-11-12",
+   "deadline": null,
+   "kind_code": "awardUpdate",
+   "kind": "Marché attribué",
+   "value": 303000000.0,
+   "currency": "GBP",
+   "value_eur": 361821287,
+   "cpv": [],
+   "sector": "defence",
+   "winners": [
+    "HII UNMANNED SYSTEMS, INC"
+   ],
+   "matched_by": "texte (Find a Tender)",
+   "url": "https://www.find-tender.service.gov.uk/Notice/107786-2026",
+   "source": "Find a Tender (UK)"
+  },
+  {
+   "id": "FTS-104308-2026",
+   "procedure_id": "ocds-h6vhtk-0502d1",
+   "title": "MHC Block 2 Procurement of Unmanned Underwater Vehicles (UUVs), Associated Equipment and Support",
+   "description": "Mine Hunting Capability (MHC) Team Block 2 procurement of 8 Mission Systems, including Unmanned Underwater Vehicles, Launch and Recovery Systems, associated equipment and in-service support.",
+   "buyer": "Defence Equipment and Support",
+   "countries": [
+    "GBR"
+   ],
+   "published": "2026-11-03",
+   "deadline": null,
+   "kind_code": "award",
+   "kind": "Marché attribué",
+   "value": 303000000.0,
+   "currency": "GBP",
+   "value_eur": 361821287,
+   "cpv": [],
+   "sector": "defence",
+   "winners": [
+    "HII UNMANNED SYSTEMS, INC"
+   ],
+   "matched_by": "texte (Find a Tender)",
+   "url": "https://www.find-tender.service.gov.uk/Notice/104308-2026",
+   "source": "Find a Tender (UK)"
+  }
+ ]
 }

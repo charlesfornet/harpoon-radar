@@ -7,7 +7,12 @@
 #                    industriels déjà en place, financements européens mobilisables)
 # Le quatrième critère, budget, est calculé automatiquement chaque semaine à partir des
 # données SIPRI (niveau de dépense, croissance sur 5 ans, part du PIB).
-# Un bonus "signal marchés" (0 à 0,5) s'ajoute aux programmes selon les avis TED défense récents.
+# naval_focus (0,6 à 1,2) corrige ce budget : le SIPRI donne la dépense militaire totale, pas celle
+# de la marine. Une armée tournée vers la terre (Pologne, Roumanie) voit sa note budget réduite,
+# une nation maritime (Royaume-Uni, Norvège) la voit relevée. Le coefficient est un jugement,
+# justifié dans naval_focus_why, faute de budgets navals publiés de façon comparable.
+# Un bonus "signal marchés" (0 à 0,5) s'ajoute aux programmes selon les avis défense récents
+# jugés pertinents (pertinence 2 ou 3) sur les 12 derniers mois.
 
 - code: FRA
   name: "France"
@@ -18,6 +23,8 @@
   threat: 3
   programmes: 5
   accessibility: 4
+  naval_focus: 1.1
+  naval_focus_why: "Marine océanique complète (dissuasion, porte-avions) et programme anti-mines SLAM-F en cours."
   headline: "Marché domestique, le plus structuré d'Europe sur la guerre des fonds marins."
   why: >
     La DGA a commandé le 21 juillet 2026 douze drones de surface et sous-marins supplémentaires
@@ -40,6 +47,8 @@
   threat: 5
   programmes: 5
   accessibility: 3
+  naval_focus: 1.2
+  naval_focus_why: "Nation maritime : la marine et la protection de l'Atlantique Nord (Atlantic Bastion) sont au centre de la revue de défense."
   headline: "Atlantic Bastion achète du service, pas seulement des engins."
   why: >
     Atlantic Bastion vise un réseau de surveillance anti-sous-marine en Atlantique Nord. Son
@@ -67,6 +76,8 @@
   threat: 4
   programmes: 4
   accessibility: 3
+  naval_focus: 0.8
+  naval_focus_why: "Le réarmement va d'abord à l'armée de terre (brigade en Lituanie, chars, artillerie)."
   headline: "Le premier budget militaire d'Europe, mais des industriels déjà installés."
   why: >
     Le grand drone sous-marin BlueWhale (IAI / TKMS) a été livré le 25 février 2026 dans le
@@ -87,13 +98,16 @@
   threat: 5
   programmes: 4
   accessibility: 4
-  headline: "Un budget qui a plus que doublé en cinq ans, et une marine qui achète à l'étranger."
+  naval_focus: 0.6
+  naval_focus_why: "L'essentiel de la hausse va à l'armée de terre (chars K2 et Abrams, artillerie) ; la marine reste un petit poste."
+  headline: "Une menace maximale en Baltique, et une marine qui achète à l'étranger."
   why: >
     Les chasseurs de mines Kormoran II n°4 à 6 entrent en service en 2026-2027, équipés de
     HUGIN (Kongsberg, plus de 10 M€), de KATFISH (Kraken) et de Gavia (Teledyne). La Pologne a
     choisi trois sous-marins A26 de Saab en 2026. Sa dépense militaire a plus que doublé en cinq
-    ans et dépasse 4 % du PIB. Elle achète volontiers hors de son industrie nationale et peut
-    mobiliser les prêts européens SAFE.
+    ans et dépasse 4 % du PIB, mais l'essentiel va à l'armée de terre : le radar n'en retient
+    qu'une partie. Elle achète volontiers hors de son industrie nationale et peut mobiliser les
+    prêts européens SAFE.
   angle: "Proposer un engin souverain européen, sans ITAR, en complément des flottes Kongsberg et Teledyne déjà en service."
   sources:
     - {label: "Defensa.com : HUGIN pour les Kormoran II", url: "https://www.defensa.com/defensa-naval/kongsberg-suministrara-vehiculos-submarinos-no-tripulados-nuevos"}
@@ -108,6 +122,8 @@
   threat: 4
   programmes: 4
   accessibility: 5
+  naval_focus: 1.1
+  naval_focus_why: "Marine centrale pour un pays de mer du Nord, avec un programme anti-mines conjoint avec la Belgique."
   headline: "La marine la plus ouverte aux start-ups, avec un vrai mode d'adoption rapide."
   why: >
     La Marine néerlandaise a signé un accord d'adoption rapide avec la start-up Lobster
@@ -129,6 +145,8 @@
   threat: 3
   programmes: 4
   accessibility: 2
+  naval_focus: 1.0
+  naval_focus_why: "Marine importante, mais budget réparti sans priorité maritime marquée."
   headline: "Un pôle national de la dimension sous-marine qui privilégie l'industrie italienne."
   why: >
     La Marina Militare prévoit trois grands drones sous-marins autonomes (LDAUV) et des
@@ -149,6 +167,8 @@
   threat: 4
   programmes: 3
   accessibility: 4
+  naval_focus: 1.0
+  naval_focus_why: "Marine importante face à la Turquie, à parts égales avec l'armée de l'air."
   headline: "Veut faire de sa marine la référence européenne des drones d'ici 2030."
   why: >
     Le ministre Dendias a inauguré en octobre 2026 un centre de formation aux systèmes
@@ -170,6 +190,8 @@
   threat: 5
   programmes: 2
   accessibility: 4
+  naval_focus: 0.7
+  naval_focus_why: "Dépense tournée vers la terre et l'antiaérien ; la marine de mer Noire est petite."
   headline: "La menace est quotidienne en mer Noire, la capacité reste à construire."
   why: >
     Les incidents liés aux drones, aux mines et aux navires commerciaux ont été multipliés par
@@ -194,6 +216,8 @@
   threat: 5
   programmes: 5
   accessibility: 2
+  naval_focus: 1.0
+  naval_focus_why: "Hors classement."
   headline: "Le laboratoire du combat naval sans équipage, mais un concurrent autant qu'un client."
   why: >
     Le drone sous-marin Sub Sea Baby a touché un sous-marin russe à quai à Novorossiïsk en
@@ -214,6 +238,8 @@
   threat: 5
   programmes: 4
   accessibility: 3
+  naval_focus: 1.0
+  naval_focus_why: "Effort réparti entre les trois armées, avec de nouveaux sous-marins A26."
   headline: "Acheteur actif et régulier, mais Saab joue à domicile."
   why: >
     La FMV a commandé de nouveaux Gavia (Teledyne) en mars 2026 dans le cadre d'un accord
@@ -234,6 +260,8 @@
   threat: 4
   programmes: 4
   accessibility: 2
+  naval_focus: 1.2
+  naval_focus_why: "Nation maritime : frégates, sous-marins et surveillance des fonds marins sont des priorités nationales."
   headline: "Pays de Kongsberg : la marine achète norvégien."
   why: >
     La marine norvégienne bascule vers la guerre des mines autonome autour du HUGIN de
@@ -254,6 +282,8 @@
   threat: 5
   programmes: 3
   accessibility: 4
+  naval_focus: 1.1
+  naval_focus_why: "Les détroits et la mer Baltique font de la marine un poste prioritaire des plans d'accélération."
   headline: "Achète beaucoup, souvent, et publie tout sur TED."
   why: >
     Le Danemark contrôle les détroits qui ferment la Baltique. Son agence d'acquisition a
@@ -262,63 +292,99 @@
     le SIPRI. Les marchés sont ouverts et les procédures lisibles.
   angle: "Répondre aux dialogues marché et aux appels d'offres publiés, avec une offre clé en main."
   sources:
-    - {label: "Voir les avis danois dans le fil d'opportunités", url: "#opportunites"}
+    - {label: "Voir les avis danois dans le fil d'opportunités", url: "#marches"}
 
-- code: JPN
-  name: "Japon"
-  flag: "🇯🇵"
-  lat: 36.2
-  lon: 138.3
-  zone: "Mer de Chine orientale / Pacifique"
+- code: FIN
+  name: "Finlande"
+  flag: "🇫🇮"
+  lat: 62.5
+  lon: 26.0
+  zone: "Golfe de Finlande / Baltique"
+  threat: 5
+  programmes: 3
+  accessibility: 4
+  naval_focus: 0.9
+  naval_focus_why: "Défense d'abord terrestre, mais marine côtière et protection des câbles du golfe de Finlande."
+  headline: "Une compagnie de drones navals créée début 2027, dans un golfe où les câbles sont déjà visés."
+  why: >
+    La marine finlandaise crée début 2027 une compagnie de systèmes sans équipage au sein de la
+    brigade côtière d'Upinniemi, avec des conscrits formés par vagues tout au long de l'année.
+    Elle doit travailler avec l'industrie et des partenaires étrangers. La Finlande a accueilli
+    en 2025 le premier grand essai OTAN de drones maritimes dans ses eaux (Task Force X Baltic).
+    Câbles et gazoducs du golfe de Finlande ont été endommagés à plusieurs reprises depuis 2023.
+    Patria reste le partenaire national, surtout sur les drones de surface et aériens.
+  angle: "Proposer des Harpoon pour l'entraînement et l'expérimentation de la nouvelle compagnie, en complément des drones de surface de Patria."
+  sources:
+    - {label: "Defence Industry Europe : compagnie de drones de la brigade côtière (2027)", url: "https://defence-industry.eu/finnish-navy-to-establish-unmanned-systems-company-within-its-coastal-brigade-in-2027/"}
+    - {label: "OTAN ACT : essai Task Force X Baltic en Finlande", url: "https://www.act.nato.int/article/tfx-finnish-perspective/"}
+
+- code: PRT
+  name: "Portugal"
+  flag: "🇵🇹"
+  lat: 39.6
+  lon: -8.0
+  zone: "Atlantique"
+  threat: 3
+  programmes: 4
+  accessibility: 4
+  naval_focus: 1.1
+  naval_focus_why: "Pays atlantique à très grande zone maritime ; la marine porte l'essentiel des projets de drones."
+  headline: "Le pays qui accueille la vitrine OTAN des drones navals, et le premier porte-drones de l'UE."
+  why: >
+    La marine portugaise organise REPMUS, le plus grand exercice de drones maritimes de l'OTAN :
+    en 2026, plus de 3 700 participants, environ 300 systèmes et 36 marines à Tróia et Sesimbra.
+    Elle a un centre d'expérimentation opérationnelle (CEOM) et attend en avril 2027 le NRP
+    D. João II, porte-drones construit par Damen. Ses achats publiés restent modestes (ROV de
+    guerre des mines, maintenance d'AUV), mais c'est la porte d'entrée vers 36 marines.
+  angle: "Être à REPMUS 2027 : c'est là que les marines comparent les drones en conditions réelles."
+  sources:
+    - {label: "OTAN : REPMUS 2026 au Portugal", url: "https://www.nato.int/en/news-and-events/articles/news/2026/10/08/repmus-2026-in-portugal-brings-together-nato-allies-to-test-uncrewed-maritime-systems"}
+    - {label: "Baird Maritime : le porte-drones attendu à Lisbonne en avril 2027", url: "https://www.bairdmaritime.com/security/naval/naval-ships/nrp-d-joao-ii-commissioning"}
+
+- code: BEL
+  name: "Belgique"
+  flag: "🇧🇪"
+  lat: 50.7
+  lon: 4.6
+  zone: "Mer du Nord / Manche"
   threat: 4
   programmes: 4
-  accessibility: 1
-  headline: "Programme SHIELD massif, mais un marché très national et lointain."
-  why: >
-    Le budget 2026 consacre 128,7 Md¥ au système de défense littorale SHIELD (drones aériens,
-    de surface et sous-marins), avec une capacité visée pour fin 2027. La demande 2027 ajoute des
-    recherches sur des drones sous-marins lanceurs de missiles. L'accès pour une start-up
-    européenne reste très difficile.
-  angle: "Hors priorité. Signal utile pour montrer que le besoin est mondial."
-  sources:
-    - {label: "Naval News : demande budgétaire 2027", url: "https://www.navalnews.com/naval-news/2026/08/japan-record-fy2027-defense-budget-new-ffm-submarines/"}
-    - {label: "Army Recognition : SHIELD dans le budget 2026", url: "https://armyrecognition.com/focus-analysis-conflicts/army/analysis-defense-and-security-industry/japan-fy2026-defense-budget-positions-shield-drones-as-core-pillar-of-southwestern-island-defense"}
-
-- code: AUS
-  name: "Australie"
-  flag: "🇦🇺"
-  lat: -25.3
-  lon: 133.8
-  zone: "Indo-Pacifique"
-  threat: 3
-  programmes: 5
-  accessibility: 1
-  headline: "La preuve qu'un drone sous-marin peut passer du prototype à la série en trois ans."
-  why: >
-    Contrat de 1,7 Md A$ sur cinq ans avec Anduril pour une flotte de Ghost Shark, produite à
-    Sydney, avec un premier engin livré début 2026. Le marché est verrouillé par ce programme,
-    mais c'est le meilleur argument pour convaincre une marine européenne d'aller vite.
-  angle: "Référence à citer face aux marines européennes, pas une cible."
-  sources:
-    - {label: "Defense News : commande Ghost Shark", url: "https://defensenews.com/global/asia-pacific/2025/09/10/australia-orders-fleet-of-large-unmanned-submarines-from-anduril/"}
-    - {label: "Breaking Defense : première livraison", url: "https://breakingdefense.com/2025/11/first-ghost-shark-extra-large-auv-delivered-to-australian-navy/"}
-
-- code: SGP
-  name: "Singapour"
-  flag: "🇸🇬"
-  lat: 1.35
-  lon: 103.8
-  zone: "Détroit de Singapour"
-  threat: 3
-  programmes: 4
   accessibility: 3
-  headline: "Première marine à remplacer ses chasseurs de mines par des drones, et cliente d'une PME française."
+  naval_focus: 0.9
+  naval_focus_why: "Petite marine, mais le programme anti-mines rMCM est le premier investissement naval du pays."
+  headline: "Le plus gros programme de drones anti-mines d'Europe, déjà attribué à Naval Group et Exail."
   why: >
-    Singapour remplace ses chasseurs de mines Bedok par une flotte sans équipage (ST
-    Engineering), livrée à partir de 2027, et a mis en service en 2026 les drones COMET-MCM du
-    français RTsys. Un précédent utile : une PME française peut gagner une marine asiatique
-    exigeante.
-  angle: "Export à moyen terme, en s'appuyant sur le précédent RTsys."
+    Le programme belgo-néerlandais rMCM prévoit 12 navires-mères et environ 120 drones, confiés
+    en 2019 à Belgium Naval & Robotics (Naval Group et Exail). La première « boîte à outils » de
+    drones a été livrée à Zeebruges en mars 2026 ; les drones sont fabriqués chez Exail à Ostende.
+    La Belgique achète aussi en direct : 12 ROV pour ses plongeurs démineurs en 2026. Le cœur du
+    programme est verrouillé, mais Ostende accueille le centre d'excellence OTAN de guerre des
+    mines (Eguermin).
+  angle: "Viser l'entraînement (cibles, leurres) et l'expérimentation avec Eguermin, pas le cœur du programme rMCM."
   sources:
-    - {label: "MINDEF : contrat drones de guerre des mines", url: "https://www.mindef.gov.sg/news-and-events/latest-releases/7may25_nr/"}
-    - {label: "Naval News : RTsys COMET-MCM à Singapour", url: "https://www.navalnews.com/naval-news/2026/08/singapore-navy-deploys-rtsys-comet-mcm-auvs-for-mine-countermeasures/"}
+    - {label: "Exail : première boîte à outils rMCM livrée (mars 2026)", url: "https://www.exail.com/news/belgium-naval-amp-robotics-delivers-first-mcm-toolbox-for-the-belgian-dutch-rmcm-programme"}
+    - {label: "Naval News : 12 navires et environ 120 drones", url: "https://www.navalnews.com/event-news/cne-2026/2026/06/belgian-dutch-rmcm-programme-enters-critical-integration-phase/"}
+
+- code: ESP
+  name: "Espagne"
+  flag: "🇪🇸"
+  lat: 40.2
+  lon: -3.7
+  zone: "Atlantique / Méditerranée"
+  threat: 3
+  programmes: 3
+  accessibility: 2
+  naval_focus: 1.0
+  naval_focus_why: "Marine importante (sous-marins S-80, frégates F-110), sans priorité marquée sur les autres armées."
+  headline: "Une marine qui veut ses drones sous-marins, mais de préférence espagnols."
+  why: >
+    L'Armada a créé à Rota un centre d'expérimentation des drones (CEVENTA) et les intègre via
+    le système NAIAD de Navantia. Elle a acheté à Kongsberg un AUV pour son navire BAM-IS
+    (6,34 M€) et cherche un drone sous-marin pour ses sous-marins S-80, de préférence de
+    développement national. Navantia et Kongsberg ont signé à Euronaval 2026 un accord sur
+    l'intégration des HUGIN. La préférence nationale rend l'accès direct difficile.
+  angle: "Passer par un industriel espagnol (Navantia, Arquimea) plutôt qu'en direct."
+  sources:
+    - {label: "Escudo Digital : AUV Kongsberg pour le BAM-IS (6,34 M€)", url: "https://www.escudodigital.com/defensa/defensa-compra-dron-submarino-bam-is-armada-fabrica-navantia.html"}
+    - {label: "Defensa.com : un drone sous-marin national pour le S-80", url: "https://www.defensa.com/defensa-naval/armada-espanola-busca-robot-submarino-para-dotar-s-80plus"}
+    - {label: "ASD News : accord Navantia–Kongsberg (Euronaval 2026)", url: "https://asdnews.com/news/defense/2026/11/09/kongsberg-navantia-seek-collaboration-develop-undersea-solutions"}

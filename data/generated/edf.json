@@ -1,8 +1,20 @@
 {
   "source": "EU Funding & Tenders Portal (SEDIA search API), programme EDF",
-  "fetched_at": "2026-12-22T00:07:55+00:00",
-  "count": 21,
+  "fetched_at": "2026-12-22T00:39:44+00:00",
+  "count": 12,
   "topics": [
+    {
+      "id": "EDF-EDIP-P-2027-FNLC-CPA-GNPS",
+      "title": "Ground and naval platforms and systems",
+      "call": "EDF-EDIP-P-2027-FNLC-CPA",
+      "call_title": "2nd call for proposals for common procurement actions under the Programme",
+      "status": "Ouvert",
+      "opening": "2026-06-17",
+      "deadline": "2027-02-16",
+      "call_budget_eur": 150000000.0,
+      "year": 2027,
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-EDIP-P-2027-FNLC-CPA-GNPS"
+    },
     {
       "id": "EDF-2026-RA-UWW-FUWN",
       "title": "Development and validation of models predicting flow-related underwater noise",
@@ -28,18 +40,6 @@
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2026-RA-SI-UWW-CSBI-STEP"
     },
     {
-      "id": "EDF-2026-DA-NAVAL-EMSAS",
-      "title": "Enhanced medium-size semi-autonomous surface vessels",
-      "call": "EDF-2026-DA",
-      "call_title": "Development actions implemented via actual cost grants",
-      "status": "Clos",
-      "opening": "2026-02-11",
-      "deadline": "2026-09-29",
-      "call_budget_eur": 422000000.0,
-      "year": 2026,
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2026-DA-NAVAL-EMSAS"
-    },
-    {
       "id": "EDF-2025-RA-UWW-SOASW",
       "title": "Stand-off anti-submarine warfare engagement",
       "call": "EDF-2025-RA",
@@ -52,18 +52,6 @@
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2025-RA-UWW-SOASW"
     },
     {
-      "id": "EDF-2025-LS-RA-SI-ENERENV-NH2PS-STEP",
-      "title": "Naval hybrid propulsion and power systems",
-      "call": "EDF-2025-LS-RA-SI",
-      "call_title": "Spin-in EDF research actions implemented via lump sum grants",
-      "status": "Clos",
-      "opening": "2025-02-18",
-      "deadline": "2025-10-16",
-      "call_budget_eur": 20000000.0,
-      "year": 2025,
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2025-LS-RA-SI-ENERENV-NH2PS-STEP"
-    },
-    {
       "id": "EDF-2025-DA-UWW-AUWN-STEP",
       "title": "Advanced underwater networks",
       "call": "EDF-2025-DA",
@@ -74,18 +62,6 @@
       "call_budget_eur": 25000000.0,
       "year": 2025,
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2025-DA-UWW-AUWN-STEP"
-    },
-    {
-      "id": "EDF-2025-DA-NAVAL-DSNCC-STEP",
-      "title": "Digital Ship and Naval Combat Cloud",
-      "call": "EDF-2025-DA",
-      "call_title": "Development actions implemented via actual cost grants",
-      "status": "Clos",
-      "opening": "2025-02-18",
-      "deadline": "2025-10-16",
-      "call_budget_eur": 54000000.0,
-      "year": 2025,
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2025-DA-NAVAL-DSNCC-STEP"
     },
     {
       "id": "EDF-2024-RA-UWW-SACOM-STEP",
@@ -136,18 +112,6 @@
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2023-DA-UWW-ASW"
     },
     {
-      "id": "EDF-2023-DA-NAVAL-MMPC",
-      "title": "Modular and multirole patrol corvette",
-      "call": "EDF-2023-DA",
-      "call_title": "Call for EDF development actions  implemented via actual cost grants",
-      "status": "Clos",
-      "opening": "2023-06-21",
-      "deadline": "2023-11-21",
-      "call_budget_eur": 714500000.0,
-      "year": 2023,
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2023-DA-NAVAL-MMPC"
-    },
-    {
       "id": "EDF-2022-RA-UWW-UTS",
       "title": "Underwater manned-unmanned teaming and swarms",
       "call": "EDF-2022-RA",
@@ -182,78 +146,6 @@
       "call_budget_eur": 270000000.0,
       "year": 2022,
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2022-RA-ENERENV-CUW"
-    },
-    {
-      "id": "EDF-2022-DA-NAVAL-NCS",
-      "title": "Naval Collaborative Surveillance",
-      "call": "EDF-2022-DA",
-      "call_title": null,
-      "status": "Clos",
-      "opening": "2022-06-21",
-      "deadline": "2022-11-24",
-      "call_budget_eur": null,
-      "year": 2022,
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2022-DA-NAVAL-NCS"
-    },
-    {
-      "id": "EDF-2022-DA-NAVAL-MSAS",
-      "title": "Medium-size semi-autonomous surface vessel",
-      "call": "EDF-2022-DA",
-      "call_title": "Development actions through actual costs grants following the call for proposals",
-      "status": "Clos",
-      "opening": "2022-06-20",
-      "deadline": "2022-11-23",
-      "call_budget_eur": 510000000.0,
-      "year": 2022,
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2022-DA-NAVAL-MSAS"
-    },
-    {
-      "id": "EDF-2021-NAVAL-R-SSHM",
-      "title": "Ship Structural Health Monitoring",
-      "call": "EDF-2021-NAVAL-R",
-      "call_title": "Smart ships",
-      "status": "Clos",
-      "opening": "2021-09-08",
-      "deadline": "2021-12-08",
-      "call_budget_eur": 43500000.0,
-      "year": 2021,
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2021-NAVAL-R-SSHM"
-    },
-    {
-      "id": "EDF-2021-NAVAL-R-DSSDA",
-      "title": "Digital ship and ship digital architecture",
-      "call": "EDF-2021-NAVAL-R",
-      "call_title": "Smart ships",
-      "status": "Clos",
-      "opening": "2021-09-08",
-      "deadline": "2021-12-08",
-      "call_budget_eur": 43500000.0,
-      "year": 2021,
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2021-NAVAL-R-DSSDA"
-    },
-    {
-      "id": "EDF-2021-NAVAL-D-MMPC",
-      "title": "Modular and multirole patrol corvette",
-      "call": "EDF-2021-NAVAL-D",
-      "call_title": "Multirole and modular offshore patrol vessel",
-      "status": "Clos",
-      "opening": "2021-09-08",
-      "deadline": "2021-12-08",
-      "call_budget_eur": 60000000.0,
-      "year": 2021,
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-2021-NAVAL-D-MMPC"
-    },
-    {
-      "id": "EDF-EDIP-P-2027-FNLC-CPA-GNPS",
-      "title": "Ground and naval platforms and systems",
-      "call": "EDF-EDIP-P-2027-FNLC-CPA",
-      "call_title": "2nd call for proposals for common procurement actions under the Programme",
-      "status": "Ouvert",
-      "opening": "2026-06-17",
-      "deadline": "2027-02-16",
-      "call_budget_eur": 150000000.0,
-      "year": null,
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EDF-EDIP-P-2027-FNLC-CPA-GNPS"
     }
   ]
 }

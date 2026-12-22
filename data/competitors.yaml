@@ -1,6 +1,7 @@
 # Paysage concurrentiel autour d'un drone sous-marin européen produit en série.
 # position : "direct" (même besoin, même acheteur), "adjacent" (besoin voisin, peut devenir
 # partenaire ou concurrent), "fournisseur" (brique qu'un nouvel entrant peut acheter).
+# segments : segments de drones où l'acteur est présent (voir harpoon.yaml).
 # keywords : termes cherchés dans le fil d'opportunités pour repérer qui est déjà chez qui.
 
 - name: "Exail"
@@ -8,6 +9,7 @@
   position: "direct"
   type: "ETI cotée"
   products: "UMIS (A18-M, SEASCAN, K-STER), drones de surface DriX"
+  segments: ["medium", "light", "rov"]
   where: "Belgique, Pays-Bas, France (SLAM-F), Singapour et plusieurs marines OTAN via la NSPA"
   signal: >
     Prises de commandes 2025 record à 844 M€ (+87 %), carnet supérieur à 1 Md€. En janvier 2026,
@@ -26,6 +28,7 @@
   position: "direct"
   type: "Groupe coté"
   products: "HUGIN (Superior, Endurance, Edge), MUNIN"
+  segments: ["medium", "xl"]
   where: "Norvège, Pologne (Kormoran II), États-Unis (DIU), une douzaine de marines"
   signal: >
     Contrats AUV 2026 portés à 1,7 Md NOK, dont une extension de 54 M$ de l'agence américaine
@@ -43,6 +46,7 @@
   position: "direct"
   type: "Groupe coté"
   products: "AUV62-MR, Sabertooth, Double Eagle"
+  segments: ["medium", "rov"]
   where: "Suède (livraisons AUV62-MR en 2027), Pologne (Double Eagle), offshore civil"
   signal: >
     Nouvelle version AUV62-MR à sonar à synthèse d'ouverture lancée à l'export en février 2026.
@@ -57,6 +61,7 @@
   position: "direct"
   type: "Filiale d'un groupe coté"
   products: "GAVIA (AUV modulaire portable)"
+  segments: ["light", "medium"]
   where: "18 pays, dont la Suède, le Danemark, la Pologne et le Portugal"
   signal: >
     La FMV suédoise a passé une commande de suivi en mars 2026 dans le cadre d'un accord
@@ -74,6 +79,7 @@
   position: "direct"
   type: "Filiale d'un groupe coté"
   products: "REMUS (100, 300, 620)"
+  segments: ["light", "medium"]
   where: "Royaume-Uni (chasse aux mines), États-Unis, nombreuses marines de l'OTAN"
   signal: >
     Le ministère britannique de la Défense lui a attribué en novembre 2026 le lot 2 du programme
@@ -91,6 +97,7 @@
   position: "direct"
   type: "PME"
   products: "Greyshark S1-Bravo"
+  segments: ["medium"]
   where: "Deux gouvernements européens, pour plus de 100 M€ au total"
   signal: >
     Passage en production de série fin 2026, avec de premières livraisons avant la fin de
@@ -106,6 +113,7 @@
   position: "direct"
   type: "Start-up (scale-up)"
   products: "Ghost Shark / Dive-XL, Dive-LD, Copperhead"
+  segments: ["xl", "light"]
   where: "Australie (programme de 1,7 Md A$), États-Unis, partenaire d'Atlantic Bastion au Royaume-Uni"
   signal: >
     Ghost Shark est passé du prototype au programme officiel en trois ans, avec une usine à
@@ -123,6 +131,7 @@
   position: "direct"
   type: "Start-up (scale-up)"
   products: "Planeur SG-1 Fathom, logiciel acoustique Lura"
+  segments: ["glider"]
   where: "Royaume-Uni (démonstration Royal Navy, usine de Plymouth), deux autres marines alliées"
   signal: >
     Production du SG-1 à Plymouth depuis novembre 2025, rachat du fabricant de drones Blue
@@ -140,6 +149,7 @@
   position: "adjacent"
   type: "Start-up (amorçage)"
   products: "Zones de protection sous-marine : capteurs acoustiques, IA, intercepteur"
+  segments: []
   where: "Ports, bases navales, installations offshore"
   signal: >
     Sortie de discrétion en novembre 2026 avec un tour d'amorçage (Bpifrance, Elaia, Hexa).
@@ -157,6 +167,7 @@
   position: "fournisseur"
   type: "PME cotée"
   products: "Sonar KATFISH, sonar à synthèse d'ouverture, batteries SeaPower, Sonardyne (rachat 2026)"
+  segments: []
   where: "Pologne (KATFISH), Canada, intégré sur de nombreux drones sous-marins"
   signal: >
     327 M$ de commandes annoncées sur 2026 après le rachat de Covelya (Sonardyne, EIVA). Fournit

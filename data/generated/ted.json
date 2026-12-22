@@ -1,13 +1,14 @@
 {
   "source": "TED Search API v3 — https://api.ted.europa.eu/v3/notices/search",
-  "fetched_at": "2026-12-22T00:07:48+00:00",
+  "fetched_at": "2026-12-22T00:41:26+00:00",
   "lookback_days": 730,
-  "count": 80,
-  "defence_count": 31,
+  "count": 129,
   "notices": [
     {
-      "id": "881923-2026",
+      "id": "TED-881923-2026",
+      "procedure_id": "b1663718-d6ac-4158-ac2f-8c701dc0ed4a",
       "title": "Nabava plovila za uklanjanje onečišćenja i opreme",
+      "description": "Nabava plovila za uklanjanje onečišćenja i opreme Grupa 1: Plovilo za uklanjanje onečišćenja, sukladno pripadajućoj tehničkoj specifikaciji Grupa 2: Servisno pomoćno plovilo s vanbrodskim motorima i prikolicom za vuču (trailer), sukladno pripadajućoj tehničkoj specifikaciji Grupa 3: Vodeni skuter sa prikolicom za vuču (trailer), sukladno pripadajućoj tehničkoj specifikaciji Grupa 4: Terensko vozilo, sukladno pripadajućoj tehničkoj specifikaciji Grupa 5: Bespilotne letjelice, tip 1, sukladno pripadajućoj tehničkoj specifikaciji Grupa 6: Bespilotne letjelice, tip 2, sukladno pripadajućoj tehničkoj specifikaciji Grupa 7: Podvodna autonomna ronilica, sukladno pripadajućoj tehničkoj specifikaciji Prethodno savjetovanje - početak 06.05.2026., završetak 13.05.2026., Izvješće o provedenom savjetovanju 02.06.2026., https://eojn.hr/prior-consultation-ca/83211 Prethodno savjetovanje - početak 05.06.2026., završetak 14.06.2026., Izvješće o provedenom savjetovanju 02.07.2026., https://eojn.hr/prior-consultation-ca/86543",
       "buyer": "MINISTARSTVO UNUTARNJIH POSLOVA",
       "countries": [
         "HRV"
@@ -28,30 +29,44 @@
       ],
       "sector": "civil",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/881923-2026",
-      "history": [
-        {
-          "date": "2026-10-16",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/718660-2026"
-        },
-        {
-          "date": "2026-11-17",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/797404-2026"
-        },
-        {
-          "date": "2026-12-08",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/852422-2026"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/881923-2026"
     },
     {
-      "id": "848738-2026",
+      "id": "TED-852422-2026",
+      "procedure_id": "b1663718-d6ac-4158-ac2f-8c701dc0ed4a",
+      "title": "Nabava plovila za uklanjanje onečišćenja i opreme",
+      "description": "Nabava plovila za uklanjanje onečišćenja i opreme Grupa 1: Plovilo za uklanjanje onečišćenja, sukladno pripadajućoj tehničkoj specifikaciji Grupa 2: Servisno pomoćno plovilo s vanbrodskim motorima i prikolicom za vuču (trailer), sukladno pripadajućoj tehničkoj specifikaciji Grupa 3: Vodeni skuter sa prikolicom za vuču (trailer), sukladno pripadajućoj tehničkoj specifikaciji Grupa 4: Terensko vozilo, sukladno pripadajućoj tehničkoj specifikaciji Grupa 5: Bespilotne letjelice, tip 1, sukladno pripadajućoj tehničkoj specifikaciji Grupa 6: Bespilotne letjelice, tip 2, sukladno pripadajućoj tehničkoj specifikaciji Grupa 7: Podvodna autonomna ronilica, sukladno pripadajućoj tehničkoj specifikaciji Prethodno savjetovanje - početak 06.05.2026., završetak 13.05.2026., Izvješće o provedenom savjetovanju 02.06.2026., https://eojn.hr/prior-consultation-ca/83211 Prethodno savjetovanje - početak 05.06.2026., završetak 14.06.2026., Izvješće o provedenom savjetovanju 02.07.2026., https://eojn.hr/prior-consultation-ca/86543",
+      "buyer": "MINISTARSTVO UNUTARNJIH POSLOVA",
+      "countries": [
+        "HRV"
+      ],
+      "published": "2026-12-08",
+      "deadline": "2026-12-21",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 4534400.0,
+      "currency": "EUR",
+      "value_eur": 4534400,
+      "cpv": [
+        "34113200",
+        "34512000",
+        "34513600",
+        "34711200",
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/852422-2026"
+    },
+    {
+      "id": "TED-848738-2026",
+      "procedure_id": "3b313eef-879a-499e-8ad1-df3579a9d221",
       "title": "Reparatur SeaCat (Autonomes Unterwasser Fahrzeug)",
+      "description": "Reperatur eines AUV",
       "buyer": "Deutsches Zentrum für Luft- und Raumfahrt e.V. (DLR)",
       "countries": [
         "DEU"
@@ -70,13 +85,15 @@
       "winners": [
         "TKMS MARIDAN ApS"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/848738-2026"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/848738-2026"
     },
     {
-      "id": "836733-2026",
+      "id": "TED-836733-2026",
+      "procedure_id": "b603bd40-eeb6-4c21-9a6d-fe33999320b5",
       "title": "Purchase of a high-quality autonomous underwater vehicle (glider)",
+      "description": "University intends to acquire a high-quality autonomous underwater glider designed for conducting underwater water quality observations and environmental monitoring at various depths. The system operates autonomously along predefined mission routes and is suitable for long-duration data collection in marine and other aquatic environments. An Autonomous Underwater Vehicle (AUV aka glider) designed for long-duration oceanographic and environmental monitoring missions. The system operates by adjusting its buoyancy to move through the water column and is capable of collecting and transmitting scientific and environmental data from various depths. The glider shall be capable of operating at depths of at least 250 metres while operating autonomously along predefined mission routes. The AUV shall include navigation and an obstacle avoidance system (e.g. sonar-based or equivalent technology) and shall be capable of automatically returning to a predefined recovery location or launch point upon mission completion. The AUV shall have a minimum mission endurance of five (5) hours and shall be capable of maintaining an operational speed of at least 2 knots. Under water positioning accuracy should be at least. +-5% of the distance travelled. The product must have a warranty of at least one year. University under The NEMESIS project has previously purchased a YSI EXO2 multiparameter sonde and associated water-quality sensors. The AUV must be compatible with the existing EXO2 sonde and/or it",
       "buyer": "University of Turku",
       "countries": [
         "FIN"
@@ -97,13 +114,15 @@
       ],
       "sector": "civil",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/836733-2026"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/836733-2026"
     },
     {
-      "id": "828233-2026",
+      "id": "TED-828233-2026",
+      "procedure_id": "816a5265-58b1-47dc-aa61-4ebeb93b43f7",
       "title": "Long range AUV",
+      "description": "NTNU plans to acquire a Long-Range Autonomous Underwater Vehicle (AUV) as a flexible, cost-effective and open research platform for multidisciplinary oceanographic research, environmental monitoring, and the development, testing and demonstration of advanced technologies for underwater operations.",
       "buyer": "NTNU",
       "countries": [
         "NOR"
@@ -121,19 +140,21 @@
       ],
       "sector": "civil",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/828233-2026"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/828233-2026"
     },
     {
-      "id": "823112-2026",
+      "id": "TED-823112-2026",
+      "procedure_id": "04240575-45f8-462e-b4a5-41a1160ca2b1",
       "title": "Suministro de un vehículo autónomo no tripulado.",
+      "description": "Suministro de un vehículo autónomo no tripulado. El contrato se encuentra financiado al 100 % por el Cabildo de Gran Canaria, en el marco de la subvención directa nominativa concedida a PLOCAN mediante Resolución CGC/2025/10809, para la ejecución del proyecto \"Robótica marina para la monitorización sistemática y sostenible del océano, ciencia de datos, gestión climática, descarbonización, innovación y formación especializada de excelencia, en soporte a las estrategias de economía azul y transición ecológica en Canarias\".",
       "buyer": "Dirección del Consorcio para el Diseño, la Construcción, el Equipamiento y la Explotación de la Plataforma Oceánica de Canarias",
       "countries": [
         "ESP"
       ],
       "published": "2026-11-26",
-      "deadline": "2025-09-09",
+      "deadline": null,
       "kind_code": "can-standard",
       "kind": "Marché attribué",
       "value": 349995.0,
@@ -147,25 +168,15 @@
       "winners": [
         "GRAFINTA S.A"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/823112-2026",
-      "history": [
-        {
-          "date": "2025-08-11",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/524154-2025"
-        },
-        {
-          "date": "2025-11-03",
-          "kind": "Marché attribué",
-          "url": "https://ted.europa.eu/en/notice/-/detail/726277-2025"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/823112-2026"
     },
     {
-      "id": "824443-2026",
+      "id": "TED-824443-2026",
+      "procedure_id": "a4609d4b-4d81-4690-998f-9887f4f5fdb9",
       "title": "Utökad anskaffning AUV MCM Bärbar",
+      "description": "Utökad anskaffning AUV MCM Bärbar grundfarkost, och viss kringutrustning, inklusive reservdelar.",
       "buyer": "FMV",
       "countries": [
         "SWE"
@@ -176,7 +187,7 @@
       "kind": "Marché attribué",
       "value": 13671924.0,
       "currency": "SEK",
-      "value_eur": 1203129,
+      "value_eur": 1215660,
       "cpv": [
         "35512400"
       ],
@@ -184,13 +195,15 @@
       "winners": [
         "Teledyne Gavia"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/824443-2026"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/824443-2026"
     },
     {
-      "id": "800540-2026",
+      "id": "TED-800540-2026",
+      "procedure_id": "64c2b3b4-e571-4cd3-9e23-ab4dce6fdb07",
       "title": "Acquisition de drones navals et de leurs capteurs aériens et sous-marins",
+      "description": "La consultation à pour objet l'acquisition de drones navals et de leurs capteurs aériens et sous-marins",
       "buyer": "EPSCP-GE ENSTA Campus Brest",
       "countries": [
         "FRA"
@@ -211,20 +224,44 @@
       ],
       "sector": "defence",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/800540-2026",
-      "history": [
-        {
-          "date": "2026-10-27",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/744423-2026"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/800540-2026"
     },
     {
-      "id": "784643-2026",
+      "id": "TED-797404-2026",
+      "procedure_id": "b1663718-d6ac-4158-ac2f-8c701dc0ed4a",
+      "title": "Nabava plovila za uklanjanje onečišćenja i opreme",
+      "description": "Nabava plovila za uklanjanje onečišćenja i opreme Grupa 1: Plovilo za uklanjanje onečišćenja, sukladno pripadajućoj tehničkoj specifikaciji Grupa 2: Servisno pomoćno plovilo s vanbrodskim motorima i prikolicom za vuču (trailer), sukladno pripadajućoj tehničkoj specifikaciji Grupa 3: Vodeni skuter sa prikolicom za vuču (trailer), sukladno pripadajućoj tehničkoj specifikaciji Grupa 4: Terensko vozilo, sukladno pripadajućoj tehničkoj specifikaciji Grupa 5: Bespilotne letjelice, tip 1, sukladno pripadajućoj tehničkoj specifikaciji Grupa 6: Bespilotne letjelice, tip 2, sukladno pripadajućoj tehničkoj specifikaciji Grupa 7: Podvodna autonomna ronilica, sukladno pripadajućoj tehničkoj specifikaciji Prethodno savjetovanje - početak 06.05.2026., završetak 13.05.2026., Izvješće o provedenom savjetovanju 02.06.2026., https://eojn.hr/prior-consultation-ca/83211 Prethodno savjetovanje - početak 05.06.2026., završetak 14.06.2026., Izvješće o provedenom savjetovanju 02.07.2026., https://eojn.hr/prior-consultation-ca/86543",
+      "buyer": "MINISTARSTVO UNUTARNJIH POSLOVA",
+      "countries": [
+        "HRV"
+      ],
+      "published": "2026-11-17",
+      "deadline": "2026-12-10",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 4534400.0,
+      "currency": "EUR",
+      "value_eur": 4534400,
+      "cpv": [
+        "34113200",
+        "34512000",
+        "34513600",
+        "34711200",
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/797404-2026"
+    },
+    {
+      "id": "TED-784643-2026",
+      "procedure_id": "51cc3c43-cd99-401a-9090-839ad83775c0",
       "title": "Remotely Operated Vehicle (ROV)",
+      "description": "Remotely Operated Vehicle (ROV)",
       "buyer": "GEOMAR Helmholtz-Zentrum für Ozeanforschung Kiel",
       "countries": [
         "DEU"
@@ -243,13 +280,15 @@
       "winners": [
         "Soil Machine Dynamics Ltd."
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/784643-2026"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/784643-2026"
     },
     {
-      "id": "782726-2026",
+      "id": "TED-782726-2026",
+      "procedure_id": "8f88080b-38f7-426b-bfd8-c0aa6980e3d9",
       "title": "CFT for the supply of Multi Modal ROV (and Accessories)",
+      "description": "The Minister for Defence (the “Contracting Authority”) is seeking responses from economic operators (“Candidates”) through this Pre-Qualification Questionnaire (PQQ) for the purchase of a Multi Modal ROV to the Department of Defence, Ireland for use by the Irish Defence Forces. The requirement exists for the supply of up to 3 units. It is intended that the purchase arising from this competition shall be delivered DAP (Incoterms) Naval Base, Haulbowline, Co. Cork, Ireland. In summary, The Defence Forces wishes to procure up to three (3) multi-function, battery powered ROV’s primarily designed for Maritime Explosive Ordnance Disposal but adaptable for use in theatres such as Search and Recovery (SAR), Mine Counter measures (MCM), and Critical Infrastructure Protection (CIP). An option to purchase a third unit will be retained by contracting authority. Launching and recovering must be possible with a 2-man team from land and small boats. Ease of handling and deployment and a user-focused HMI should be to the forefront of tender submissions. Operational depth ≥300m. Further details of the requirements can be found at Appendix 1.",
       "buyer": "Department of Defence",
       "countries": [
         "IRL"
@@ -268,19 +307,21 @@
       ],
       "sector": "defence",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/782726-2026"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/782726-2026"
     },
     {
-      "id": "769766-2026",
+      "id": "TED-769766-2026",
+      "procedure_id": "a15f77aa-100c-4fa5-ad20-7a25f0e76160",
       "title": "PROCEDURA APERTA, AI SENSI DELL’ART. 71 DEL D.LGS. N. 36/2023, SUDDIVISA IN DUE LOTTI, PER L’AFFIDAMENTO DELLA FORNITURA DI UN’INFRASTRUTTURA PER L’OSSERVATORIO GEOCHIMICO SOTTOMARINO - LOTTO 1- E PER LA FORNITURA DI UN REMOTE OPERATED VEHICLE (ROV) CON ACCESSORI- LOTTO 2 - PER MONITORAGGIO MARINO CAMPI FLEGREI, FINANZIATA NELL’AMBITO DEL PROGETTO ROSE.",
+      "description": "PROCEDURA APERTA, AI SENSI DELL’ART. 71 DEL D.LGS. N. 36/2023, SUDDIVISA IN DUE LOTTI, PER L’AFFIDAMENTO DELLA FORNITURA DI UN’INFRASTRUTTURA PER L’OSSERVATORIO GEOCHIMICO SOTTOMARINO - LOTTO 1- E PER LA FORNITURA DI UN REMOTE OPERATED VEHICLE (ROV) CON ACCESSORI- LOTTO 2 - PER MONITORAGGIO MARINO CAMPI FLEGREI, FINANZIATA NELL’AMBITO DEL PROGETTO ROSE.",
       "buyer": "Istituto Nazionale di Geofisica e Vulcanologia",
       "countries": [
         "ITA"
       ],
       "published": "2026-11-05",
-      "deadline": "2026-03-06",
+      "deadline": null,
       "kind_code": "can-standard",
       "kind": "Marché attribué",
       "value": 239000.0,
@@ -294,26 +335,50 @@
       "winners": [
         "SUB SEA LED S.R.L."
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/769766-2026",
-      "history": [
-        {
-          "date": "2026-01-26",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/56903-2026"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/769766-2026"
     },
     {
-      "id": "734698-2026",
+      "id": "TED-744423-2026",
+      "procedure_id": "64c2b3b4-e571-4cd3-9e23-ab4dce6fdb07",
+      "title": "Acquisition de drones navals et de leurs capteurs aériens et sous-marins",
+      "description": "La consultation à pour objet l'acquisition de drones navals et de leurs capteurs aériens et sous-marins",
+      "buyer": "EPSCP-GE ENSTA Campus Brest",
+      "countries": [
+        "FRA"
+      ],
+      "published": "2026-10-27",
+      "deadline": "2026-11-25",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "32570000",
+        "35512400",
+        "38112100",
+        "38114000",
+        "38296000"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/744423-2026"
+    },
+    {
+      "id": "TED-734698-2026",
+      "procedure_id": "1524cbcc-be96-4a9a-8e77-eab04bc29d9f",
       "title": "CONTRATO DE SUMINISTROS PARA EL SEGUIMIENTO DE LA BIODIVERSIDAD Y MEJORA DE LA VIGILANCIA EN LA RN 2000 MARINA Y LITORAL EN LA COMUNIDAD AUTÓNOMA DE ANDALUCÍA (AND_63).",
+      "description": "CONTRATO DE SUMINISTROS PARA EL SEGUIMIENTO DE LA BIODIVERSIDAD Y MEJORA DE LA VIGILANCIA EN LA RN 2000 MARINA Y LITORAL EN LA COMUNIDAD AUTÓNOMA DE ANDALUCÍA (AND_63).",
       "buyer": "CONSEJERIA DE SOSTENIBILIDAD Y MEDIO AMBIENTE",
       "countries": [
         "ESP"
       ],
       "published": "2026-10-23",
-      "deadline": "2026-04-21",
+      "deadline": null,
       "kind_code": "can-standard",
       "kind": "Marché attribué",
       "value": 359615.2,
@@ -335,20 +400,44 @@
       ],
       "sector": "civil",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/734698-2026",
-      "history": [
-        {
-          "date": "2026-04-21",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/272295-2026"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/734698-2026"
     },
     {
-      "id": "702779-2026",
+      "id": "TED-718660-2026",
+      "procedure_id": "b1663718-d6ac-4158-ac2f-8c701dc0ed4a",
+      "title": "Nabava plovila za uklanjanje onečišćenja i opreme",
+      "description": "Nabava plovila za uklanjanje onečišćenja i opreme Grupa 1: Plovilo za uklanjanje onečišćenja, sukladno pripadajućoj tehničkoj specifikaciji Grupa 2: Servisno pomoćno plovilo s vanbrodskim motorima i prikolicom za vuču (trailer), sukladno pripadajućoj tehničkoj specifikaciji Grupa 3: Vodeni skuter sa prikolicom za vuču (trailer), sukladno pripadajućoj tehničkoj specifikaciji Grupa 4: Terensko vozilo, sukladno pripadajućoj tehničkoj specifikaciji Grupa 5: Bespilotne letjelice, tip 1, sukladno pripadajućoj tehničkoj specifikaciji Grupa 6: Bespilotne letjelice, tip 2, sukladno pripadajućoj tehničkoj specifikaciji Grupa 7: Podvodna autonomna ronilica, sukladno pripadajućoj tehničkoj specifikaciji Prethodno savjetovanje - početak 06.05.2026., završetak 13.05.2026., Izvješće o provedenom savjetovanju 02.06.2026., https://eojn.hr/prior-consultation-ca/83211 Prethodno savjetovanje - početak 05.06.2026., završetak 14.06.2026., Izvješće o provedenom savjetovanju 02.07.2026., https://eojn.hr/prior-consultation-ca/86543",
+      "buyer": "MINISTARSTVO UNUTARNJIH POSLOVA",
+      "countries": [
+        "HRV"
+      ],
+      "published": "2026-10-16",
+      "deadline": "2026-11-20",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 4534400.0,
+      "currency": "EUR",
+      "value_eur": 4534400,
+      "cpv": [
+        "34113200",
+        "34512000",
+        "34513600",
+        "34711200",
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/718660-2026"
+    },
+    {
+      "id": "TED-702779-2026",
+      "procedure_id": "090a4935-b6c4-44b2-91d8-f09f94bd89b9",
       "title": "Dynamiskt inköpssystem - Målspel",
+      "description": "Försvarets materielverk (FMV) och Försvarsmakten har ett återkommande och varierande behov av målspel för verifiering och validering, utbildning samt övningsverksamhet. För att möta detta behov på ett flexibelt och effektivt sätt avser FMV att etablera ett dynamiskt inköpssystem (DIS) för området målspel. Ett dynamiskt inköpssystem möjliggör för leverantörer att löpande ansöka om deltagande under hela systemets giltighetstid. De leverantörer som uppfyller angivna kvalificeringskrav kvalificeras till systemet och bjuds därefter in att delta i kommande upphandlingar. Tilldelning av kontrakt sker genom förnyad konkurrensutsättning (steg 2) mellan de kvalificerade leverantörerna. Det dynamiska inköpssystemet planeras vara giltigt till och med år 2030. Den totala uppskattade anskaffningsvolymen under systemets löptid uppgår till cirka 500 miljoner kronor. Det bör dock understrykas att FMV inte kan garantera någon specifik beställningssvolym eller fördelning över tid. Mot bakgrund av det rådande omvärldsläget och potentiella förändringar i behovsbilden kan det faktiska utfallet komma att avvika från den uppskattade volymen. Det dynamiska inköpssystemet skapar emellertid förutsättningar för att hantera sådana förändringar med bibehållen flexibilitet, utan att vara bundet till en fastställd takvolym.",
       "buyer": "FMV",
       "countries": [
         "SWE"
@@ -359,7 +448,7 @@
       "kind": "Appel d'offres",
       "value": 500000000.0,
       "currency": "SEK",
-      "value_eur": 44000000,
+      "value_eur": 44458276,
       "cpv": [
         "34740000",
         "35210000",
@@ -370,19 +459,21 @@
       ],
       "sector": "defence",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/702779-2026"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/702779-2026"
     },
     {
-      "id": "677354-2026",
+      "id": "TED-677354-2026",
+      "procedure_id": "ff1af9fe-80bd-4cdc-88dd-7ccc9b4677ca",
       "title": "Fornitura e posa in opera di n. 1 sistema di ricerca subacquea",
+      "description": "GARA EUROPEA A PROCEDURA APERTA PER L’APPALTO DELLA FORNITURA E POSA IN OPERA SOPRA SOGLIA COMUNITARIA DI N. 1 SISTEMA DI RICERCA SUBACQUEA, COMPOSTO DA VEICOLO A COMANDO REMOTO (ROV), COMPLETO DI TECNOLOGIA DI SUPERFICIE, PER LA DOTAZIONE STRUMENTALE DEL CORPO PERMANENTE DEI VIGILI DEL FUOCO DI TRENTO",
       "buyer": "Provincia Autonoma di Trento",
       "countries": [
         "ITA"
       ],
       "published": "2026-10-01",
-      "deadline": "2026-04-14",
+      "deadline": null,
       "kind_code": "can-standard",
       "kind": "Marché attribué",
       "value": 649200.0,
@@ -395,36 +486,21 @@
       "winners": [
         "Eurosportos Srl"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/677354-2026",
-      "history": [
-        {
-          "date": "2025-12-31",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/868533-2025"
-        },
-        {
-          "date": "2026-02-16",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/110120-2026"
-        },
-        {
-          "date": "2026-03-17",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/182477-2026"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/677354-2026"
     },
     {
-      "id": "662443-2026",
+      "id": "TED-662443-2026",
+      "procedure_id": "cba47b37-28cc-49cd-96e2-d273dda4ed14",
       "title": "Remote controlled underwater vessels (ROV)",
+      "description": "Remote controlled underwater vessels (ROV) Small to medium ROV classified down to 500 metres for use in carrying out various underwater operations. Shall be able to be handled by two persons.",
       "buyer": "NTNU",
       "countries": [
         "NOR"
       ],
       "published": "2026-09-25",
-      "deadline": "2026-06-05",
+      "deadline": null,
       "kind_code": "can-standard",
       "kind": "Marché attribué",
       "value": null,
@@ -438,31 +514,26 @@
       "winners": [
         "Blueye Robotics AS"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/662443-2026",
-      "history": [
-        {
-          "date": "2026-05-05",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/307867-2026"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/662443-2026"
     },
     {
-      "id": "637726-2026",
+      "id": "TED-637726-2026",
+      "procedure_id": "63ee58bc-3270-4bb9-b469-a5929e4757f9",
       "title": "DOSTAWA BEZZAŁOGOWEGO POJAZDU PODWODNEGO DO OCENY KONSTRUKCJI I POBIERANIA PRÓBEK ORAZ ROZPOZNANIA PODWODNEGO DLA LABORATORIUM BADAWCZEGO WIG",
+      "description": "Przedmiotem zamówienia jest dostawa bezzałogowego pojazdu podwodnego do oceny konstrukcji i pobierania próbek oraz rozpoznania podwodnego dla Laboratorium Badawczego WIG.",
       "buyer": "Wojskowa Akademia Techniczna im. Jarosława Dąbrowskiego",
       "countries": [
         "POL"
       ],
       "published": "2026-09-16",
-      "deadline": "2026-07-30",
+      "deadline": null,
       "kind_code": "can-standard",
       "kind": "Marché attribué",
       "value": 952383.0,
       "currency": "PLN",
-      "value_eur": 223810,
+      "value_eur": 215213,
       "cpv": [
         "35512400"
       ],
@@ -470,25 +541,15 @@
       "winners": [
         "ENAMOR Sp. z o. o."
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/637726-2026",
-      "history": [
-        {
-          "date": "2026-06-30",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/448353-2026"
-        },
-        {
-          "date": "2026-07-01",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/451640-2026"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/637726-2026"
     },
     {
-      "id": "629083-2026",
+      "id": "TED-629083-2026",
+      "procedure_id": "b8196eec-a90b-4d66-869d-15a35c5be64b",
       "title": "ACQUISIZIONE DI CESOIE ESPLOSIVE OMOLOGATE",
+      "description": "ACQUISIZIONE DI CESOIE ESPLOSIVE OMOLOGATE",
       "buyer": "DIREZIONE DEGLI ARMAMENTI NAVALI (NAVARM)",
       "countries": [
         "ITA"
@@ -505,13 +566,40 @@
       ],
       "sector": "defence",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/629083-2026"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/629083-2026"
     },
     {
-      "id": "610585-2026",
+      "id": "TED-609924-2026",
+      "procedure_id": "1e6a9bba-cf21-4193-b6a3-818e0a00357d",
+      "title": "Anskaffelse af undervandsrobotter (ROV-system)",
+      "description": "Forsvarsministeriets Materiel- og Indkøbsstyrelses (herefter ”FMI”) agter at indgå en kontrakt med SAAB UK Limited (herefter ”SAAB”) om anskaffelse af undervandsrobotter (samlet et ROV-system) samt tilhørende integrationsydelser. Kontrakten giver desuden FMI mulighed for løbende tilkøb af vedligeholdelsestjenesteydelser og reservedele i op til 15 år (svarende til ROV-systemets forventede levetid) efter underskrift af kontrakten. Anskaffelsen har hastende karakter og er en del af den danske oprustning som følge af den aktuelle sikkerhedspolitiske situation, idet ROV-systemet skal integreres på Forsvarets nye skib (Norwind Helm), som skal udgøre en ny, dedikeret kapacitet til overvågning af undersøisk infrastruktur i og omkring de danske farvande. FMI har således et operationelt tvingende og akut behov for at indgå kontrakten. Kontrakten tildeles direkte uden udbud til SAAB i henhold til den udbudsretlige hjemmel i krisebestemmelsen i FSD’s artikel 28, stk. 1, litra c, henset til anskaffelsens presserende karakter, jf. nærmere punktet ”Begrundelse for direkte tildeling”.",
+      "buyer": "Forsvarsministeriets Materiel- og Indkøbsstyrelse",
+      "countries": [
+        "DNK"
+      ],
+      "published": "2026-09-04",
+      "deadline": null,
+      "kind_code": "veat",
+      "kind": "Attribution directe",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/609924-2026"
+    },
+    {
+      "id": "TED-610585-2026",
+      "procedure_id": "99250d0c-e9c0-4946-9fec-4f15a258dc71",
       "title": "Dostawa 2 kpl. modułu kamery stereoskopowej do pojazdów podwodnych ROV t. V8 M500.",
+      "description": "Szczegółowy opis przedmiotu zamówienia zostanie zawarty w SWZ, która zostanie przekazana wykonawcom zaproszonym do składania ofert.",
       "buyer": "Komenda Portu Wojennego Gdynia",
       "countries": [
         "POL"
@@ -522,7 +610,7 @@
       "kind": "Marché attribué",
       "value": 2997735.32,
       "currency": "PLN",
-      "value_eur": 704468,
+      "value_eur": 677408,
       "cpv": [
         "35512400"
       ],
@@ -530,28 +618,23 @@
       "winners": [
         "ENAMOR Sp. z o.o."
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/610585-2026",
-      "history": [
-        {
-          "date": "2026-05-13",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/327137-2026"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/610585-2026"
     },
     {
-      "id": "609924-2026",
+      "id": "TED-608107-2026",
+      "procedure_id": "1e6a9bba-cf21-4193-b6a3-818e0a00357d",
       "title": "Anskaffelse af undervandsrobotter (ROV-system)",
+      "description": "Forsvarsministeriets Materiel- og Indkøbsstyrelses (herefter ”FMI”) agter at indgå en kontrakt med Saab Seaeye Ltd (herefter ”SAAB”) om anskaffelse af undervandsrobotter (samlet et ROV-system) samt tilhørende integrationsydelser. Kontrakten giver desuden FMI mulighed for løbende tilkøb af vedligeholdelsestjenesteydelser og reservedele i op til 15 år (svarende til ROV-systemets forventede levetid) efter underskrift af kontrakten. Anskaffelsen har hastende karakter og er en del af den danske oprustning som følge af den aktuelle sikkerhedspolitiske situation, idet ROV-systemet skal integreres på Forsvarets nye skib (Norwind Helm), som skal udgøre en ny, dedikeret kapacitet til overvågning af undersøisk infrastruktur i og omkring de danske farvande. FMI har således et operationelt tvingende og akut behov for at indgå kontrakten. Kontrakten tildeles direkte uden udbud til SAAB i henhold til den udbudsretlige hjemmel i krisebestemmelsen i FSD’s artikel 28, stk. 1, litra c, henset til anskaffelsens presserende karakter, jf. nærmere punktet ”Begrundelse for direkte tildeling”.",
       "buyer": "Forsvarsministeriets Materiel- og Indkøbsstyrelse",
       "countries": [
         "DNK"
       ],
-      "published": "2026-09-04",
+      "published": "2026-09-03",
       "deadline": null,
       "kind_code": "veat",
-      "kind": "Attribution directe (VEAT)",
+      "kind": "Attribution directe",
       "value": null,
       "currency": null,
       "value_eur": null,
@@ -560,25 +643,15 @@
       ],
       "sector": "defence",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/609924-2026",
-      "history": [
-        {
-          "date": "2026-08-25",
-          "kind": "Attribution directe (VEAT)",
-          "url": "https://ted.europa.eu/en/notice/-/detail/585766-2026"
-        },
-        {
-          "date": "2026-09-03",
-          "kind": "Attribution directe (VEAT)",
-          "url": "https://ted.europa.eu/en/notice/-/detail/608107-2026"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/608107-2026"
     },
     {
-      "id": "584413-2026",
+      "id": "TED-584413-2026",
+      "procedure_id": "ee852fe0-f864-41e4-a2d1-13740937daed",
       "title": "Anskaffelse af undervandsdroner (AUV-system)",
+      "description": "Forsvarsministeriets Materiel- og Indkøbsstyrelse (herefter ” FMI”) agter at indgå en kontrakt med Kongsberg Discovery AS (herefter ” Kongsberg”) om anskaffelse af undervandsdroner (samlet et AUV-system) samt tilhørende integrationsydelser. Kontrakten giver desuden FMI mulighed for løbende tilkøb af vedligeholdelsestjenesteydelser og reservedele i op til 10 år (svarende til AUV-systemets forventede levetid) efter underskrift af kontrakten. Anskaffelsen har hastende karakter og er en del af den danske oprustning som følge af den aktuelle sikkerhedspolitiske situation, idet AUV-systemet skal integreres på Forsvarets nye skib (Norwind Helm), som skal udgøre en ny, dedikeret kapacitet til overvågning af undersøisk infrastruktur i og omkring de danske farvande. FMI har således et operationelt tvingende og akut behov for at indgå kontrakten. Kontrakten tildeles direkte uden udbud til Kongsberg i henhold til den udbudsretlige hjemmel i krisebestemmelsen i FSD’s artikel 28, stk. 1, litra c, henset til anskaffelsens presserende karakter, jf. nærmere punktet ”Begrundelse for direkte tildeling”.",
       "buyer": "Forsvarsministeriets Materiel- og Indkøbsstyrelse",
       "countries": [
         "DNK"
@@ -586,7 +659,7 @@
       "published": "2026-08-25",
       "deadline": null,
       "kind_code": "veat",
-      "kind": "Attribution directe (VEAT)",
+      "kind": "Attribution directe",
       "value": null,
       "currency": null,
       "value_eur": null,
@@ -595,13 +668,40 @@
       ],
       "sector": "defence",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/584413-2026"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/584413-2026"
     },
     {
-      "id": "565155-2026",
+      "id": "TED-585766-2026",
+      "procedure_id": "1e6a9bba-cf21-4193-b6a3-818e0a00357d",
+      "title": "Anskaffelse af undervandsrobotter (ROV-system)",
+      "description": "Forsvarsministeriets Materiel- og Indkøbsstyrelses (herefter ”FMI”) agter at indgå en kontrakt med SAAB DYNAMICS AB (herefter ”SAAB”) om anskaffelse af undervandsrobotter (samlet et ROV-system) samt tilhørende integrationsydelser. Kontrakten giver desuden FMI mulighed for løbende tilkøb af vedligeholdelsestjenesteydelser og reservedele i op til 15 år (svarende til ROV-systemets forventede levetid) efter underskrift af kontrakten. Anskaffelsen har hastende karakter og er en del af den danske oprustning som følge af den aktuelle sikkerhedspolitiske situation, idet ROV-systemet skal integreres på Forsvarets nye skib (Norwind Helm), som skal udgøre en ny, dedikeret kapacitet til overvågning af undersøisk infrastruktur i og omkring de danske farvande. FMI har således et operationelt tvingende og akut behov for at indgå kontrakten. Kontrakten tildeles direkte uden udbud til SAAB i henhold til den udbudsretlige hjemmel i krisebestemmelsen i FSD’s artikel 28, stk. 1, litra c, henset til anskaffelsens presserende karakter, jf. nærmere punktet ”Begrundelse for direkte tildeling”.",
+      "buyer": "Forsvarsministeriets Materiel- og Indkøbsstyrelse",
+      "countries": [
+        "DNK"
+      ],
+      "published": "2026-08-25",
+      "deadline": null,
+      "kind_code": "veat",
+      "kind": "Attribution directe",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/585766-2026"
+    },
+    {
+      "id": "TED-565155-2026",
+      "procedure_id": "ecb4f0d3-af4a-453d-bd93-deb2213178eb",
       "title": "Aquisição de um Módulo de Veículo Subaquático Operado Remotamente (ROV) para o Navio de Investigação da Região Autónoma dos Açores",
+      "description": "Aquisição de um Módulo de Veículo Subaquático Operado Remotamente (ROV) para o Navio de Investigação da Região Autónoma dos Açores",
       "buyer": "Direção Regional das Pescas",
       "countries": [
         "PRT"
@@ -609,7 +709,7 @@
       "published": "2026-08-14",
       "deadline": null,
       "kind_code": "can-modif",
-      "kind": "Modification de marché",
+      "kind": "Modification",
       "value": 4499335.0,
       "currency": "EUR",
       "value_eur": 4499335,
@@ -618,20 +718,15 @@
       ],
       "sector": "civil",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/565155-2026",
-      "history": [
-        {
-          "date": "2026-06-19",
-          "kind": "Modification de marché",
-          "url": "https://ted.europa.eu/en/notice/-/detail/423204-2026"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/565155-2026"
     },
     {
-      "id": "525183-2026",
+      "id": "TED-525183-2026",
+      "procedure_id": "eaeb2cd3-11fb-4ce9-98b3-e44400e7d2cc",
       "title": "Acquisition de douze (12) Underwater Remotely Operated Vehicles (UW ROV) au profit des plongeurs du génie, du Service d’Enlèvement et de Destruction des Engins Explosifs (SEDEE), du groupe Naval Mine Warfare (NMW Gp) et du Special Forces Group (SF Gp), ainsi que les accessoires nécessaires, les pièces de rechanges, les outils spécifiques, la documentation, la formation.",
+      "description": "Douze (12) Underwater Remotely Operated Vehicles (UW ROV) au profit des plongeurs du génie, du Service d’Enlèvement et de Destruction des Engins Explosifs (SEDEE), du groupe Naval Mine Warfare (NMW Gp) et du Special Forces Group (SF Gp), ainsi que les accessoires nécessaires, les pièces de rechanges, les outils spécifiques, la documentation, la formation.",
       "buyer": "Ministère de la Défense",
       "countries": [
         "BEL"
@@ -648,19 +743,21 @@
       ],
       "sector": "defence",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/525183-2026"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/525183-2026"
     },
     {
-      "id": "513166-2026",
+      "id": "TED-513166-2026",
+      "procedure_id": "29314f2a-8893-4ddb-b0a9-85e75a9e006d",
       "title": "Suministro con instalación de equipos y sensores para mejora de la capacidad del Servicio Periférico de Drones (SPID) del Instituto de Investigaciones Marinas (INMAR) de la Universidad de Cádiz. Referencia EQC2024-007920-P, financiado por MCIU/AEI/10.13039/501100011033/UE, FEDER. Desglosado en 6 lotes.",
+      "description": "Suministro con instalación de equipos y sensores para mejora de la capacidad del Servicio Periférico de Drones (SPID) del Instituto de Investigaciones Marinas (INMAR) de la Universidad de Cádiz. Referencia EQC2024-007920-P, financiado por MCIU/AEI/10.13039/501100011033/UE, FEDER. Desglosado en 6 lotes: Lote 1: Suministro e instalación de LiDAR batimétrico, LiDAR topográfico y dos UAS completos necesarios para el despliegue de los sensores anteriores; UAS adaptado para despliegue de sensor hiperespectral; Antena GNSS de tierra. Lote 2: Suministro e instalación de radar de Penetración Terrestre (GPR). Lote 3: Suministro e instalación de magnetómetro. Lote 4: Suministro e instalación de vehículo submarino operado a control remoto (ROV) con umbilical, sistema de navegación de precisión, brazo robótico sumergible y láser de doble haz. Lote 5: Suministro e instalación de perfilador de corrientes acústico Doppler (ADCP) para instalarse en un vehículo autónomo de superficie (USV) y con las capacidades para instalarse en un vehículo submarino operado a control remoto (ROV); un sistema de posicionamiento acústico desde superficie (USBL); y un sonar de navegación de ROV. Lote 6: Suministro e instalación de sonar volumétrico 3D en tiempo real integrado en un vehículo autónomo de superficie (USV), con capacidades para ser integrado en un vehículo submarino operado remotamente (ROV).",
       "buyer": "Rectorado de la Universidad de Cádiz",
       "countries": [
         "ESP"
       ],
       "published": "2026-07-24",
-      "deadline": "2026-04-24",
+      "deadline": null,
       "kind_code": "can-standard",
       "kind": "Marché attribué",
       "value": 88429.95,
@@ -675,30 +772,15 @@
       "winners": [
         "SPH Engineering, SIA"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/513166-2026",
-      "history": [
-        {
-          "date": "2026-04-13",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/248706-2026"
-        },
-        {
-          "date": "2026-07-01",
-          "kind": "Marché attribué",
-          "url": "https://ted.europa.eu/en/notice/-/detail/449324-2026"
-        },
-        {
-          "date": "2026-07-02",
-          "kind": "Marché attribué",
-          "url": "https://ted.europa.eu/en/notice/-/detail/453266-2026"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/513166-2026"
     },
     {
-      "id": "511627-2026",
+      "id": "TED-511627-2026",
+      "procedure_id": "f8afd4d3-cb6e-4584-b911-280cdb79ec55",
       "title": "procedura aperta",
+      "description": "procedura aperta ex art. 71 co. 1 del D.lgs. n. 36/2023 volta alla stipula di un contratto in forma pubblica-amministrativa, finalizzato all’affidamento della fornitura di nr. 16 (sedici) veicoli subacquei Remotely Operated Vehicle (R.O.V.) per le esigenze della componente subacquea del Corpo",
       "buyer": "GUARDIA DI FINANZA",
       "countries": [
         "ITA"
@@ -713,15 +795,17 @@
       "cpv": [
         "35512400"
       ],
-      "sector": "civil",
+      "sector": "security",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/511627-2026"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/511627-2026"
     },
     {
-      "id": "504841-2026",
+      "id": "TED-504841-2026",
+      "procedure_id": "TED-504841-2026",
       "title": "Inspectieklasse ROV",
+      "description": "Voor de instandhouding en het beheer van kunstwerken en natte infrastructuur voert Rijkswaterstaat (hierna RWS) regelmatig onderwaterinspecties uit. Hiervoor beschikt RWS over verschillende methodes en meetsystemen. In sommige situaties zijn deze systemen niet toereikend en worden duikers ingeschakeld. Inspecties door duikers zijn echter kostbaar, brengen veiligheidsrisico’s met zich mee en veroorzaken operationele hinder. Om efficiënter, veiliger en frequenter te kunnen inspecteren is er behoefte aan een compacte inspectieklasse ROV. Deze Marktconsultatie dient ter voorbereiding op de voorgenomen aanbesteding om een inspectieklasse ROV met dienstverlening in te kopen. 1",
       "buyer": "Rijkswaterstaat Centrale Informatievoorziening",
       "countries": [
         "NLD"
@@ -741,13 +825,15 @@
       ],
       "sector": "civil",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/504841-2026"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/504841-2026"
     },
     {
-      "id": "464425-2026",
+      "id": "TED-464425-2026",
+      "procedure_id": "2557bc01-a9e4-4621-a2ac-ed5fc08aa732",
       "title": "Acquisition de ROV légers d’interventions sous-marines et leurs accessoires pour la Marine nationale.",
+      "description": "C’est un accord-cadre à bon de commande mono attributaire qui comporte : - une part à bons de commande sur barème conformément aux dispositions de l’article R. 2362-8 du code de la commande publique - une part à commandes pour aléas en application des articles R. 2372-19 à R. 2372-21 du code de la commande publique : Cette part permettra des achats sur devis des prestations hors barème qui seraient nécessaires pour des raisons techniques (évolutions techniques et matériels, ou réparations chez le fabriquant)",
       "buyer": "MARINE/DCSSF/DSSF/Brest",
       "countries": [
         "FRA"
@@ -764,13 +850,148 @@
       ],
       "sector": "defence",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/464425-2026"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/464425-2026"
     },
     {
-      "id": "403008-2026",
+      "id": "TED-453266-2026",
+      "procedure_id": "29314f2a-8893-4ddb-b0a9-85e75a9e006d",
+      "title": "Suministro con instalación de equipos y sensores para mejora de la capacidad del Servicio Periférico de Drones (SPID) del Instituto de Investigaciones Marinas (INMAR) de la Universidad de Cádiz. Referencia EQC2024-007920-P, financiado por MCIU/AEI/10.13039/501100011033/UE, FEDER. Desglosado en 6 lotes.",
+      "description": "Suministro con instalación de equipos y sensores para mejora de la capacidad del Servicio Periférico de Drones (SPID) del Instituto de Investigaciones Marinas (INMAR) de la Universidad de Cádiz. Referencia EQC2024-007920-P, financiado por MCIU/AEI/10.13039/501100011033/UE, FEDER. Desglosado en 6 lotes: Lote 1: Suministro e instalación de LiDAR batimétrico, LiDAR topográfico y dos UAS completos necesarios para el despliegue de los sensores anteriores; UAS adaptado para despliegue de sensor hiperespectral; Antena GNSS de tierra. Lote 2: Suministro e instalación de radar de Penetración Terrestre (GPR). Lote 3: Suministro e instalación de magnetómetro. Lote 4: Suministro e instalación de vehículo submarino operado a control remoto (ROV) con umbilical, sistema de navegación de precisión, brazo robótico sumergible y láser de doble haz. Lote 5: Suministro e instalación de perfilador de corrientes acústico Doppler (ADCP) para instalarse en un vehículo autónomo de superficie (USV) y con las capacidades para instalarse en un vehículo submarino operado a control remoto (ROV); un sistema de posicionamiento acústico desde superficie (USBL); y un sonar de navegación de ROV. Lote 6: Suministro e instalación de sonar volumétrico 3D en tiempo real integrado en un vehículo autónomo de superficie (USV), con capacidades para ser integrado en un vehículo submarino operado remotamente (ROV).",
+      "buyer": "Rectorado de la Universidad de Cádiz",
+      "countries": [
+        "ESP"
+      ],
+      "published": "2026-07-02",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 627748.0,
+      "currency": "EUR",
+      "value_eur": 627748,
+      "cpv": [
+        "35512400",
+        "35613000",
+        "38290000"
+      ],
+      "sector": "civil",
+      "winners": [
+        "ALAVA INGENIEROS S.A."
+      ],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/453266-2026"
+    },
+    {
+      "id": "TED-449324-2026",
+      "procedure_id": "29314f2a-8893-4ddb-b0a9-85e75a9e006d",
+      "title": "Suministro con instalación de equipos y sensores para mejora de la capacidad del Servicio Periférico de Drones (SPID) del Instituto de Investigaciones Marinas (INMAR) de la Universidad de Cádiz. Referencia EQC2024-007920-P, financiado por MCIU/AEI/10.13039/501100011033/UE, FEDER. Desglosado en 6 lotes.",
+      "description": "Suministro con instalación de equipos y sensores para mejora de la capacidad del Servicio Periférico de Drones (SPID) del Instituto de Investigaciones Marinas (INMAR) de la Universidad de Cádiz. Referencia EQC2024-007920-P, financiado por MCIU/AEI/10.13039/501100011033/UE, FEDER. Desglosado en 6 lotes: Lote 1: Suministro e instalación de LiDAR batimétrico, LiDAR topográfico y dos UAS completos necesarios para el despliegue de los sensores anteriores; UAS adaptado para despliegue de sensor hiperespectral; Antena GNSS de tierra. Lote 2: Suministro e instalación de radar de Penetración Terrestre (GPR). Lote 3: Suministro e instalación de magnetómetro. Lote 4: Suministro e instalación de vehículo submarino operado a control remoto (ROV) con umbilical, sistema de navegación de precisión, brazo robótico sumergible y láser de doble haz. Lote 5: Suministro e instalación de perfilador de corrientes acústico Doppler (ADCP) para instalarse en un vehículo autónomo de superficie (USV) y con las capacidades para instalarse en un vehículo submarino operado a control remoto (ROV); un sistema de posicionamiento acústico desde superficie (USBL); y un sonar de navegación de ROV. Lote 6: Suministro e instalación de sonar volumétrico 3D en tiempo real integrado en un vehículo autónomo de superficie (USV), con capacidades para ser integrado en un vehículo submarino operado remotamente (ROV).",
+      "buyer": "Rectorado de la Universidad de Cádiz",
+      "countries": [
+        "ESP"
+      ],
+      "published": "2026-07-01",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 753769.75,
+      "currency": "EUR",
+      "value_eur": 753770,
+      "cpv": [
+        "35512400",
+        "35613000",
+        "38290000"
+      ],
+      "sector": "civil",
+      "winners": [
+        "GRAFINTA S.A"
+      ],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/449324-2026"
+    },
+    {
+      "id": "TED-451640-2026",
+      "procedure_id": "63ee58bc-3270-4bb9-b469-a5929e4757f9",
+      "title": "DOSTAWA BEZZAŁOGOWEGO POJAZDU PODWODNEGO DO OCENY KONSTRUKCJI I POBIERANIA PRÓBEK ORAZ ROZPOZNANIA PODWODNEGO DLA LABORATORIUM BADAWCZEGO WIG",
+      "description": "Przedmiotem zamówienia jest dostawa bezzałogowego pojazdu podwodnego do oceny konstrukcji i pobierania próbek oraz rozpoznania podwodnego dla Laboratorium Badawczego WIG.",
+      "buyer": "Wojskowa Akademia Techniczna im. Jarosława Dąbrowskiego",
+      "countries": [
+        "POL"
+      ],
+      "published": "2026-07-01",
+      "deadline": "2026-07-30",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/451640-2026"
+    },
+    {
+      "id": "TED-448353-2026",
+      "procedure_id": "63ee58bc-3270-4bb9-b469-a5929e4757f9",
+      "title": "DOSTAWA BEZZAŁOGOWEGO POJAZDU PODWODNEGO DO OCENY KONSTRUKCJI I POBIERANIA PRÓBEK ORAZ ROZPOZNANIA PODWODNEGO DLA LABORATORIUM BADAWCZEGO WIG",
+      "description": "Przedmiotem zamówienia jest dostawa bezzałogowego pojazdu podwodnego do oceny konstrukcji i pobierania próbek oraz rozpoznania podwodnego dla Laboratorium Badawczego WIG.",
+      "buyer": "Wojskowa Akademia Techniczna im. Jarosława Dąbrowskiego",
+      "countries": [
+        "POL"
+      ],
+      "published": "2026-06-30",
+      "deadline": "2026-07-30",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/448353-2026"
+    },
+    {
+      "id": "TED-423204-2026",
+      "procedure_id": "e0e0c4be-a41b-499d-8757-54a2cc3d184f",
+      "title": "Aquisição de um Módulo de Veículo Subaquático Operado Remotamente (ROV) para o Navio de Investigação da Região Autónoma dos Açores",
+      "description": "Aquisição de um Módulo de Veículo Subaquático Operado Remotamente (ROV) para o Navio de Investigação da Região Autónoma dos Açores",
+      "buyer": "Direção Regional das Pescas",
+      "countries": [
+        "PRT"
+      ],
+      "published": "2026-06-19",
+      "deadline": null,
+      "kind_code": "can-modif",
+      "kind": "Modification",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/423204-2026"
+    },
+    {
+      "id": "TED-403008-2026",
+      "procedure_id": "05141239-503f-4445-9a0c-6657afe8969d",
       "title": "Anskaffelse af supplerende Gavia Sonar Training Target",
+      "description": "Anskaffelsen vedrører supplerende Gavia AUV Sonar Training Target. STT er et Autonomous Underwater Vehicle (AUV). Anskaffelsen omfatter moduler til opbygning af en supplerende Gavia AUV.",
       "buyer": "Danish Ministry of Defence Acquisition and Logistics Organisation",
       "countries": [
         "DNK"
@@ -781,7 +1002,7 @@
       "kind": "Marché attribué",
       "value": 6500000.0,
       "currency": "DKK",
-      "value_eur": 871000,
+      "value_eur": 869484,
       "cpv": [
         "35000000",
         "35512400"
@@ -790,13 +1011,15 @@
       "winners": [
         "Teledyne Gavia ehf."
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/403008-2026"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/403008-2026"
     },
     {
-      "id": "405801-2026",
+      "id": "TED-405801-2026",
+      "procedure_id": "3b39b6d4-ed62-4c39-8f8b-3f14f7c5de93",
       "title": "Fornitura di nr. 16 (sedici) veicoli subacquei Remotely Operated Vehicle (R.O.V.) per le esigenze della componente subacquea del Corpo",
+      "description": "Fornitura di nr. 16 (sedici) veicoli subacquei Remotely Operated Vehicle (R.O.V.) per le esigenze della componente subacquea del Corpo",
       "buyer": "CENTRO NAVALE GUARDIA DI FINANZA",
       "countries": [
         "ITA"
@@ -811,15 +1034,17 @@
       "cpv": [
         "35512400"
       ],
-      "sector": "civil",
+      "sector": "security",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/405801-2026"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/405801-2026"
     },
     {
-      "id": "390586-2026",
+      "id": "TED-390586-2026",
+      "procedure_id": "TED-390586-2026",
       "title": "RFI - SPVDS",
+      "description": "The Netherlands Ministry of Defence (NLMoD) — Materiel and IT Command (COMMIT) — is issuing this Request for Information (RFI) for the Sea Bed Penetrating Variable Depth Sonar (SPVDS) system. The SPVDS consists of a Low Frequency Seabed Penetrating Synthetic Aperture Sonar (LFSAS), integrated onto an Autonomous Underwater Vehicle (AUV), intended to detect objects buried in the seabed in support of Royal Netherlands Navy mine countermeasures and Seabed Warfare operations. NLMoD intends to procure between 3 and 5 operational SPVDS systems by 2031. This RFI is a non-committal market consultation to assess market feasibility and interest, and to gather input on suitable contracting structures. No procurement decision has been taken. Participation creates no rights or obligations for either party.",
       "buyer": "Ministerie van Defensie",
       "countries": [
         "NLD"
@@ -827,7 +1052,7 @@
       "published": "2026-06-08",
       "deadline": null,
       "kind_code": "pin-only",
-      "kind": "Annonce de préinformation",
+      "kind": "Préinformation",
       "value": null,
       "currency": null,
       "value_eur": null,
@@ -844,13 +1069,15 @@
       ],
       "sector": "defence",
       "winners": [],
-      "matched_by": "texte : \"mine countermeasure\"",
+      "matched_by": "texte : « mine countermeasure »",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/390586-2026"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/390586-2026"
     },
     {
-      "id": "382576-2026",
+      "id": "TED-382576-2026",
+      "procedure_id": "TED-382576-2026",
       "title": "RFI - AUV (Autonomous Underwater Vehicle)",
+      "description": "In advance of a planned procurement, FOI needs to obtain information about the functions and technical capabilities an AUV can offer by asking a number of questions linked to identified needs. This will help ensure that we do not set too narrow requirements in the procurement.",
       "buyer": "Totalförsvarets Forskningsinstitut, Foi",
       "countries": [
         "SWE"
@@ -858,28 +1085,30 @@
       "published": "2026-06-04",
       "deadline": null,
       "kind_code": "pin-only",
-      "kind": "Annonce de préinformation",
+      "kind": "Préinformation",
       "value": 2000000.0,
       "currency": "SEK",
-      "value_eur": 176000,
+      "value_eur": 177833,
       "cpv": [
         "35512400"
       ],
       "sector": "defence",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/382576-2026"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/382576-2026"
     },
     {
-      "id": "352482-2026",
+      "id": "TED-352482-2026",
+      "procedure_id": "be1b424c-6600-4907-b9a2-26016b95d455",
       "title": "Suministro de un vehículo submarino operado a control remoto (ROV) con sistemas de navegación y monitorización integrados, para la dotación inicial del Centro de Innovación en Tecnologías de la Fabricación Avanzada (CFA), en Puerto Real, Cádiz",
+      "description": "Suministro de un vehículo submarino operado a control remoto (ROV) con sistemas de navegación y monitorización integrados, para la dotación inicial del Centro de Innovación en Tecnologías de la Fabricación Avanzada (CFA), en Puerto Real, Cádiz",
       "buyer": "Agencia de Innovación y Desarrollo de Andalucía",
       "countries": [
         "ESP"
       ],
       "published": "2026-05-22",
-      "deadline": "2025-06-02",
+      "deadline": null,
       "kind_code": "can-standard",
       "kind": "Marché attribué",
       "value": 349000.0,
@@ -892,20 +1121,15 @@
       "winners": [
         "QSTAR S.L.U."
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/352482-2026",
-      "history": [
-        {
-          "date": "2025-05-02",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/282746-2025"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/352482-2026"
     },
     {
-      "id": "338250-2026",
+      "id": "TED-338250-2026",
+      "procedure_id": "906c963b-a8fd-49a3-a393-c89e1ee3f2ad",
       "title": "Acquisition of Man-Portable Remotely Operated Underwater Vehicles",
+      "description": "Forsvarsministeriets Materiel- og Indkøbsstyrelse (FMI) har indgået en kontrakt med Precision Technic Defence om anskaffelse af 8 (otte) \"Man Portable Remotely Operated Underwater Vehicle systemer\" (MP ROV), herunder en tilhørende rammeaftale på undervisning, service og spareparts. Systemet omfatter bl.a.: • ROV • Tether • Batterier • Controller • Software • Sonar • Kamera • Transit case • Manipulatorarm • Disruptor Kapaciteten skal bl.a. sikre mulighed for clearing af havne, inspektion af skibsskrog, periodisk overvågning af bassiner samt sømine og ammunitionsrydning (EOD). Endvidere skal MP ROV kapaciteten understøtte opgaver relateret til “Subsurface and Seabed Warfare” og bidrage til en hurtig og mobil udrykningskapacitet til beskyttelse af kritisk infrastruktur. Kontrakten omfatter både en anskaffelseskontrakt vedrørende leveringen af MP ROV systemerne og en rammeaftale vedrørende service og vedligeholdelse, som dog ikke forventes at have samme økonomiske omfang som selve anskaffelsen. Anskaffelseskontrakten har således en værdi på ca. 24.000.000 DKK mens rammeafalen på service og vedligehold har en målværdi på ca. 12.000.000 DKK. Den estimerede værdi er således samlet opgjort til ca. 36.000.000 DKK.",
       "buyer": "Forsvarsministeriets Materiel- og Indkøbsstyrelse",
       "countries": [
         "DNK"
@@ -916,7 +1140,7 @@
       "kind": "Marché attribué",
       "value": 36000000.0,
       "currency": "DKK",
-      "value_eur": 4824000,
+      "value_eur": 4815603,
       "cpv": [
         "35512400"
       ],
@@ -924,20 +1148,66 @@
       "winners": [
         "Precision Technic Defence"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/338250-2026",
-      "history": [
-        {
-          "date": "2025-12-15",
-          "kind": "Attribution directe (VEAT)",
-          "url": "https://ted.europa.eu/en/notice/-/detail/829665-2025"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/338250-2026"
     },
     {
-      "id": "303074-2026",
+      "id": "TED-327137-2026",
+      "procedure_id": "99250d0c-e9c0-4946-9fec-4f15a258dc71",
+      "title": "Dostawa 2 kpl. modułu kamery stereoskopowej do pojazdów podwodnych ROV t. V8 M500.",
+      "description": "Szczegółowy opis przedmiotu zamówienia zostanie zawarty w SWZ, która zostanie przekazana wykonawcom zaproszonym do składania ofert.",
+      "buyer": "Komenda Portu Wojennego Gdynia",
+      "countries": [
+        "POL"
+      ],
+      "published": "2026-05-13",
+      "deadline": null,
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/327137-2026"
+    },
+    {
+      "id": "TED-307867-2026",
+      "procedure_id": "cba47b37-28cc-49cd-96e2-d273dda4ed14",
+      "title": "Remote controlled underwater vessels (ROV)",
+      "description": "Remote controlled underwater vehicle (ROV) Small to medium ROV classified down to 500 metres for use in carrying out various underwater operations. Shall be able to be handled by two persons.",
+      "buyer": "NTNU",
+      "countries": [
+        "NOR"
+      ],
+      "published": "2026-05-05",
+      "deadline": "2026-06-05",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400",
+        "63726620"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/307867-2026"
+    },
+    {
+      "id": "TED-303074-2026",
+      "procedure_id": "16dee1b7-0bbe-4829-a5e4-445065da253d",
       "title": "Diving system for mine clearance operations",
+      "description": "The requested product is a diving system for military use including any necessary accessories, documentation and training. The diving system is a self-contained underwater breathing apparatus designed to support military diving operations where consideration regarding acoustic and electromagnetic signatures needs to be taken into account. Its main purpose is to enable human underwater stay, primarily for military use in mine countermeasures (MCM) and explosive ordnance disposal (EOD) missions in harsh conditions such as rough sea, sub-zero temperatures and low-visibility waters. The system consists of a diving apparatus which provides the diver with the proper breathing gas for the depth, and valid information during the dive. The system also logs information from the dive as support in planning of upcoming dives. The system shall be an electronic closed-circuit rebreather (eCCR). Key features of the diving system: Simplicity and ease of use Robustness and suitability for field operations Modularity to adapt to operational requirements Safety Low acoustic and electromagnetic signature Key performance requirements of the diving system: EN 14143 compliance or equivalent for the rebreather part of the system EN 250 compliance or equivalent for any open-circuit part of the system (bail-out) NATO standard AMP-15 compliance or equivalent for acoustic performance NATO standard AEODP-07 compliance or equivalent for magnetic performance Enable repeated operational diving in water temp",
       "buyer": "FMV",
       "countries": [
         "SWE"
@@ -948,31 +1218,21 @@
       "kind": "Appel d'offres",
       "value": 250000000.0,
       "currency": "SEK",
-      "value_eur": 22000000,
+      "value_eur": 22229138,
       "cpv": [
         "37412241"
       ],
       "sector": "defence",
       "winners": [],
-      "matched_by": "texte : \"mine countermeasure\"",
+      "matched_by": "texte : « mine countermeasure »",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/303074-2026",
-      "history": [
-        {
-          "date": "2026-03-26",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/207177-2026"
-        },
-        {
-          "date": "2026-04-09",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/243563-2026"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/303074-2026"
     },
     {
-      "id": "286123-2026",
+      "id": "TED-286123-2026",
+      "procedure_id": "68ee0d71-d4de-4372-a858-423b73ee41ab",
       "title": "Herstellung und Lieferung eines Bergungs-ROV Systems für die Bergung von auf dem Meeresboden befestigten ozeanographischen Verankerungen in eisbedeckten Ozeanen",
+      "description": "Bestandteil im Rahmen dieses Verfahrens ist die Herstellung und Lieferung eines Bergungs-ROV Systems, einschl. Einrichtung, Funktionstest und abschließender Abnahme. Für die Bergung von auf dem Meeresboden befestigten ozeanographischen Verankerungen in eisbedeckten Ozeanen soll in unserer Sektion Physikalische Ozeanographie ein „Bergungs-ROV“ (ROV = Remotely Operated Vehicle) angeschafft werden. Dieses ROV soll es uns ermöglichen, die Gefahr des Verlustes von teuren Geräten an diesen Verankerungen zu minimieren.",
       "buyer": "Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung",
       "countries": [
         "DEU"
@@ -989,13 +1249,153 @@
       ],
       "sector": "civil",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/286123-2026"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/286123-2026"
     },
     {
-      "id": "168111-2026",
+      "id": "TED-272295-2026",
+      "procedure_id": "1524cbcc-be96-4a9a-8e77-eab04bc29d9f",
+      "title": "CONTRATO DE SUMINISTROS PARA EL SEGUIMIENTO DE LA BIODIVERSIDAD Y MEJORA DE LA VIGILANCIA EN LA RN 2000 MARINA Y LITORAL EN LA COMUNIDAD AUTÓNOMA DE ANDALUCÍA (AND_63).",
+      "description": "CONTRATO DE SUMINISTROS PARA EL SEGUIMIENTO DE LA BIODIVERSIDAD Y MEJORA DE LA VIGILANCIA EN LA RN 2000 MARINA Y LITORAL EN LA COMUNIDAD AUTÓNOMA DE ANDALUCÍA (AND_63).",
+      "buyer": "CONSEJERIA DE SOSTENIBILIDAD Y MEDIO AMBIENTE",
+      "countries": [
+        "ESP"
+      ],
+      "published": "2026-04-21",
+      "deadline": "2026-04-21",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 359615.2,
+      "currency": "EUR",
+      "value_eur": 359615,
+      "cpv": [
+        "30213200",
+        "35512400",
+        "35613000",
+        "37412200",
+        "38110000",
+        "38432000",
+        "38630000",
+        "38650000",
+        "43135000",
+        "44115000",
+        "44400000",
+        "63726620"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/272295-2026"
+    },
+    {
+      "id": "TED-248706-2026",
+      "procedure_id": "29314f2a-8893-4ddb-b0a9-85e75a9e006d",
+      "title": "Suministro con instalación de equipos y sensores para mejora de la capacidad del Servicio Periférico de Drones (SPID) del Instituto de Investigaciones Marinas (INMAR) de la Universidad de Cádiz. Referencia EQC2024-007920-P, financiado por MCIU/AEI/10.13039/501100011033/UE, FEDER. Desglosado en 6 lotes.",
+      "description": "Suministro con instalación de equipos y sensores para mejora de la capacidad del Servicio Periférico de Drones (SPID) del Instituto de Investigaciones Marinas (INMAR) de la Universidad de Cádiz. Referencia EQC2024-007920-P, financiado por MCIU/AEI/10.13039/501100011033/UE, FEDER. Desglosado en 6 lotes: Lote 1: Suministro e instalación de LiDAR batimétrico, LiDAR topográfico y dos UAS completos necesarios para el despliegue de los sensores anteriores; UAS adaptado para despliegue de sensor hiperespectral; Antena GNSS de tierra. Lote 2: Suministro e instalación de radar de Penetración Terrestre (GPR). Lote 3: Suministro e instalación de magnetómetro. Lote 4: Suministro e instalación de vehículo submarino operado a control remoto (ROV) con umbilical, sistema de navegación de precisión, brazo robótico sumergible y láser de doble haz. Lote 5: Suministro e instalación de perfilador de corrientes acústico Doppler (ADCP) para instalarse en un vehículo autónomo de superficie (USV) y con las capacidades para instalarse en un vehículo submarino operado a control remoto (ROV); un sistema de posicionamiento acústico desde superficie (USBL); y un sonar de navegación de ROV. Lote 6: Suministro e instalación de sonar volumétrico 3D en tiempo real integrado en un vehículo autónomo de superficie (USV), con capacidades para ser integrado en un vehículo submarino operado remotamente (ROV).",
+      "buyer": "Rectorado de la Universidad de Cádiz",
+      "countries": [
+        "ESP"
+      ],
+      "published": "2026-04-13",
+      "deadline": "2026-04-24",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 1470037.88,
+      "currency": "EUR",
+      "value_eur": 1470038,
+      "cpv": [
+        "35512400",
+        "35613000",
+        "38290000"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/248706-2026"
+    },
+    {
+      "id": "TED-243563-2026",
+      "procedure_id": "16dee1b7-0bbe-4829-a5e4-445065da253d",
+      "title": "Diving system for mine clearance operations",
+      "description": "The requested product is a diving system for military use including any necessary accessories, documentation and training. The diving system is a self-contained underwater breathing apparatus designed to support military diving operations where consideration regarding acoustic and electromagnetic signatures needs to be taken into account. Its main purpose is to enable human underwater stay, primarily for military use in mine countermeasures (MCM) and explosive ordnance disposal (EOD) missions in harsh conditions such as rough sea, sub-zero temperatures and low-visibility waters. The system consists of a diving apparatus which provides the diver with the proper breathing gas for the depth, and valid information during the dive. The system also logs information from the dive as support in planning of upcoming dives. The system shall be an electronic closed-circuit rebreather (eCCR). Key features of the diving system: Simplicity and ease of use Robustness and suitability for field operations Modularity to adapt to operational requirements Safety Low acoustic and electromagnetic signature Key performance requirements of the diving system: EN 14143 compliance or equivalent for the rebreather part of the system EN 250 compliance or equivalent for any open-circuit part of the system (bail-out) NATO standard AMP-15 compliance or equivalent for acoustic performance NATO standard AEODP-07 compliance or equivalent for magnetic performance Enable repeated operational diving in water temp",
+      "buyer": "FMV",
+      "countries": [
+        "SWE"
+      ],
+      "published": "2026-04-09",
+      "deadline": null,
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 170000000.0,
+      "currency": "SEK",
+      "value_eur": 15115814,
+      "cpv": [
+        "37412241"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "texte : « mine countermeasure »",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/243563-2026"
+    },
+    {
+      "id": "TED-207177-2026",
+      "procedure_id": "16dee1b7-0bbe-4829-a5e4-445065da253d",
+      "title": "Diving system for mine clearance operations",
+      "description": "The requested product is a diving system for military use including any necessary accessories, documentation and training. The diving system is a self-contained underwater breathing apparatus designed to support military diving operations where consideration regarding acoustic and electromagnetic signatures needs to be taken into account. Its main purpose is to enable human underwater stay, primarily for military use in mine countermeasures (MCM) and explosive ordnance disposal (EOD) missions in harsh conditions such as rough sea, sub-zero temperatures and low-visibility waters. The system consists of a diving apparatus which provides the diver with the proper breathing gas for the depth, and valid information during the dive. The system also logs information from the dive as support in planning of upcoming dives. The system shall be an electronic closed-circuit rebreather (eCCR). Key features of the diving system: Simplicity and ease of use Robustness and suitability for field operations Modularity to adapt to operational requirements Safety Low acoustic and electromagnetic signature Key performance requirements of the diving system: EN 14143 compliance or equivalent for the rebreather part of the system EN 250 compliance or equivalent for any open-circuit part of the system (bail-out) NATO standard AMP-15 compliance or equivalent for acoustic performance NATO standard AEODP-07 compliance or equivalent for magnetic performance Enable repeated operational diving in water temp",
+      "buyer": "FMV",
+      "countries": [
+        "SWE"
+      ],
+      "published": "2026-03-26",
+      "deadline": null,
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 170000000.0,
+      "currency": "SEK",
+      "value_eur": 15115814,
+      "cpv": [
+        "37412241"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "texte : « mine countermeasure »",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/207177-2026"
+    },
+    {
+      "id": "TED-182477-2026",
+      "procedure_id": "ff1af9fe-80bd-4cdc-88dd-7ccc9b4677ca",
+      "title": "Fornitura e posa in opera di n. 1 sistema di ricerca subacquea",
+      "description": "GARA EUROPEA A PROCEDURA APERTA PER L’APPALTO DELLA FORNITURA E POSA IN OPERA SOPRA SOGLIA COMUNITARIA DI N. 1 SISTEMA DI RICERCA SUBACQUEA, COMPOSTO DA VEICOLO A COMANDO REMOTO (ROV), COMPLETO DI TECNOLOGIA DI SUPERFICIE, PER LA DOTAZIONE STRUMENTALE DEL CORPO PERMANENTE DEI VIGILI DEL FUOCO DI TRENTO",
+      "buyer": "Provincia Autonoma di Trento",
+      "countries": [
+        "ITA"
+      ],
+      "published": "2026-03-17",
+      "deadline": "2026-04-14",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 650000.0,
+      "currency": "EUR",
+      "value_eur": 650000,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/182477-2026"
+    },
+    {
+      "id": "TED-168111-2026",
+      "procedure_id": "TED-168111-2026",
       "title": "RGT LAGUNARI- FORNITURA N°3DIVE PROPULSION VEHICLE",
+      "description": "RGT LAGUNARI- FORNITURA DI N°3DIVE PROPULSION VEHICLE (TRASCINATORI SUBACQUEI) tutte le informazioni tecniche della commessa e le modalità di presentazione interesse sono disponibili sul sitito internet www.esercito.difesa.it/comunicazione/bandi-di-gara-esercito/brigata-cavalleria-pozzuolo-del-friuli/rgt-lagunari-avviso-di-consultazione-per-la-fornitura-di-n3dive-propulsion-vehicle-trascinatori-subacquei",
       "buyer": "COMANDO BRIGATA DI CAVALLERIA POZZUOLO DEL FRIULI",
       "countries": [
         "ITA"
@@ -1010,15 +1410,17 @@
       "cpv": [
         "35512400"
       ],
-      "sector": "civil",
+      "sector": "defence",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/168111-2026"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/168111-2026"
     },
     {
-      "id": "160597-2026",
+      "id": "TED-160597-2026",
+      "procedure_id": "TED-160597-2026",
       "title": "Marked dialogue regarding underwater sensor and payloade package",
+      "description": "The Danish Defence Acquisition and Logistics Organisation (DALO) is preparing the procurement of a comprehensive sensor and payload package for a Strategic Infrastructure Surveillance Vessel. DALO has acquired the offshore support vessel Norwind Helm, which will undergo conversion expectedly in Q4 2026 to fulfil its new operational role within the Royal Danish Navy. The conversion will include integration of advanced surveillance, and subsea capabilities. This Request for Information (RFI) is issued to engage with the market and obtain relevant information regarding: • Available technical solutions • Integration approaches • Commercial and contractual structures • Market capabilities and constraints • Delivery timelines and risk factors Participation in this RFI is voluntary. Non-participation will not affect eligibility in any future procurement. Procurement Intent DALO’s current preference is for a single prime contractor delivering a turnkey solution, including: • System design and architecture • Integration of sensors and payloads • Procurement of sensors and other equipment (ROV and AUVs) • Integration of existing onboard systems where applicable • Testing, validation and commissioning • Documentation and lifecycle support Alternative commercial models may be considered if clearly justified. Desired Supplier Profile Suppliers should demonstrate: • Supplier Facility Security Clearance level • Supplier Personnel Security Clearance level • Sensor- and payload-agnostic syste",
       "buyer": "Danish Ministry of Defence Acquisition and Logistics Organisation",
       "countries": [
         "DNK"
@@ -1026,7 +1428,7 @@
       "published": "2026-03-09",
       "deadline": null,
       "kind_code": "pin-only",
-      "kind": "Annonce de préinformation",
+      "kind": "Préinformation",
       "value": null,
       "currency": null,
       "value_eur": null,
@@ -1037,24 +1439,26 @@
       ],
       "sector": "defence",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/160597-2026"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/160597-2026"
     },
     {
-      "id": "154435-2026",
+      "id": "TED-154435-2026",
+      "procedure_id": "4142506a-e71b-436c-a10c-c967de75092a",
       "title": "Moduł sprzętowy do realizacji szkoleń z zakresu ratownictwa wodno-nurkowego z bankiem powietrza, systemem łączności, sprzętem asekuracyjnym i monitorującym - 2 szt.",
+      "description": "1. Przedmiotem zamówienia jest dostawa sprzętu do realizacji szkoleń z zakresu ratownictwa wodno-nurkowego Sprzęt przeznaczony będzie dla Komendy Wojewódzkiej Państwowej Straży Pożarnej w Szczecinie i Komendy Wojewódzkiej Państwowej Straży Pożarnej w Olsztynie na zasadach opisanych w specyfikacji warunków zamówienia (zwaną dalej \"swz\"). Komendy te realizują specjalistyczne szkolenia dla strażaków z terenu Polski w zakresie wodno-nurkowym. 2. Zamówienie podzielone jest na 6 części - po 3 części przeznaczone dla każdego zamawiającego. Wykonawca może złożyć ofertę na dowolną liczbę części zamówienia. 3. Szczegółowy opis przedmiotu zamówienia znajduje się: 1) w załączniku nr 1A do swz dla części 1 postępowania (identyfikator wewnętrzny postępowania WL.2371.4.1.2025); 2) w załączniku nr 1B do swz dla części 2 postępowania (identyfikator wewnętrzny postępowania WL.2371.4.2.2025); 3) w załączniku nr 1C do swz dla części 3 postępowania (identyfikator wewnętrzny postępowania WL.2371.4.3.2025); 4) w załączniku nr 1D do swz dla części 4 postępowania (identyfikator wewnętrzny postępowania WL.2371.4.4.2025); 5) w załączniku nr 1E do swz dla części 5 postępowania (identyfikator wewnętrzny postępowania WL.2371.4.5.2025); 6) w załączniku nr 1F do swz dla części 6 postępowania (identyfikator wewnętrzny postępowania WL.2371.4.6.2025). 4. Warunki dostawy i realizacji zamówienia określono we wzorze umowy - załączniku nr 2 do swz (odpowiednio dla danej części postępowania).",
       "buyer": "Zachodniopomorski Komendant Wojewódzki Państwowej Straży Pożarnej",
       "countries": [
         "POL"
       ],
       "published": "2026-03-05",
-      "deadline": "2025-12-18",
+      "deadline": null,
       "kind_code": "can-standard",
       "kind": "Marché attribué",
       "value": 1730528.46,
       "currency": "PLN",
-      "value_eur": 406674,
+      "value_eur": 391053,
       "cpv": [
         "32570000",
         "33192160",
@@ -1082,36 +1486,21 @@
       "winners": [
         "Ocean-Tech Sp. z o.o."
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/154435-2026",
-      "history": [
-        {
-          "date": "2025-11-10",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/743813-2025"
-        },
-        {
-          "date": "2025-12-09",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/815147-2025"
-        },
-        {
-          "date": "2025-12-12",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/828524-2025"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/154435-2026"
     },
     {
-      "id": "123447-2026",
+      "id": "TED-123447-2026",
+      "procedure_id": "8cb7699b-205e-4a0b-901a-b8b89aec5fde",
       "title": "Aquisição de ROV, com capacidade para mergulhar até aos 1000m de profundidade e incluindo:",
+      "description": "Aquisição de ROV, com capacidade para mergulhar até aos 1000m de profundidade e incluindo:",
       "buyer": "Instituto Português do Mar e da Amosfera, I.P.",
       "countries": [
         "PRT"
       ],
       "published": "2026-02-20",
-      "deadline": "2025-03-28",
+      "deadline": null,
       "kind_code": "can-standard",
       "kind": "Marché attribué",
       "value": 311301.47,
@@ -1124,20 +1513,40 @@
       "winners": [
         "IBERAGAR - Sociedade Luso-Espanhola de Coloides Marinhos, S.A."
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/123447-2026",
-      "history": [
-        {
-          "date": "2025-02-28",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/135097-2025"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/123447-2026"
     },
     {
-      "id": "68074-2026",
+      "id": "TED-110120-2026",
+      "procedure_id": "ff1af9fe-80bd-4cdc-88dd-7ccc9b4677ca",
+      "title": "Fornitura e posa in opera di n. 1 sistema di ricerca subacquea",
+      "description": "GARA EUROPEA A PROCEDURA APERTA PER L’APPALTO DELLA FORNITURA E POSA IN OPERA SOPRA SOGLIA COMUNITARIA DI N. 1 SISTEMA DI RICERCA SUBACQUEA, COMPOSTO DA VEICOLO A COMANDO REMOTO (ROV), COMPLETO DI TECNOLOGIA DI SUPERFICIE, PER LA DOTAZIONE STRUMENTALE DEL CORPO PERMANENTE DEI VIGILI DEL FUOCO DI TRENTO",
+      "buyer": "Provincia Autonoma di Trento",
+      "countries": [
+        "ITA"
+      ],
+      "published": "2026-02-16",
+      "deadline": "2026-03-19",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 650000.0,
+      "currency": "EUR",
+      "value_eur": 650000,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/110120-2026"
+    },
+    {
+      "id": "TED-68074-2026",
+      "procedure_id": "458a36f2-a72d-459a-954a-247030a8ac9f",
       "title": "ΔΙΑΚΗΡΥΞΗ ΔΙΕΘΝΟΥΣ ΑΝΟΙΚΤΗΣ ΔΙΑΔΙΚΑΣΙΑΣ ΔΗΜΟΣΙΑΣ ΣΥΜΒΑΣΗΣ ΜΕ ΧΡΗΣΗ ΗΛΕΚΤΡΟΝΙΚΩΝ ΜΕΣΩΝ ΓΙΑ ΤΗΝ ΠΡΟΜΗΘΕΙΑ ΚΑΙ ΕΓΚΑΤΑΣΤΑΣΗ ΚΑΙ ΛΕΙΤΟΥΡΓΙΑ ΟΛΟΚΛΗΡΩΜΕΝΟΥ ΣΥΣΤΗΜΑΤΟΣ ΥΠΟΒΡΥΧΙΟΥ ΡΟΜΠΟΤΙΚΟΥ ΟΧΗΜΑΤΟΣ ΓΙΑ ΒΑΘ",
+      "description": "Αντικείμενο της σύμβασης είναι η προμήθεια εγκατάσταση και λειτουργία ολοκληρωμένου συστήματος Υποβρύχιου Ρομποτικού Οχήματος για βάθη έως 4000 μέτρων. Η εκτιμώμενη αξία της σύμβασης ανέρχεται στο ποσό των 4.500.000 ευρώ απαλασσομένου ΦΠΑ",
       "buyer": "Ελληνικό Κέντρο Θαλασσίων Ερευνών",
       "countries": [
         "GRC"
@@ -1145,7 +1554,7 @@
       "published": "2026-01-30",
       "deadline": null,
       "kind_code": "can-modif",
-      "kind": "Modification de marché",
+      "kind": "Modification",
       "value": 4495207.0,
       "currency": "EUR",
       "value_eur": 4495207,
@@ -1153,23 +1562,16 @@
         "35512400"
       ],
       "sector": "civil",
-      "winners": [
-        "SOIL MACHINE DYNAMICS LTD"
-      ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "winners": [],
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/68074-2026",
-      "history": [
-        {
-          "date": "2025-06-13",
-          "kind": "Marché attribué",
-          "url": "https://ted.europa.eu/en/notice/-/detail/384434-2025"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/68074-2026"
     },
     {
-      "id": "62508-2026",
+      "id": "TED-62508-2026",
+      "procedure_id": "12ab52b5-60da-40f4-a8d4-1d44f56240e2",
       "title": "Framework agreement for supply and service of drones",
+      "description": "Statnett needs to enter into a new agreement for the purchase of drones for use in its operations. These will be drones that can be used for inspection of the power line network, pylons/towers, substations, and terrain. This will involve the use of both standard cameras and LiDAR for 3D mapping, and possibly multispectral sensors for classifying site productivity/vegetation conditions beneath our lines, to mention a few applications. The primary need will be for large and medium-sized inspection drones. These must operate under demanding mountain conditions, have good range, robust battery solutions, and solid sensors for data collection. Access to systems for lifting equipment is also desired, as well as drones that can be permanently installed at a substation to support inspection and security work at remote sites. Our operations are continuously expanding, and there is therefore a need for an underwater drone to support our work in mapping the seabed and quay/facility structures. There will also be a need for equipment to further our R&D work. It will therefore be desirable to have access to additional equipment, spare parts, and components that can be used in our work with drones.",
       "buyer": "Statnett SF",
       "countries": [
         "NOR"
@@ -1180,20 +1582,188 @@
       "kind": "Appel d'offres",
       "value": 35000000.0,
       "currency": "NOK",
-      "value_eur": 3010000,
+      "value_eur": 3285305,
       "cpv": [
         "35512400",
         "35613000"
       ],
       "sector": "civil",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/62508-2026"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/62508-2026"
     },
     {
-      "id": "811828-2025",
+      "id": "TED-56903-2026",
+      "procedure_id": "a428ce25-88f6-49ea-9095-a30b3f48eb72",
+      "title": "PROCEDURA APERTA, AI SENSI DELL’ART. 71 DEL D.LGS. N. 36/2023, SUDDIVISA IN DUE LOTTI, PER L’AFFIDAMENTO DELLA FORNITURA DI UN’INFRASTRUTTURA PER L’OSSERVATORIO GEOCHIMICO SOTTOMARINO - LOTTO 1- E PER LA FORNITURA DI UN REMOTE OPERATED VEHICLE (ROV) CON ACCESSORI- LOTTO 2 - PER MONITORAGGIO MARINO CAMPI FLEGREI, FINANZIATA NELL’AMBITO DEL PROGETTO ROSE.",
+      "description": "PROCEDURA APERTA, AI SENSI DELL’ART. 71 DEL D.LGS. N. 36/2023, SUDDIVISA IN DUE LOTTI, PER L’AFFIDAMENTO DELLA FORNITURA DI UN’INFRASTRUTTURA PER L’OSSERVATORIO GEOCHIMICO SOTTOMARINO - LOTTO 1- E PER LA FORNITURA DI UN REMOTE OPERATED VEHICLE (ROV) CON ACCESSORI- LOTTO 2 - PER MONITORAGGIO MARINO CAMPI FLEGREI, FINANZIATA NELL’AMBITO DEL PROGETTO ROSE",
+      "buyer": "Istituto Nazionale di Geofisica e Vulcanologia",
+      "countries": [
+        "ITA"
+      ],
+      "published": "2026-01-26",
+      "deadline": "2026-03-06",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 983606.56,
+      "currency": "EUR",
+      "value_eur": 983607,
+      "cpv": [
+        "32510000",
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/56903-2026"
+    },
+    {
+      "id": "TED-868533-2025",
+      "procedure_id": "ff1af9fe-80bd-4cdc-88dd-7ccc9b4677ca",
+      "title": "Fornitura e posa in opera di n. 1 sistema di ricerca subacquea",
+      "description": "GARA EUROPEA A PROCEDURA APERTA PER L’APPALTO DELLA FORNITURA E POSA IN OPERA SOPRA SOGLIA COMUNITARIA DI N. 1 SISTEMA DI RICERCA SUBACQUEA, COMPOSTO DA VEICOLO A COMANDO REMOTO (ROV), COMPLETO DI TECNOLOGIA DI SUPERFICIE, PER LA DOTAZIONE STRUMENTALE DEL CORPO PERMANENTE DEI VIGILI DEL FUOCO DI TRENTO",
+      "buyer": "Provincia Autonoma di Trento",
+      "countries": [
+        "ITA"
+      ],
+      "published": "2025-12-31",
+      "deadline": "2026-02-17",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 650000.0,
+      "currency": "EUR",
+      "value_eur": 650000,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/868533-2025"
+    },
+    {
+      "id": "TED-829665-2025",
+      "procedure_id": "906c963b-a8fd-49a3-a393-c89e1ee3f2ad",
+      "title": "Acquisition of Man-Portable Remotely Operated Underwater Vehicles",
+      "description": "FMI har behov for hurtigst muligt at anskaffe en mængde mindre Man-Portable Remotely Operated Underwater Vehicle systemer(MP-ROV). Systemet indeholder følgende dele, som alle er kritiske for dens funktion: - ROV - Tether - Batterier - Controller - Software - Sonar - Camera - Transit Case - Manipulatorarm - Disruptor Dertil er der behov for køb af undervisning, service og spares knyttet til de anskaffede systemer. Denne kapacitet vil sikre, at der kan opretholdes et minimum af beredskab, ligesom kapaciteten kan understøtte nye typer af opgaver, som den eksisterende kapacitet ikke kan understøtte. Det er derfor afgørende, at MP-ROV bl.a. kan foretage clearing af havne, inspektion af skibsskrog, periodisk overvågning af bassiner samt sømine- og ammunitionsrydning (EOD). Generelt skal MP-ROV'en sikre en hurtig og mobil udrykningskapacitet, som kan bidrage med inspektion af kritisk infrastruktur og andre opgaver relateret til \"Subsurface and Seabed Warfare\".",
+      "buyer": "Forsvarsministeriets Materiel- og Indkøbsstyrelse",
+      "countries": [
+        "DNK"
+      ],
+      "published": "2025-12-15",
+      "deadline": null,
+      "kind_code": "veat",
+      "kind": "Attribution directe",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/829665-2025"
+    },
+    {
+      "id": "TED-828524-2025",
+      "procedure_id": "4142506a-e71b-436c-a10c-c967de75092a",
+      "title": "Moduł sprzętowy do realizacji szkoleń z zakresu ratownictwa wodno-nurkowego z bankiem powietrza, systemem łączności, sprzętem asekuracyjnym i monitorującym - 2 szt.",
+      "description": "1. Przedmiotem zamówienia jest dostawa sprzętu do realizacji szkoleń z zakresu ratownictwa wodno-nurkowego Sprzęt przeznaczony będzie dla Komendy Wojewódzkiej Państwowej Straży Pożarnej w Szczecinie i Komendy Wojewódzkiej Państwowej Straży Pożarnej w Olsztynie na zasadach opisanych w specyfikacji warunków zamówienia (zwaną dalej \"swz\"). Komendy te realizują specjalistyczne szkolenia dla strażaków z terenu Polski w zakresie wodno-nurkowym. 2. Zamówienie podzielone jest na 6 części - po 3 części przeznaczone dla każdego zamawiającego. Wykonawca może złożyć ofertę na dowolną liczbę części zamówienia. 3. Szczegółowy opis przedmiotu zamówienia znajduje się: 1) w załączniku nr 1A do swz dla części 1 postępowania (identyfikator wewnętrzny postępowania WL.2371.4.1.2025); 2) w załączniku nr 1B do swz dla części 2 postępowania (identyfikator wewnętrzny postępowania WL.2371.4.2.2025); 3) w załączniku nr 1C do swz dla części 3 postępowania (identyfikator wewnętrzny postępowania WL.2371.4.3.2025); 4) w załączniku nr 1D do swz dla części 4 postępowania (identyfikator wewnętrzny postępowania WL.2371.4.4.2025); 5) w załączniku nr 1E do swz dla części 5 postępowania (identyfikator wewnętrzny postępowania WL.2371.4.5.2025); 6) w załączniku nr 1F do swz dla części 6 postępowania (identyfikator wewnętrzny postępowania WL.2371.4.6.2025). 4. Warunki dostawy i realizacji zamówienia określono we wzorze umowy - załączniku nr 2 do swz (odpowiednio dla danej części postępowania).",
+      "buyer": "Zachodniopomorski Komendant Wojewódzki Państwowej Straży Pożarnej",
+      "countries": [
+        "POL"
+      ],
+      "published": "2025-12-12",
+      "deadline": "2025-12-18",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 2458495.93,
+      "currency": "PLN",
+      "value_eur": 555555,
+      "cpv": [
+        "32570000",
+        "33192160",
+        "34522300",
+        "34711200",
+        "35100000",
+        "35110000",
+        "35112000",
+        "35112100",
+        "35113000",
+        "35113400",
+        "35120000",
+        "35125300",
+        "35512400",
+        "37412220",
+        "37412240",
+        "37412241",
+        "37412242",
+        "42123400",
+        "42716000",
+        "44615000",
+        "45300000"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/828524-2025"
+    },
+    {
+      "id": "TED-815147-2025",
+      "procedure_id": "4142506a-e71b-436c-a10c-c967de75092a",
+      "title": "Moduł sprzętowy do realizacji szkoleń z zakresu ratownictwa wodno-nurkowego z bankiem powietrza, systemem łączności, sprzętem asekuracyjnym i monitorującym - 2 szt.",
+      "description": "1. Przedmiotem zamówienia jest dostawa sprzętu do realizacji szkoleń z zakresu ratownictwa wodno-nurkowego Sprzęt przeznaczony będzie dla Komendy Wojewódzkiej Państwowej Straży Pożarnej w Szczecinie i Komendy Wojewódzkiej Państwowej Straży Pożarnej w Olsztynie na zasadach opisanych w specyfikacji warunków zamówienia (zwaną dalej \"swz\"). Komendy te realizują specjalistyczne szkolenia dla strażaków z terenu Polski w zakresie wodno-nurkowym. 2. Zamówienie podzielone jest na 6 części - po 3 części przeznaczone dla każdego zamawiającego. Wykonawca może złożyć ofertę na dowolną liczbę części zamówienia. 3. Szczegółowy opis przedmiotu zamówienia znajduje się: 1) w załączniku nr 1A do swz dla części 1 postępowania (identyfikator wewnętrzny postępowania WL.2371.4.1.2025); 2) w załączniku nr 1B do swz dla części 2 postępowania (identyfikator wewnętrzny postępowania WL.2371.4.2.2025); 3) w załączniku nr 1C do swz dla części 3 postępowania (identyfikator wewnętrzny postępowania WL.2371.4.3.2025); 4) w załączniku nr 1D do swz dla części 4 postępowania (identyfikator wewnętrzny postępowania WL.2371.4.4.2025); 5) w załączniku nr 1E do swz dla części 5 postępowania (identyfikator wewnętrzny postępowania WL.2371.4.5.2025); 6) w załączniku nr 1F do swz dla części 6 postępowania (identyfikator wewnętrzny postępowania WL.2371.4.6.2025). 4. Warunki dostawy i realizacji zamówienia określono we wzorze umowy - załączniku nr 2 do swz (odpowiednio dla danej części postępowania).",
+      "buyer": "Zachodniopomorski Komendant Wojewódzki Państwowej Straży Pożarnej",
+      "countries": [
+        "POL"
+      ],
+      "published": "2025-12-09",
+      "deadline": "2025-12-18",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 2458495.93,
+      "currency": "PLN",
+      "value_eur": 555555,
+      "cpv": [
+        "32570000",
+        "33192160",
+        "34522300",
+        "34711200",
+        "35100000",
+        "35110000",
+        "35112000",
+        "35112100",
+        "35113000",
+        "35113400",
+        "35120000",
+        "35125300",
+        "35512400",
+        "37412220",
+        "37412240",
+        "37412241",
+        "37412242",
+        "42123400",
+        "42716000",
+        "44615000",
+        "45300000"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/815147-2025"
+    },
+    {
+      "id": "TED-811828-2025",
+      "procedure_id": "63b72565-c24e-416f-9d72-dac1bdf07587",
       "title": "Autonomous Underwater Vehicle (AUV)",
+      "description": "The Department of Marine Science at the University of Gothenburg intends to purchase an AUV, to replace the previous AUV that was lost under the Antarctic ice in early 2024.",
       "buyer": "Göteborgs universitet",
       "countries": [
         "SWE"
@@ -1204,7 +1774,7 @@
       "kind": "Marché attribué",
       "value": 56000000.0,
       "currency": "SEK",
-      "value_eur": 4928000,
+      "value_eur": 4979327,
       "cpv": [
         "34930000",
         "35512400",
@@ -1214,20 +1784,15 @@
       "winners": [
         "Kongsberg Discovery AS"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/811828-2025",
-      "history": [
-        {
-          "date": "2025-04-16",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/250102-2025"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/811828-2025"
     },
     {
-      "id": "801750-2025",
+      "id": "TED-801750-2025",
+      "procedure_id": "56226695-988a-466d-a595-b7b5d6108036",
       "title": "Gleiter",
+      "description": "Beschaffung Gleiter",
       "buyer": "Universität Bremen - Zentraler Einkauf",
       "countries": [
         "DEU"
@@ -1246,13 +1811,15 @@
       "winners": [
         "J. Bornhöft Industriegeräte GmbH"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/801750-2025"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/801750-2025"
     },
     {
-      "id": "797943-2025",
+      "id": "TED-797943-2025",
+      "procedure_id": "d97b8230-7a80-4976-be74-5f7cf59ce6da",
       "title": "Rahmen",
+      "description": "Beschaffung Rahmen",
       "buyer": "Universität Bremen - Zentraler Einkauf",
       "countries": [
         "DEU"
@@ -1271,13 +1838,15 @@
       "winners": [
         "Bauer Maschinen GmbH"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/797943-2025"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/797943-2025"
     },
     {
-      "id": "796094-2025",
+      "id": "TED-796094-2025",
+      "procedure_id": "05141239-503f-4445-9a0c-6657afe8969d",
       "title": "Rammeaftale på service og vedligehold af Gavia Sonar Training Target",
+      "description": "Anskaffelsen vedrører support og vedligehold af Gavia Sonar Training Target. STT er et Autonomous Underwater Vehicle (AUV). Rammeaftalen skal omfatte moduler, reservedele, support, større vedligehold/eftersyn, uddannelse, nyt udstyr i form af nye moduler samt nye funktioner i form af softwareændringer. Rammeaftalen omfatter ikke ydelserne level 1 vedligehold (preventive maintenance) samt lettere træning (preventive maintenance kurser).",
       "buyer": "Danish Ministry of Defence Acquisition and Logistics Organisation",
       "countries": [
         "DNK"
@@ -1288,7 +1857,7 @@
       "kind": "Marché attribué",
       "value": 27000000.0,
       "currency": "DKK",
-      "value_eur": 3618000,
+      "value_eur": 3611702,
       "cpv": [
         "35512000",
         "35512400",
@@ -1298,20 +1867,15 @@
       "winners": [
         "Teledyne Gavia ehf."
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/796094-2025",
-      "history": [
-        {
-          "date": "2025-07-14",
-          "kind": "Attribution directe (VEAT)",
-          "url": "https://ted.europa.eu/en/notice/-/detail/458071-2025"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/796094-2025"
     },
     {
-      "id": "788188-2025",
+      "id": "TED-788188-2025",
+      "procedure_id": "e4273e83-7b61-4ae3-a903-c6aadf830f72",
       "title": "ΑΝΟΙΧΤΟΣ ΔΙΕΘΝΗΣ ΗΛΕΚΤΡΟΝΙΚΟΣ ΔΙΑΓΩΝΙΣΜΟΣ ΓΙΑ ΤΗΝ ΠΡΟΜΗΘΕΙΑ ΕΡΕΥΝΗΤΙΚΟΥ, ΕΡΓΑΣΤΗΡΙΑΚΟΥ ΚΑΙ ΕΚΠΑΙΔΕΥΤΙΚΟΥ ΕΞΟΠΛΙΣΜΟΥ",
+      "description": "ΠΡΟΜΗΘΕΙΑ ΕΡΕΥΝΗΤΙΚΟΥ, ΕΡΓΑΣΤΗΡΙΑΚΟΥ ΚΑΙ ΕΚΠΑΙΔΕΥΤΙΚΟΥ ΕΞΟΠΛΙΣΜΟΥ",
       "buyer": "ΕΙΔΙΚΟΣ ΛΟΓΑΡΙΑΣΜΟΣ ΚΟΝΔΥΛΙΩΝ ΕΡΕΥΝΑΣ ΙΟΝΙΟΥ ΠΑΝΕΠΙΣΤΗΜΙΟΥ (ΕΛΚΕ ΙΠ)",
       "countries": [
         "GRC"
@@ -1363,19 +1927,94 @@
         "Γ.Σ. ΜΑΣΤΟΡΑΚΗΣ - Ν.Ι. ΚΩΣΤΑΚΗΣ ΕΠΕ",
         "COMART AE"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/788188-2025"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/788188-2025"
     },
     {
-      "id": "707385-2025",
+      "id": "TED-743813-2025",
+      "procedure_id": "4142506a-e71b-436c-a10c-c967de75092a",
+      "title": "Moduł sprzętowy do realizacji szkoleń z zakresu ratownictwa wodno-nurkowego z bankiem powietrza, systemem łączności, sprzętem asekuracyjnym i monitorującym - 2 szt.",
+      "description": "1. Przedmiotem zamówienia jest dostawa sprzętu do realizacji szkoleń z zakresu ratownictwa wodno-nurkowego Sprzęt przeznaczony będzie dla Komendy Wojewódzkiej Państwowej Straży Pożarnej w Szczecinie i Komendy Wojewódzkiej Państwowej Straży Pożarnej w Olsztynie na zasadach opisanych w specyfikacji warunków zamówienia (zwaną dalej \"swz\"). Komendy te realizują specjalistyczne szkolenia dla strażaków z terenu Polski w zakresie wodno-nurkowym. 2. Zamówienie podzielone jest na 6 części - po 3 części przeznaczone dla każdego zamawiającego. Wykonawca może złożyć ofertę na dowolną liczbę części zamówienia. 3. Szczegółowy opis przedmiotu zamówienia znajduje się: 1) w załączniku nr 1A do swz dla części 1 postępowania (identyfikator wewnętrzny postępowania WL.2371.4.1.2025); 2) w załączniku nr 1B do swz dla części 2 postępowania (identyfikator wewnętrzny postępowania WL.2371.4.2.2025); 3) w załączniku nr 1C do swz dla części 3 postępowania (identyfikator wewnętrzny postępowania WL.2371.4.3.2025); 4) w załączniku nr 1D do swz dla części 4 postępowania (identyfikator wewnętrzny postępowania WL.2371.4.4.2025); 5) w załączniku nr 1E do swz dla części 5 postępowania (identyfikator wewnętrzny postępowania WL.2371.4.5.2025); 6) w załączniku nr 1F do swz dla części 6 postępowania (identyfikator wewnętrzny postępowania WL.2371.4.6.2025). 4. Warunki dostawy i realizacji zamówienia określono we wzorze umowy - załączniku nr 2 do swz (odpowiednio dla danej części postępowania).",
+      "buyer": "Zachodniopomorski Komendant Wojewódzki Państwowej Straży Pożarnej",
+      "countries": [
+        "POL"
+      ],
+      "published": "2025-11-10",
+      "deadline": "2025-12-11",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 2458495.93,
+      "currency": "PLN",
+      "value_eur": 555555,
+      "cpv": [
+        "32570000",
+        "33192160",
+        "34522300",
+        "34711200",
+        "35100000",
+        "35110000",
+        "35112000",
+        "35112100",
+        "35113000",
+        "35113400",
+        "35120000",
+        "35125300",
+        "35512400",
+        "37412220",
+        "37412240",
+        "37412241",
+        "37412242",
+        "42123400",
+        "42716000",
+        "44615000",
+        "45300000"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/743813-2025"
+    },
+    {
+      "id": "TED-726277-2025",
+      "procedure_id": "04240575-45f8-462e-b4a5-41a1160ca2b1",
+      "title": "Suministro de un vehículo autónomo no tripulado.",
+      "description": "Suministro de un vehículo autónomo no tripulado.",
+      "buyer": "Dirección del Consorcio para el Diseño, la Construcción, el Equipamiento y la Explotación de la Plataforma Oceánica de Canarias",
+      "countries": [
+        "ESP"
+      ],
+      "published": "2025-11-03",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 349995.0,
+      "currency": "EUR",
+      "value_eur": 349995,
+      "cpv": [
+        "35512400",
+        "38290000"
+      ],
+      "sector": "civil",
+      "winners": [
+        "GRAFINTA S.A"
+      ],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/726277-2025"
+    },
+    {
+      "id": "TED-707385-2025",
+      "procedure_id": "f13b6fa5-a2f9-41e9-b5a8-9a6a0d7284a4",
       "title": "Call-for-Tenders under accelerated open procedure for the supply, delivery commissioning and calibration of 3 Autonomous Underwater Vehicles",
+      "description": "University College Cork is seeking to procure 3 micro-sized Autonomous Underwater Vehicles (AUVs) capable of deployment from shore or vessel, and operable across a depth range of 1 to 300 meters. These AUVs will be used for high-resolution seafloor imaging, magnetic anomaly detection, and bathymetric mapping. The required payloads should include a high-quality underwater camera with integrated lighting, a fluxgate magnetometer, and a 3D side-scan sonar system. Accurate underwater positioning is essential, with systems offering absolute positioning accuracy of less than 5 meters via USBL acoustic tracking. The AUVs must be supplied with a complete USBL surface positioning system, spare parts, rugged transport cases, and mission planning software. Comprehensive aftersales support is required, including a minimum one-year warranty, training for operators, and access to maintenance tools and documentation. The supplier must also provide assistance with any export licensing and logistics. The proposed solution should be equipped with DVL and USBL modems, and have handheld recovery units and software for mission control and data retrieval. A handheld communication unit must be provide with an antenna that can communicate with the AUV up to 5 km.",
       "buyer": "University College Cork",
       "countries": [
         "IRL"
       ],
       "published": "2025-10-27",
-      "deadline": "2025-08-13",
+      "deadline": null,
       "kind_code": "can-standard",
       "kind": "Marché attribué",
       "value": 243167.0,
@@ -1390,20 +2029,15 @@
       "winners": [
         "SEABER"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/707385-2025",
-      "history": [
-        {
-          "date": "2025-07-24",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/484968-2025"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/707385-2025"
     },
     {
-      "id": "697709-2025",
+      "id": "TED-697709-2025",
+      "procedure_id": "a9515ed2-2360-4d41-ba4f-8c5be8253ef7",
       "title": "Remotely operated and autonomous underwater vehicles (ROV/AUV) (underwater drones)",
+      "description": "The Royal Netherlands Army and Navy needs 24 Remotely Operated Autonomous Underwater Vehicles (ROV-AUV's) Scope of the contract The objective of this scope is to outline the requirements and specifications for the purchase of three different types of Remote Operated Vehicles(ROV’s), training, documentation, spare parts to meet the specific need of our organization. Each of these ROV’s is serving for a different purpose and functionalities. The ROV will be divided in Basic, Intermediate and Advanced as described in ANNEX A Program of requirements and ANNEX B Technical requirements. The ANNEX A, B and the other annexes (except the draft agreement and pricing form, these documents will be shared in the award stage) will only be shared after signing a confidentiality agreement. The delivery of Remotely operated (autonomous) underwater vehicles as described in ANNEX A - PROGRAM OF REQUIREMENTS and ANNEX B - TECHNICAL REQUIREMENTS. Lot 1 Basic (7) Lot 2 Intermediate (4) Lot 3 Advanced (13) The delivery of peripheral equipment, spare parts, components, tools and test equipment. The delivery of documentation, as specified in ANNEX A - PROGRAM OF REQUIREMENTS. The delivery of training materials and the provision of training as specified ANNEX A - PROGRAM OF REQUIREMENTS. Maintaining the drones on DLM and/or FLM level. The potential delivery of optional drones and parts as described in the draft agreement Example of tasks The Army has three units that are tasked for underwater operatio",
       "buyer": "Ministerie van Defensie",
       "countries": [
         "NLD"
@@ -1427,13 +2061,15 @@
         "Blueye Robotics AS",
         "Strategic Robotic Systems"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/697709-2025"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/697709-2025"
     },
     {
-      "id": "687074-2025",
+      "id": "TED-687074-2025",
+      "procedure_id": "3a461f06-3f79-4695-9351-a3b0f6b15db7",
       "title": "Développement et réalisation de véhicules autonomes sous-marins (AUV) dotés d'un sonar multi-aspects pour le programme « système de lutte anti mines futur » (SLAMF) au profit de la Marine nationale, réalisation du maintien en condition opérationnelle (MCO) et de prestations associées.",
+      "description": "Développement et réalisation de véhicules autonomes sous-marins (AUV) dotés d'un sonar multi-aspects pour le programme « système de lutte anti mines futur » (SLAMF) au profit de la Marine nationale, réalisation du maintien en condition opérationnelle (MCO) et de prestations associées.",
       "buyer": "Direction Générale de l’Armement / DOMN / Service des achats d'armement",
       "countries": [
         "FRA"
@@ -1453,19 +2089,21 @@
         "THALES DMS France SAS",
         "EXAIL Robotics"
       ],
-      "matched_by": "texte : \"lutte anti-mines\"",
+      "matched_by": "texte : « lutte anti-mines »",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/687074-2025"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/687074-2025"
     },
     {
-      "id": "672402-2025",
+      "id": "TED-672402-2025",
+      "procedure_id": "b1db2721-9454-4e35-8aa4-c20a574f40ac",
       "title": "AUV 6000m",
+      "description": "Beschaffung eines erprobten, robusten autonomen Unterwasserfahrzeugs (AUV) mit einer Einsatztiefe von 6000 m",
       "buyer": "Universität Bremen - Zentraler Einkauf",
       "countries": [
         "DEU"
       ],
       "published": "2025-10-14",
-      "deadline": "2025-09-05",
+      "deadline": null,
       "kind_code": "can-standard",
       "kind": "Marché attribué",
       "value": null,
@@ -1478,25 +2116,15 @@
       "winners": [
         "Kongsberg Discovery AS"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/672402-2025",
-      "history": [
-        {
-          "date": "2025-08-07",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/518733-2025"
-        },
-        {
-          "date": "2025-08-08",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/520042-2025"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/672402-2025"
     },
     {
-      "id": "647159-2025",
+      "id": "TED-647159-2025",
+      "procedure_id": "433ee6e6-f523-4f00-9906-51f72f88025a",
       "title": "Drones and drone equipment",
+      "description": "Innlandet county invites tenderers to a competition for a framework agreement for drones and drone equipment. See the tender documentation for details.",
       "buyer": "INNLANDET FYLKESKOMMUNE",
       "countries": [
         "NOR"
@@ -1507,7 +2135,7 @@
       "kind": "Appel d'offres",
       "value": 8000000.0,
       "currency": "NOK",
-      "value_eur": 688000,
+      "value_eur": 750927,
       "cpv": [
         "34730000",
         "34731000",
@@ -1516,13 +2144,15 @@
       ],
       "sector": "civil",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/647159-2025"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/647159-2025"
     },
     {
-      "id": "632889-2025",
+      "id": "TED-632889-2025",
+      "procedure_id": "1d876db8-1a13-401c-a3e9-ee18c79bdbd1",
       "title": "Provision of underwater services",
+      "description": "The objective of this call for tender is to contract underwater survey services through multipurpose Inspection/intervention Class Remotely Operated Vehicles (IC-ROV), Observation-Class Remotely Operated Vehicles (OC-ROVs), sonar systems. It also includes the provision of core and value-added services. EMSA can offer these services, on demand, to the Authorities of the EU Member States, Norway, or Iceland and European institutions and bodies, to support evidence collection in safety investigation, monitoring underwater infrastructures and for other activities within the Agency's remit, in particular those related to the Coast Guard community. The call also includes the organisation of drills and proofs of concept upon EMSA request and development / delivery of familiarisation sessions on underwater surveys",
       "buyer": "European Maritime Safety Agency",
       "countries": [
         "PRT"
@@ -1544,13 +2174,15 @@
       "winners": [
         "ACSM SHIPPING CO SOCIEDAD LIMITADA"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/632889-2025"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/632889-2025"
     },
     {
-      "id": "633615-2025",
+      "id": "TED-633615-2025",
+      "procedure_id": "fba90846-654a-402f-8333-cb9448aefc66",
       "title": "3025009036 - Aquisição Veículo Subaquático ROV MCM",
+      "description": "3025009036 - Aquisição Veículo Subaquático ROV MCM",
       "buyer": "Ministério da Defesa Nacional - Marinha",
       "countries": [
         "PRT"
@@ -1567,13 +2199,15 @@
       ],
       "sector": "defence",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/633615-2025"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/633615-2025"
     },
     {
-      "id": "615122-2025",
+      "id": "TED-615122-2025",
+      "procedure_id": "5d9d1d61-be73-4680-be02-47260a9d2bc2",
       "title": "GARA APERTA PER L’AFFIDAMENTO DELLA FORNITURA “DI STRUMENTAZIONE DA DESTINARE ALLE AREE MARINE PROTETTE”",
+      "description": "CdC per MASE - AFFIDAMENTO DELLA FORNITURA DI DI STRUMENTAZIONE DA DESTINARE ALLE AREE MARINE PROTETTE",
       "buyer": "INVITALIA",
       "countries": [
         "ITA"
@@ -1605,13 +2239,15 @@
         "OPERATORE SINGOLO 3D TARGET SRL",
         "OPERATORE SINGOLO EASYDIVE S.R.L"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/615122-2025"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/615122-2025"
     },
     {
-      "id": "607711-2025",
+      "id": "TED-607711-2025",
+      "procedure_id": "efece3a2-90fb-48ed-9b8a-f2b510c40729",
       "title": "optische Inspektion großkalibriger Trinkwasserleitungen - Konzeptentwicklung und Anwendung",
+      "description": "optische Inspektion großkalibriger Trinkwasserleitungen - Konzeptentwicklung und Anwendung sowie Weiterentwicklung des Inspektionsinstruments",
       "buyer": "Zweckverband Bodensee-Wasserversorgung",
       "countries": [
         "DEU"
@@ -1629,13 +2265,15 @@
       ],
       "sector": "civil",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/607711-2025"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/607711-2025"
     },
     {
-      "id": "600703-2025",
+      "id": "TED-600703-2025",
+      "procedure_id": "a5c6398d-07bb-44a2-a949-59dc3960914f",
       "title": "Fourniture de moyens nautiques et d'interventions, options, équipements optionnels, pièces de rechange et exécution de prestations annexes",
+      "description": "Fourniture de moyens nautiques et d'interventions, options, équipements optionnels, pièces de rechange et exécution de prestations annexes",
       "buyer": "Union des Groupements d'Achats Publics",
       "countries": [
         "FRA"
@@ -1662,13 +2300,15 @@
         "LITTORAL",
         "CHANTIER NAVAL DELAVERGNE, Co-traitants : GWEN SERVICES - Etablissements POCHON :"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/600703-2025"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/600703-2025"
     },
     {
-      "id": "532320-2025",
+      "id": "TED-532320-2025",
+      "procedure_id": "TED-532320-2025",
       "title": "Market consultation - ISR USV",
+      "description": "The Dutch Ministry of Defence (NLMoD) is investing in Maritime Unmanned Systems to survey unknown areas and increase the situational awareness area during a mission, in other words to enhance Intelligence, Surveillance and Reconnaissance (ISR). One of the foreseen systems is an Unmanned Surface Vessel (USV), transportable via NLMoD ships, able to perform IRS tasks in the littoral. As the military USV market is in full development, but the commercial USV market is already existing, we aim to procure existing systems to ensure quick operational effect. The Materiel and IT Command (COMMIT) of the NLMoD is, therefore, considering a tender for the delivery of ISR-USV’s. Before publishing this tender, COMMIT has decided to consult the market first. Goal of the ISR-USV is to support the NLMoD Navy in Amphibious and offshore patrol missions by adding sensor capabilities to the NLMoD Navy fleet. The USV is not foreseen to be ocean worthy, in the sense of navigating oceans for longer distances, thus it will be transported by larger (amphibious) navy vessels of the NLMoD. Since the procurement project aims to deliver an operational capability based on existing systems, with associated possible operational shortcomings, the initial number of USVs is limited. The functional requirements of the vessel are described in this document. The proposed requirements for the vessel are ambitions and may not be –either individually or in combination- technically feasible or financially affordable. H",
       "buyer": "Ministerie van Defensie",
       "countries": [
         "NLD"
@@ -1676,7 +2316,7 @@
       "published": "2025-08-14",
       "deadline": null,
       "kind_code": "pin-only",
-      "kind": "Annonce de préinformation",
+      "kind": "Préinformation",
       "value": null,
       "currency": null,
       "value_eur": null,
@@ -1688,24 +2328,156 @@
       ],
       "sector": "defence",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/532320-2025"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/532320-2025"
     },
     {
-      "id": "462313-2025",
+      "id": "TED-524154-2025",
+      "procedure_id": "04240575-45f8-462e-b4a5-41a1160ca2b1",
+      "title": "Suministro de un vehículo autónomo no tripulado.",
+      "description": "Suministro de un vehículo autónomo no tripulado.",
+      "buyer": "Dirección del Consorcio para el Diseño, la Construcción, el Equipamiento y la Explotación de la Plataforma Oceánica de Canarias",
+      "countries": [
+        "ESP"
+      ],
+      "published": "2025-08-11",
+      "deadline": "2025-09-09",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 350000.0,
+      "currency": "EUR",
+      "value_eur": 350000,
+      "cpv": [
+        "35512400",
+        "38290000"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/524154-2025"
+    },
+    {
+      "id": "TED-520042-2025",
+      "procedure_id": "b1db2721-9454-4e35-8aa4-c20a574f40ac",
+      "title": "AUV 6000m",
+      "description": "Beschaffung eines erprobten, robusten autonomen Unterwasserfahrzeugs (AUV) mit einer Einsatztiefe von 6000 m",
+      "buyer": "Universität Bremen - Zentraler Einkauf",
+      "countries": [
+        "DEU"
+      ],
+      "published": "2025-08-08",
+      "deadline": "2025-09-05",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/520042-2025"
+    },
+    {
+      "id": "TED-518733-2025",
+      "procedure_id": "b1db2721-9454-4e35-8aa4-c20a574f40ac",
+      "title": "AUV 6000m",
+      "description": "Beschaffung eines erprobten, robusten autonomen Unterwasserfahrzeugs (AUV) mit einer Einsatztiefe von 6000 m",
+      "buyer": "Universität Bremen - Zentraler Einkauf",
+      "countries": [
+        "DEU"
+      ],
+      "published": "2025-08-07",
+      "deadline": "2025-09-05",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/518733-2025"
+    },
+    {
+      "id": "TED-514250-2025",
+      "procedure_id": "51c5502e-bf48-4359-8f91-78fbcf145110",
+      "title": "Acquisition de drones 200m microAUV (Autonomous Underwater Vehicle) par le Shom",
+      "description": "Acquisition de drones 200m microAUV (Autonomous Underwater Vehicle) par le Shom",
+      "buyer": "EPA-SHOM",
+      "countries": [
+        "FRA"
+      ],
+      "published": "2025-08-06",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 1500000.0,
+      "currency": "EUR",
+      "value_eur": 1500000,
+      "cpv": [
+        "34513550"
+      ],
+      "sector": "security",
+      "winners": [
+        "RTSYS"
+      ],
+      "matched_by": "texte : « autonomous underwater vehicle »",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/514250-2025"
+    },
+    {
+      "id": "TED-484968-2025",
+      "procedure_id": "f13b6fa5-a2f9-41e9-b5a8-9a6a0d7284a4",
+      "title": "Call-for-Tenders under accelerated open procedure for the supply, delivery commissioning and calibration of 3 Autonomous Underwater Vehicles",
+      "description": "University College Cork is seeking to procure 3 micro-sized Autonomous Underwater Vehicles (AUVs) capable of deployment from shore or vessel, and operable across a depth range of 1 to 300 meters. These AUVs will be used for high-resolution seafloor imaging, magnetic anomaly detection, and bathymetric mapping. The required payloads should include a high-quality underwater camera with integrated lighting, a fluxgate magnetometer, and a 3D side-scan sonar system. Accurate underwater positioning is essential, with systems offering absolute positioning accuracy of less than 5 meters via USBL acoustic tracking. The AUVs must be supplied with a complete USBL surface positioning system, spare parts, rugged transport cases, and mission planning software. Comprehensive aftersales support is required, including a minimum one-year warranty, training for operators, and access to maintenance tools and documentation. The supplier must also provide assistance with any export licensing and logistics. The proposed solution should be equipped with DVL and USBL modems, and have handheld recovery units and software for mission control and data retrieval. A handheld communication unit must be provide with an antenna that can communicate with the AUV up to 5 km.",
+      "buyer": "University College Cork",
+      "countries": [
+        "IRL"
+      ],
+      "published": "2025-07-24",
+      "deadline": "2025-08-13",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 245000.0,
+      "currency": "EUR",
+      "value_eur": 245000,
+      "cpv": [
+        "34511100",
+        "34930000",
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/484968-2025"
+    },
+    {
+      "id": "TED-462313-2025",
+      "procedure_id": "f22a3ff2-e7aa-4ed9-bb2e-12a3c58c1683",
       "title": "Underwater drones (ROV)",
+      "description": "The procurement is for the procurement of up to six (6) complete underwater drone systems with the accompanying user training and service/maintenance beyond the guarantee period. Three (3) systems are included in the main delivery (Bergen, Haugesund and Kirkenes) with a further three (3) options. The service and maintenance agreement makes up an option and can be called-off for one or several units. A complete description of the delivery is in the tender documentation annex 1 - the contracting authority ́s requirement specifications.",
       "buyer": "Tolletaten",
       "countries": [
         "NOR"
       ],
       "published": "2025-07-15",
-      "deadline": "2025-05-22",
+      "deadline": null,
       "kind_code": "can-standard",
       "kind": "Marché attribué",
       "value": 6000000.0,
       "currency": "NOK",
-      "value_eur": 516000,
+      "value_eur": 563195,
       "cpv": [
         "35512000",
         "35512400"
@@ -1714,20 +2486,41 @@
       "winners": [
         "Blueye Robotics"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/462313-2025",
-      "history": [
-        {
-          "date": "2025-04-16",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/248240-2025"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/462313-2025"
     },
     {
-      "id": "398426-2025",
+      "id": "TED-458071-2025",
+      "procedure_id": "05141239-503f-4445-9a0c-6657afe8969d",
+      "title": "Rammeaftale på service og vedligehold af Gavia Sonar Training Target",
+      "description": "Anskaffelsen vedrører support og vedligehold af Gavia Sonar Training Target. STT er et Autonomous Underwater Vehicle (AUV). Rammeaftalen skal omfatte moduler, reservedele, support, større vedligehold/eftersyn, uddannelse, nyt udstyr i form af nye moduler samt nye funktioner i form af softwareændringer. Rammeaftalen omfatter ikke ydelserne level 1 vedligehold (preventive maintenance) samt lettere træning (preventive maintenance kurser).",
+      "buyer": "Danish Ministry of Defence Acquisition and Logistics Organisation",
+      "countries": [
+        "DNK"
+      ],
+      "published": "2025-07-14",
+      "deadline": null,
+      "kind_code": "veat",
+      "kind": "Attribution directe",
+      "value": 27000000.0,
+      "currency": "DKK",
+      "value_eur": 3611702,
+      "cpv": [
+        "35000000",
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/458071-2025"
+    },
+    {
+      "id": "TED-398426-2025",
+      "procedure_id": "3b4dfef1-5763-48dd-81f3-2a365042628d",
       "title": "G 396 – GARA EUROPEA A PROCEDURA RISTRETTA DEMATERIALIZZATA NEL SETTORE DELLA DIFESA E SICUREZZA PER L’ACQUISIZIONE DI NR.3 BERSAGLI SUBACQUEI AUTONOMI",
+      "description": "G 396 – GARA EUROPEA A PROCEDURA RISTRETTA DEMATERIALIZZATA NEL SETTORE DELLA DIFESA E SICUREZZA PER L’ACQUISIZIONE DI NR.3 BERSAGLI SUBACQUEI AUTONOMI PER ADDESTRAMENTO ASW E CORSI",
       "buyer": "DIREZIONE NAZIONALE DEGLI ARMAMENTI",
       "countries": [
         "ITA"
@@ -1744,26 +2537,21 @@
       ],
       "sector": "defence",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/398426-2025",
-      "history": [
-        {
-          "date": "2025-06-17",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/389087-2025"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/398426-2025"
     },
     {
-      "id": "394056-2025",
+      "id": "TED-394056-2025",
+      "procedure_id": "98933d30-7848-4af7-a7ab-00237e1d0db3",
       "title": "Aquisição de um Módulo de Veículo Subaquático Operado Remotamente (ROV) - PRR",
+      "description": "Aquisição de um Módulo de Veículo Subaquático Operado Remotamente (ROV) para o Navio de Investigação da Região Autónoma dos Açores",
       "buyer": "Direção Regional das Pescas",
       "countries": [
         "PRT"
       ],
       "published": "2025-06-18",
-      "deadline": "2025-05-02",
+      "deadline": null,
       "kind_code": "can-standard",
       "kind": "Marché attribué",
       "value": 4499335.0,
@@ -1776,26 +2564,46 @@
       "winners": [
         "Omil & Gonzalez S.L"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/394056-2025",
-      "history": [
-        {
-          "date": "2025-04-03",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/216775-2025"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/394056-2025"
     },
     {
-      "id": "390732-2025",
+      "id": "TED-389087-2025",
+      "procedure_id": "3b4dfef1-5763-48dd-81f3-2a365042628d",
+      "title": "G 396 – GARA EUROPEA A PROCEDURA RISTRETTA DEMATERIALIZZATA NEL SETTORE DELLA DIFESA E SICUREZZA PER L’ACQUISIZIONE DI NR.3 BERSAGLI SUBACQUEI AUTONOMI",
+      "description": "G 396 – GARA EUROPEA A PROCEDURA RISTRETTA DEMATERIALIZZATA NEL SETTORE DELLA DIFESA E SICUREZZA PER L’ACQUISIZIONE DI NR.3 BERSAGLI SUBACQUEI AUTONOMI PER ADDESTRAMENTO ASW E CORSI",
+      "buyer": "DIREZIONE NAZIONALE DEGLI ARMAMENTI",
+      "countries": [
+        "ITA"
+      ],
+      "published": "2025-06-17",
+      "deadline": null,
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 1670000.0,
+      "currency": "EUR",
+      "value_eur": 1670000,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/389087-2025"
+    },
+    {
+      "id": "TED-390732-2025",
+      "procedure_id": "22095ced-513c-4e7d-8a89-6c607d6752fb",
       "title": "JEMAN. - Acuerdo Marco MIXTO DE SUMINISTROS para el Mantenimiento y actualización de las capacidades del Vehículo (ROV) de la marca SAAB SEAYE modelo Leopard a lo largo de su ciclo de vida. 2018AR025S",
+      "description": "JEMAN. - Acuerdo Marco MIXTO DE SUMINISTROS para el Mantenimiento y actualización de las capacidades del Vehículo (ROV) de la marca SAAB SEAYE modelo Leopard a lo largo de su ciclo de vida. 2018AR025S",
       "buyer": "Intendente de Cartagena",
       "countries": [
         "ESP"
       ],
       "published": "2025-06-17",
-      "deadline": "2025-05-07",
+      "deadline": null,
       "kind_code": "can-standard",
       "kind": "Marché attribué",
       "value": 800000.0,
@@ -1804,35 +2612,57 @@
       "cpv": [
         "35512400"
       ],
-      "sector": "civil",
+      "sector": "defence",
       "winners": [
         "MARINE VISION, S.L."
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/390732-2025",
-      "history": [
-        {
-          "date": "2025-04-08",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/226080-2025"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/390732-2025"
     },
     {
-      "id": "381061-2025",
+      "id": "TED-384434-2025",
+      "procedure_id": "458a36f2-a72d-459a-954a-247030a8ac9f",
+      "title": "ΔΙΑΚΗΡΥΞΗ ΔΙΕΘΝΟΥΣ ΑΝΟΙΚΤΗΣ ΔΙΑΔΙΚΑΣΙΑΣ ΔΗΜΟΣΙΑΣ ΣΥΜΒΑΣΗΣ ΜΕ ΧΡΗΣΗ ΗΛΕΚΤΡΟΝΙΚΩΝ ΜΕΣΩΝ ΓΙΑ ΤΗΝ ΠΡΟΜΗΘΕΙΑ ΚΑΙ ΕΓΚΑΤΑΣΤΑΣΗ ΚΑΙ ΛΕΙΤΟΥΡΓΙΑ ΟΛΟΚΛΗΡΩΜΕΝΟΥ ΣΥΣΤΗΜΑΤΟΣ ΥΠΟΒΡΥΧΙΟΥ ΡΟΜΠΟΤΙΚΟΥ ΟΧΗΜΑΤΟΣ ΓΙΑ ΒΑΘ",
+      "description": "Αντικείμενο της σύμβασης είναι η προμήθεια εγκατάσταση και λειτουργία ολοκληρωμένου συστήματος Υποβρύχιου Ρομποτικού Οχήματος για βάθη έως 4000 μέτρων. Η εκτιμώμενη αξία της σύμβασης ανέρχεται στο ποσό των 4.500.000 ευρώ απαλασσομένου ΦΠΑ",
+      "buyer": "Ελληνικό Κέντρο Θαλασσίων Ερευνών",
+      "countries": [
+        "GRC"
+      ],
+      "published": "2025-06-13",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 4495207.0,
+      "currency": "EUR",
+      "value_eur": 4495207,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [
+        "SOIL MACHINE DYNAMICS LTD"
+      ],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/384434-2025"
+    },
+    {
+      "id": "TED-381061-2025",
+      "procedure_id": "8868fb32-1ab7-445d-8fbf-ac88028e05b5",
       "title": "ROVs with additional services to the SON network",
+      "description": "The SON network will sign a framework agreement with one (1) supplier regarding purchase of remotely operated underwater vehicles, named ROV in the substrate.    The ROVs shall be designed to mainly operate in open sea areas to support the SON networks daily work. The ROVs system will, in the operational enviroment, be used for bottom survey, inspection, manipulation and salvage of objects under water.",
       "buyer": "SVERIGES LANTBRUKSUNIVERSITET",
       "countries": [
         "SWE"
       ],
       "published": "2025-06-12",
-      "deadline": "2025-05-09",
+      "deadline": null,
       "kind_code": "can-standard",
       "kind": "Marché attribué",
       "value": 30000000.0,
       "currency": "SEK",
-      "value_eur": 2640000,
+      "value_eur": 2667497,
       "cpv": [
         "35512400",
         "38290000",
@@ -1842,30 +2672,15 @@
       "winners": [
         "Ocean Modules Sweden AB"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/381061-2025",
-      "history": [
-        {
-          "date": "2025-03-28",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/201971-2025"
-        },
-        {
-          "date": "2025-04-09",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/229472-2025"
-        },
-        {
-          "date": "2025-04-28",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/273401-2025"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/381061-2025"
     },
     {
-      "id": "366047-2025",
+      "id": "TED-366047-2025",
+      "procedure_id": "3be69e62-9514-46c6-827f-8773ad020dff",
       "title": "ANSK-25-0571 Seaglider SGX",
+      "description": "The University of Bergen, c/o the Geophysical Institute, intends to enter into a contract with the University of Washington APL for the procurement of an ocean glider with a depth capacity of 1,000 meters for long-term deployment over 12 months in waters deeper than 900 meters for at least 75% of the time and capable of continuous data acquisition (at least every 30 seconds during dives and climb). The ocean glider must be equipped with a scientific load that includes CTD (conductivity, temperature, and depth from pressure), 3-channel fluorometer, and dissolved oxygen sensor. The notice is made in accordance with the Public Procurement Regulations § 21-5.",
       "buyer": "UNIVERSITETET I BERGEN",
       "countries": [
         "NOR"
@@ -1873,7 +2688,7 @@
       "published": "2025-06-06",
       "deadline": null,
       "kind_code": "veat",
-      "kind": "Attribution directe (VEAT)",
+      "kind": "Attribution directe",
       "value": null,
       "currency": null,
       "value_eur": null,
@@ -1883,13 +2698,15 @@
       ],
       "sector": "civil",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/366047-2025"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/366047-2025"
     },
     {
-      "id": "363506-2025",
+      "id": "TED-363506-2025",
+      "procedure_id": "TED-363506-2025",
       "title": "Avviso_1_2025",
+      "description": "Preinformazione",
       "buyer": "Direzione degli Armamenti Navali",
       "countries": [
         "ITA"
@@ -1897,7 +2714,7 @@
       "published": "2025-06-05",
       "deadline": null,
       "kind_code": "pin-only",
-      "kind": "Annonce de préinformation",
+      "kind": "Préinformation",
       "value": null,
       "currency": null,
       "value_eur": null,
@@ -1916,13 +2733,15 @@
       ],
       "sector": "defence",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/363506-2025"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/363506-2025"
     },
     {
-      "id": "332617-2025",
+      "id": "TED-332617-2025",
+      "procedure_id": "739fef54-1aed-4643-987e-40c2a5c3b7ba",
       "title": "ANSK-25-0511 Framework agreement ROV total supplier upgrades",
+      "description": "The University of Bergen (UiB), Department of Geoscience, has received funding from the Research Council of Norway for upgrading the UiB Ægir 6000 ROV system. The aim is to extend the lifetime of the ROV system for a further 10 years and make it possible to add new and expanded scientific equipment. The aim of this procurement is to enter into a framework agreement to ensure the necessary upgrades. Assistance is required with planning, adaptations and coordination, so that a total supplier is needed.",
       "buyer": "UNIVERSITETET I BERGEN",
       "countries": [
         "NOR"
@@ -1930,10 +2749,10 @@
       "published": "2025-05-23",
       "deadline": null,
       "kind_code": "veat",
-      "kind": "Attribution directe (VEAT)",
+      "kind": "Attribution directe",
       "value": 20000000.0,
       "currency": "NOK",
-      "value_eur": 1720000,
+      "value_eur": 1877317,
       "cpv": [
         "34930000",
         "35512400",
@@ -1944,13 +2763,15 @@
       ],
       "sector": "civil",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/332617-2025"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/332617-2025"
     },
     {
-      "id": "301675-2025",
+      "id": "TED-301675-2025",
+      "procedure_id": "7867e27f-a7db-4f82-aaee-8b1c39036736",
       "title": "Διακήρυξη Σύμβασης Προμήθειας Εξοπλισμού, με κριτήριο ανάθεσης την πλέον συμφέρουσα από οικονομική άποψη προσφορά βάσει τιμής, στις θεματικές περιοχές «Ψηφιακός Μετασχηματισμός και Αλγόριθμοι», «Μεταφορές και Εφοδιαστική Αλυσίδα» και «Κοινωνία της Γνώσης, Σύγχρονες Ανισότητες και Καινοτόμες Προσεγγίσεις στις Ανθρωπιστικές και Κοινωνικές Επιστήμες",
+      "description": "ΠΡΟΜΗΘΕΙΑ ΕΞΟΠΛΙΣΜΟΥ",
       "buyer": "ΕΛΚΕ ΠΑΝΕΠΙΣΤΗΜΙΟΥ ΑΙΓΑΙΟΥ",
       "countries": [
         "GRC"
@@ -1970,20 +2791,43 @@
       "winners": [
         "TREE COMPANY CORPORATION Α.Ε.Β.Ε. ΣΥΣΤΗΜΑΤΑ ΠΛΗΡΟΦΟΡΙΚΗΣ ΝΑΥΤΙΛΙΑΚΟΣ ΕΞΟΠΛΙΣΜΟΣ ΕΜΠΟΡΙΑ ΣΚΑΦΩΝ"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/301675-2025",
-      "history": [
-        {
-          "date": "2025-05-12",
-          "kind": "Marché attribué",
-          "url": "https://ted.europa.eu/en/notice/-/detail/300971-2025"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/301675-2025"
     },
     {
-      "id": "282590-2025",
+      "id": "TED-300971-2025",
+      "procedure_id": "e9a112df-57ee-4ddd-a065-aa37b933db5a",
+      "title": "Διακήρυξη Σύμβασης Προμήθειας Εξοπλισμού, με κριτήριο ανάθεσης την πλέον συμφέρουσα από οικονομική άποψη προσφορά βάσει τιμής, στις θεματικές περιοχές «Περιβάλλον, Κλιματική αλλαγή και Κυκλική Οικονομίας», «Αγροδιατροφή» και «Γαλάζια Οικονομία και Νησιωτική Ανάπτυξη», στο πλαίσιο υλοποίησης του έργου «Πανεπιστήμιο Αριστείας - Πανεπιστημίου Αιγαίου - ΠΕ1 Υλοποίηση Προμήθειας Εξοπλισμού Αριστείας Πα",
+      "description": "ΠΡΟΜΗΘΕΙΑ ΕΞΟΠΛΙΣΜΟΥ",
+      "buyer": "ΕΛΚΕ ΠΑΝΕΠΙΣΤΗΜΙΟΥ ΑΙΓΑΙΟΥ",
+      "countries": [
+        "GRC"
+      ],
+      "published": "2025-05-12",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": 66300.0,
+      "currency": "EUR",
+      "value_eur": 66300,
+      "cpv": [
+        "30000000",
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [
+        "TREE COMPANY CORPORATION Α.Ε.Β.Ε. ΣΥΣΤΗΜΑΤΑ ΠΛΗΡΟΦΟΡΙΚΗΣ ΝΑΥΤΙΛΙΑΚΟΣ ΕΞΟΠΛΙΣΜΟΣ ΕΜΠΟΡΙΑ ΣΚΑΦΩΝ"
+      ],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/300971-2025"
+    },
+    {
+      "id": "TED-282590-2025",
+      "procedure_id": "ab4d7a03-941a-4ee8-8958-da6426a4e911",
       "title": "Weiterentwicklung eines multimodalen unbemannten Fahrzeugverbunds",
+      "description": "Für das Projekt RIVA beabsichtigt die HSU, einen vorhandenen Fahrzeugverbund weiterzuentwickeln. Die HSU beabsichtigt mit dem Projekt RIVA technologische und juristische Grundlagen zu entwickeln, um multimodale Fahrzeugverbünde wirtschaftlich nutzen zu können. Hierzu erforscht und erprobt die HSU Ansätze zur Koordination von Fahrzeugverbünden. Ein solcher Verbund muss aus sicheren, autonomen und unbemannten Fahrzeugen unterschiedlicher Modalität (Land, Wasser, Luft) bestehen und Missionen selbständig durchführen. Entsprechende IT-Lösungen plant die HSU zu konzipieren und zu realisieren. Damit zusammenhängende Fragestellungen des öffentlichen Rechts untersucht die HSU ebenfalls. Autonome Fahrzeugverbünde besitzen ein enormes wirtschaftliches und gesellschaftliches Potential, da sich mit ihnen viele Anwendungsfälle effektiver und effizienter realisieren lassen als mit Einzelfahrzeugen. Die Bandbreite solcher Verbünde reicht von unimodalen Fahrzeugverbünden (z.B. Drohnenschwärmen zur Waldbrandbekämpfung) bis hin zu trimodalen Fahrzeugverbünden (z.B. Rettung von Schiffsbrüchigen durch Einsatz von Fahrzeugverbünden: Drohnen, die die Umgebung erkunden, schwimmende Rettungsroboter, die gefundene Schiffsbrüchige retten und an fahrende Landroboter übergeben). Bei unvorhergesehenen Störungen sind die zurzeit verfügbaren Algorithmen nur begrenzt in der Lage, auf das Abweichen von dem ursprünglichen Plan zu reagieren. In RIVA untersucht die HSU unter anderem, inwieweit eine dynamische Re",
       "buyer": "Helmut-Schmidt-Universität/Universität der Bundeswehr Hamburg (HSU/UniBw H)",
       "countries": [
         "DEU"
@@ -2005,20 +2849,67 @@
       "winners": [
         "Third Element Aviation GmbH"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/282590-2025",
-      "history": [
-        {
-          "date": "2025-01-13",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/21150-2025"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/282590-2025"
     },
     {
-      "id": "266580-2025",
+      "id": "TED-282746-2025",
+      "procedure_id": "be1b424c-6600-4907-b9a2-26016b95d455",
+      "title": "Suministro de un vehículo submarino operado a control remoto (ROV) con sistemas de navegación y monitorización integrados, para la dotación inicial del Centro de Innovación en Tecnologías de la Fabricación Avanzada (CFA), en Puerto Real, Cádiz",
+      "description": "Suministro de un vehículo submarino operado a control remoto (ROV) con sistemas de navegación y monitorización integrados, para la dotación inicial del Centro de Innovación en Tecnologías de la Fabricación Avanzada (CFA), en Puerto Real, Cádiz",
+      "buyer": "Agencia de Innovación y Desarrollo de Andalucía",
+      "countries": [
+        "ESP"
+      ],
+      "published": "2025-05-02",
+      "deadline": "2025-06-02",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 398200.0,
+      "currency": "EUR",
+      "value_eur": 398200,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/282746-2025"
+    },
+    {
+      "id": "TED-273401-2025",
+      "procedure_id": "8868fb32-1ab7-445d-8fbf-ac88028e05b5",
+      "title": "ROVs with additional services to the SON network",
+      "description": "The SON network will sign a framework agreement with one (1) supplier regarding purchase of remotely operated underwater vehicles, named ROV in the substrate.    The ROVs shall be designed to mainly operate in open sea areas to support the SON networks daily work. The ROVs system will, in the operational enviroment, be used for bottom survey, inspection, manipulation and salvage of objects under water.",
+      "buyer": "SVERIGES LANTBRUKSUNIVERSITET",
+      "countries": [
+        "SWE"
+      ],
+      "published": "2025-04-28",
+      "deadline": "2025-05-09",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 30000000.0,
+      "currency": "SEK",
+      "value_eur": 2667497,
+      "cpv": [
+        "35512400",
+        "38290000",
+        "71351924"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/273401-2025"
+    },
+    {
+      "id": "TED-266580-2025",
+      "procedure_id": "12a33b90-78d4-4105-8800-2014648a5c9d",
       "title": "DNS pre bezpilotné lietadlá, príslušenstvo, náhradné diely a pozáručný servis",
+      "description": "Predmetom zákazky je dodávka je dodávka bezpilotných lietadiel, príslušenstva, náhradných dielov, akumulátorov a pozáručného servisu, ktoré sú bežne dostupné na trhu. Najmä v rozsahu skupín 347, 349, 322, 314 a 502, ako aj poskytnutia súvisiacich služieb akými sú dodanie tovaru na určené miesto, vrátane jeho vyloženia. Verejný obstarávateľ podľa potreby použije aj iný konkrétny CPV kód z vyššie uvedených skupín alebo inej skupiny podľa CPV na zaradenie tovarov a služieb. Podrobnosti sú uvedené v prílohe č. 1 – Opis predmetu zákazky, predmetných súťažných podkladov.",
       "buyer": "Ministerstvo vnútra Slovenskej republiky",
       "countries": [
         "SVK"
@@ -2043,31 +2934,21 @@
       "winners": [
         "EXIMA, spol. s r.o."
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/266580-2025",
-      "history": [
-        {
-          "date": "2025-01-24",
-          "kind": "Marché attribué",
-          "url": "https://ted.europa.eu/en/notice/-/detail/51015-2025"
-        },
-        {
-          "date": "2025-03-07",
-          "kind": "Marché attribué",
-          "url": "https://ted.europa.eu/en/notice/-/detail/150523-2025"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/266580-2025"
     },
     {
-      "id": "253951-2025",
+      "id": "TED-253951-2025",
+      "procedure_id": "c2758514-aaf2-4095-b621-b6cfe4c8cac5",
       "title": "3 Stück Autonome Unterwasserfahrzeuge",
+      "description": "Drei Autonome Unterwasser Fahrzeuge (AUV) vollständig ausgerüstet und integriert mit einer optischen und akustischen Sensorausstattung für Unterwasser Untersuchungen im Kontext zum Schutz kritischer maritimer Infrastrukturen. Weitergehende Informationen sind der beigefügten Leistungsbeschreibung (Vertragsunterlagen) zu entnehmen.",
       "buyer": "Deutsches Zentrum für Luft- und Raumfahrt e.V. (DLR)",
       "countries": [
         "DEU"
       ],
       "published": "2025-04-17",
-      "deadline": "2025-03-20",
+      "deadline": null,
       "kind_code": "can-standard",
       "kind": "Marché attribué",
       "value": null,
@@ -2078,20 +2959,68 @@
       ],
       "sector": "civil",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/253951-2025",
-      "history": [
-        {
-          "date": "2025-02-19",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/111114-2025"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/253951-2025"
     },
     {
-      "id": "241762-2025",
+      "id": "TED-248240-2025",
+      "procedure_id": "f22a3ff2-e7aa-4ed9-bb2e-12a3c58c1683",
+      "title": "Underwater drones (ROV)",
+      "description": "The procurement is for the procurement of up to six (6) complete underwater drone systems with the accompanying user training and service/maintenance beyond the guarantee period. Three (3) systems are included in the main delivery (Bergen, Haugesund and Kirkenes) with a further three (3) options. The service and maintenance agreement makes up an option and can be called-off for one or several units. A complete description of the delivery is in the tender documentation annex 1 - the contracting authority ́s requirement specifications.",
+      "buyer": "Tolletaten",
+      "countries": [
+        "NOR"
+      ],
+      "published": "2025-04-16",
+      "deadline": "2025-05-22",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 6000000.0,
+      "currency": "NOK",
+      "value_eur": 563195,
+      "cpv": [
+        "35512000",
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/248240-2025"
+    },
+    {
+      "id": "TED-250102-2025",
+      "procedure_id": "63b72565-c24e-416f-9d72-dac1bdf07587",
+      "title": "Autonomous Underwater Vehicle (AUV)",
+      "description": "The Department of Marine Science at the University of Gothenburg intends to purchase an AUV, to replace the previous AUV that was lost under the Antarctic ice in early 2024.",
+      "buyer": "Göteborgs universitet",
+      "countries": [
+        "SWE"
+      ],
+      "published": "2025-04-16",
+      "deadline": null,
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 50000000.0,
+      "currency": "SEK",
+      "value_eur": 4445828,
+      "cpv": [
+        "34930000",
+        "35512400",
+        "43135000"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/250102-2025"
+    },
+    {
+      "id": "TED-241762-2025",
+      "procedure_id": "608fa661-47a6-4e4d-9e26-11ca50cd2897",
       "title": "Acquisition de drones 200m microAUV (Autonomous Underwater Vehicle) par le Shom",
+      "description": "Acquisition de drones 200m microAUV (Autonomous Underwater Vehicle) par le Shom",
       "buyer": "EPA-SHOM",
       "countries": [
         "FRA"
@@ -2107,15 +3036,17 @@
         "34513550",
         "35512400"
       ],
-      "sector": "civil",
+      "sector": "security",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/241762-2025"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/241762-2025"
     },
     {
-      "id": "231453-2025",
+      "id": "TED-231453-2025",
+      "procedure_id": "0733bac0-b4a3-4cf3-85bd-c39d4611caa2",
       "title": "6002686720-PF167",
+      "description": "Sonarwandler und ein Echolotgerätsatzteilbaugruppe",
       "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
       "countries": [
         "DEU"
@@ -2135,13 +3066,15 @@
       "winners": [
         "Bonner Eisenwaren Großhandel Wilhelm Nonnen"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/231453-2025"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/231453-2025"
     },
     {
-      "id": "228612-2025",
+      "id": "TED-228612-2025",
+      "procedure_id": "TED-228612-2025",
       "title": "Marktconsultatie Remotely Operated underwater Vehicle (ROV)",
+      "description": "In voorbereiding op een aanbesteding voor de aanschaf van een ROV wordt door de VRZHZ een marktconsultatie uitgevoerd, waarin aan marktpartijen wordt gevraagd om (kosteloos) informatie te verstrekken, die kan helpen bij de voorbereiding van de aanbesteding en het opstellen van de aanbestedingsdocumenten. Het betreft de aanschaf en onderhoud van één ROV",
       "buyer": "Veiligheidsregio Zuid-Holland Zuid",
       "countries": [
         "NLD"
@@ -2159,13 +3092,42 @@
       ],
       "sector": "civil",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/228612-2025"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/228612-2025"
     },
     {
-      "id": "230501-2025",
+      "id": "TED-229472-2025",
+      "procedure_id": "8868fb32-1ab7-445d-8fbf-ac88028e05b5",
+      "title": "ROVs with additional services to the SON network",
+      "description": "The SON network will sign a framework agreement with one (1) supplier regarding purchase of remotely operated underwater vehicles, named ROV in the substrate.    The ROVs shall be designed to mainly operate in open sea areas to support the SON networks daily work. The ROVs system will, in the operational enviroment, be used for bottom survey, inspection, manipulation and salvage of objects under water.",
+      "buyer": "SVERIGES LANTBRUKSUNIVERSITET",
+      "countries": [
+        "SWE"
+      ],
+      "published": "2025-04-09",
+      "deadline": "2025-05-09",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 30000000.0,
+      "currency": "SEK",
+      "value_eur": 2667497,
+      "cpv": [
+        "35512400",
+        "38290000",
+        "71351924"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/229472-2025"
+    },
+    {
+      "id": "TED-230501-2025",
+      "procedure_id": "0d15821e-3b44-4baa-bda0-96c3beadca91",
       "title": "6002696839-PF188",
+      "description": "Kühlungskondensatoren",
       "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
       "countries": [
         "DEU"
@@ -2185,13 +3147,92 @@
       "winners": [
         "Global Logistics Support GmbH"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/230501-2025"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/230501-2025"
     },
     {
-      "id": "192074-2025",
+      "id": "TED-226080-2025",
+      "procedure_id": "22095ced-513c-4e7d-8a89-6c607d6752fb",
+      "title": "JEMAN. - Acuerdo Marco MIXTO DE SUMINISTROS para el Mantenimiento y actualización de las capacidades del Vehículo (ROV) de la marca SAAB SEAYE modelo Leopard a lo largo de su ciclo de vida. 2018AR025S",
+      "description": "JEMAN. - Acuerdo Marco MIXTO DE SUMINISTROS para el Mantenimiento y actualización de las capacidades del Vehículo (ROV) de la marca SAAB SEAYE modelo Leopard a lo largo de su ciclo de vida. 2018AR025S",
+      "buyer": "Intendente de Cartagena",
+      "countries": [
+        "ESP"
+      ],
+      "published": "2025-04-08",
+      "deadline": "2025-05-07",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 800000.0,
+      "currency": "EUR",
+      "value_eur": 800000,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/226080-2025"
+    },
+    {
+      "id": "TED-216775-2025",
+      "procedure_id": "9f3a26d6-4ed6-4368-ada1-24eeaf1f5df2",
+      "title": "Aquisição de um Módulo de Veículo Subaquático Operado Remotamente (ROV) - PRR",
+      "description": "Aquisição de um Módulo de Veículo Subaquático Operado Remotamente (ROV) para o Navio de Investigação da Região Autónoma dos Açores",
+      "buyer": "Direção Regional das Pescas",
+      "countries": [
+        "PRT"
+      ],
+      "published": "2025-04-03",
+      "deadline": "2025-05-02",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 4500000.0,
+      "currency": "EUR",
+      "value_eur": 4500000,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/216775-2025"
+    },
+    {
+      "id": "TED-201971-2025",
+      "procedure_id": "8868fb32-1ab7-445d-8fbf-ac88028e05b5",
+      "title": "ROVs with additional services to the SON network",
+      "description": "The SON network will sign a framework agreement with one (1) supplier regarding purchase of remotely operated underwater vehicles, named ROV in the substrate.    The ROVs shall be designed to mainly operate in open sea areas to support the SON networks daily work. The ROVs system will, in the operational enviroment, be used for bottom survey, inspection, manipulation and salvage of objects under water.",
+      "buyer": "SVERIGES LANTBRUKSUNIVERSITET",
+      "countries": [
+        "SWE"
+      ],
+      "published": "2025-03-28",
+      "deadline": "2025-05-03",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 30000000.0,
+      "currency": "SEK",
+      "value_eur": 2667497,
+      "cpv": [
+        "35512400",
+        "38290000",
+        "71351924"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/201971-2025"
+    },
+    {
+      "id": "TED-192074-2025",
+      "procedure_id": "1d876db8-1a13-401c-a3e9-ee18c79bdbd1",
       "title": "Provision of underwater services",
+      "description": "The objective of this call for tender is to contract underwater survey services through multipurpose Inspection/intervention Class Remotely Operated Vehicles (IC-ROV), Observation-Class Remotely Operated Vehicles (OC-ROVs), sonar systems. It also includes the provision of core and value-added services. EMSA can offer these services, on demand, to the Authorities of the EU Member States, Norway, or Iceland and European institutions and bodies, to support evidence collection in safety investigation, monitoring underwater infrastructures and for other activities within the Agency's remit, in particular those related to the Coast Guard community. The call also includes the organisation of drills and proofs of concept upon EMSA request and development / delivery of familiarisation sessions on underwater surveys",
       "buyer": "European Maritime Safety Agency, EMSA - European Maritime Safety Agency",
       "countries": [
         "PRT"
@@ -2209,15 +3250,17 @@
         "71351923",
         "71351924"
       ],
-      "sector": "civil",
+      "sector": "security",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/192074-2025"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/192074-2025"
     },
     {
-      "id": "171263-2025",
+      "id": "TED-171263-2025",
+      "procedure_id": "2dc86e93-7676-4892-b09a-46fbe55a0784",
       "title": "ANSK-24-0498 AUV",
+      "description": "The University of Bergen (UiB) shall procure an autonomous underwater vessel (AUV) with the capacity to operate at sea level down to 6,000 metres. The need is an AUV with advanced sensors, including high-resolution sonars and cameras, as well as high operational security and precision. The procurement is financed by the Ministry of Energy through the Norwegian Shelf Directorate. The vessel shall be operated by UiB at the Institute of Geosciences and will be a part of the national research infrastructure. Justification for exceptions UiB has been researching deep sea problems for many years and has a separate centre for deep sea research. Good infrastructure here is crucial and there is a need for cooperation across and national. In 2008, FFI invited both HI and UiB to a partnership for the use of a HUGIN AUV, called Hugin HUS. The Centre for Geobiology took the initiative at UiB to prepare G.O. Sars for AUV operations. The Centre for Geobiology and the Centre for Deep Sea Research have used Hugin HUS for a ten year period with very good results. Due to age and wear and tear, Hugin HUS has been inaccessible for deep sea operations since 2019, and FFI has today been replaced with a new HUGIN 3000. This vessel is, however, dedicated to FFI's own use and is less accessible for academia. The contracting authority therefore needs to procure a separate AUV. The need is an in-depth AUV with advanced sensors, including high-resolution sonars and cameras, as well as high operational se",
       "buyer": "UNIVERSITETET I BERGEN",
       "countries": [
         "NOR"
@@ -2225,7 +3268,7 @@
       "published": "2025-03-17",
       "deadline": null,
       "kind_code": "veat",
-      "kind": "Attribution directe (VEAT)",
+      "kind": "Attribution directe",
       "value": null,
       "currency": null,
       "value_eur": null,
@@ -2235,13 +3278,48 @@
       ],
       "sector": "civil",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/171263-2025"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/171263-2025"
     },
     {
-      "id": "141655-2025",
+      "id": "TED-150523-2025",
+      "procedure_id": "12a33b90-78d4-4105-8800-2014648a5c9d",
+      "title": "DNS pre bezpilotné lietadlá, príslušenstvo, náhradné diely a pozáručný servis",
+      "description": "Predmetom zákazky je dodávka je dodávka bezpilotných lietadiel, príslušenstva, náhradných dielov, akumulátorov a pozáručného servisu, ktoré sú bežne dostupné na trhu. Najmä v rozsahu skupín 347, 349, 322, 314 a 502, ako aj poskytnutia súvisiacich služieb akými sú dodanie tovaru na určené miesto, vrátane jeho vyloženia. Verejný obstarávateľ podľa potreby použije aj iný konkrétny CPV kód z vyššie uvedených skupín alebo inej skupiny podľa CPV na zaradenie tovarov a služieb. Podrobnosti sú uvedené v prílohe č. 1 – Opis predmetu zákazky, predmetných súťažných podkladov.",
+      "buyer": "Ministerstvo vnútra Slovenskej republiky",
+      "countries": [
+        "SVK"
+      ],
+      "published": "2025-03-07",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "31400000",
+        "32260000",
+        "34711200",
+        "34913000",
+        "35512400",
+        "38820000",
+        "50210000"
+      ],
+      "sector": "civil",
+      "winners": [
+        "BMSEC s. r. o."
+      ],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/150523-2025"
+    },
+    {
+      "id": "TED-141655-2025",
+      "procedure_id": "746a4724-a039-42dc-84f0-212daa7e1caf",
       "title": "Lieferung eines Remotely Operated Vehicle (ROV) samt Ersatzteilen",
+      "description": "Um Unterwasser Monitoringaufgaben auszuführen wird ein Remotely Operated Vehicle benötigt. Vorrangige Tätigkeiten sind die Aufnahme hochauflösender Videoaufnahmen und Probenahmen mittels Manipulator (Greifarm). Das System soll außerdem als Geräteträger dienen um beispielsweise eine CTD mitzuführen. Der ROV ist so zu konzipieren, dass die Handhabung der Steuerung durch Mitarbeiter*innen des BfN eigenständig ermöglicht werden kann. Das Personal des BfN ist in der Handhabung des ROV deutschsprachig zu schulen und einzuweisen. Hierzu gehören alle Fertigkeiten, welche zum Betrieb, zur Bedienung, zur Wartung, zur Einstellung und Kalibrierung der zum Betrieb des ROV notwen-digen Komponenten notwendig sind. Sollte ein Führerschein zur Bedienung des ROV benötigt werden, so soll der Erwerb dessen mit in das Angebot einfließen. Handbücher und Kurzanleitungen dieser Prozesse sind ebenso wie Leistungsnachweise vorzulegen. Zusammen mit dem Angebot ist ferner eine Konzeption zum Aufbau, zur Nutzung und Wartung des Gerätes entsprechend der Maßgaben der Leistungsbeschreibung einzureichen.",
       "buyer": "Bundesamt für Naturschutz",
       "countries": [
         "DEU"
@@ -2262,13 +3340,65 @@
       ],
       "sector": "civil",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/141655-2025"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/141655-2025"
     },
     {
-      "id": "98401-2025",
+      "id": "TED-135097-2025",
+      "procedure_id": "8cb7699b-205e-4a0b-901a-b8b89aec5fde",
+      "title": "Aquisição de ROV, com capacidade para mergulhar até aos 1000m de profundidade e incluindo:",
+      "description": "Aquisição de ROV, com capacidade para mergulhar até aos 1000m de profundidade e incluindo:",
+      "buyer": "Instituto Português do Mar e da Amosfera, I.P.",
+      "countries": [
+        "PRT"
+      ],
+      "published": "2025-02-28",
+      "deadline": "2025-03-28",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 311949.0,
+      "currency": "EUR",
+      "value_eur": 311949,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/135097-2025"
+    },
+    {
+      "id": "TED-111114-2025",
+      "procedure_id": "c2758514-aaf2-4095-b621-b6cfe4c8cac5",
+      "title": "3 Stück Autonome Unterwasserfahrzeuge",
+      "description": "Drei Autonome Unterwasser Fahrzeuge (AUV) vollständig ausgerüstet und integriert mit einer optischen und akustischen Sensorausstattung für Unterwasser Untersuchungen im Kontext zum Schutz kritischer maritimer Infrastrukturen. Weitergehende Informationen sind der beigefügten Leistungsbeschreibung (Vertragsunterlagen) zu entnehmen.",
+      "buyer": "Deutsches Zentrum für Luft- und Raumfahrt e.V. (DLR)",
+      "countries": [
+        "DEU"
+      ],
+      "published": "2025-02-19",
+      "deadline": "2025-03-20",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "civil",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/111114-2025"
+    },
+    {
+      "id": "TED-98401-2025",
+      "procedure_id": "3d0a46ea-bffd-4111-a9f7-00daa5e9e48f",
       "title": "Autonomous underwater vehicle Mine Counter Measure portable",
+      "description": "AUV-system skall ersätta befintligt system som används idag inom FM för MCM (Mine Counter Measure) sökning. Systemet ska vara handhållet och kunna användas från RIB (Rigid Inflatable Boat) eller arbetsbåt utan behov för speciella lyftsystem samt skall vara lätta att använda och snabba att ställa om inför nya uppdrag. Systemet skall omfatta hanterings- och kringutrustning samt ge möjlighet till framtida integration och ersätta äldre befintliga undervattensfarkostssystem då de befintliga nått sin tekniska livslängd. Ramavtalet ska gälla på 3 år som grund med 2 optioner om förlängningar på 2 år.",
       "buyer": "FMV",
       "countries": [
         "SWE"
@@ -2279,7 +3409,7 @@
       "kind": "Marché attribué",
       "value": 190000000.0,
       "currency": "SEK",
-      "value_eur": 16720000,
+      "value_eur": 16894145,
       "cpv": [
         "35512400"
       ],
@@ -2287,13 +3417,15 @@
       "winners": [
         "Teledyne Gavia"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/98401-2025"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/98401-2025"
     },
     {
-      "id": "88804-2025",
+      "id": "TED-88804-2025",
+      "procedure_id": "e5338fd1-8060-493b-b8f8-87411f341587",
       "title": "UCY-2024-067-ΕΜΑ - Προμήθεια Εξοπλισμού Υποβρυχίων Τηλεπισκοπήσεων",
+      "description": "Προμήθεια Εξοπλισμού Υποβρυχίων Τηλεπισκοπήσεων",
       "buyer": "Πανεπιστήμιο Κύπρου",
       "countries": [
         "CYP"
@@ -2318,13 +3450,15 @@
       "winners": [
         "Haldera Trading LTD"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/88804-2025"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/88804-2025"
     },
     {
-      "id": "79313-2025",
+      "id": "TED-79313-2025",
+      "procedure_id": "cea4a345-1430-4de8-b2fe-6918914c99dd",
       "title": "Aquisição de Serviços de Manutenção Evolutiva de 1 LAUV",
+      "description": "Aquisição de Serviços de Manutenção Evolutiva de 1 LAUV",
       "buyer": "Ministério da Defesa Nacional - Marinha",
       "countries": [
         "PRT"
@@ -2343,13 +3477,15 @@
       "winners": [
         "OCEANSCAN - MARINE SYSTEMS & TECNOLOGY, LDA"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/79313-2025"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/79313-2025"
     },
     {
-      "id": "77639-2025",
+      "id": "TED-77639-2025",
+      "procedure_id": "7a490033-e1e9-4c2b-9864-72c06db41cff",
       "title": "Manutenção Evolutiva de 1 (um) Autonomous Underwater Vehicle – Gavia 19",
+      "description": "Manutenção Evolutiva de 1 (um) Autonomous Underwater Vehicle – Gavia 19",
       "buyer": "Ministério da Defesa Nacional - Marinha",
       "countries": [
         "PRT"
@@ -2368,13 +3504,76 @@
       "winners": [
         "INNOVA oceanografia litoral SL"
       ],
-      "matched_by": "texte : \"autonomous underwater vehicle\"",
+      "matched_by": "texte : « autonomous underwater vehicle »",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/77639-2025"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/77639-2025"
     },
     {
-      "id": "12582-2025",
+      "id": "TED-51015-2025",
+      "procedure_id": "12a33b90-78d4-4105-8800-2014648a5c9d",
+      "title": "DNS pre bezpilotné lietadlá, príslušenstvo, náhradné diely a pozáručný servis",
+      "description": "Predmetom zákazky je dodávka je dodávka bezpilotných lietadiel, príslušenstva, náhradných dielov, akumulátorov a pozáručného servisu, ktoré sú bežne dostupné na trhu. Najmä v rozsahu skupín 347, 349, 322, 314 a 502, ako aj poskytnutia súvisiacich služieb akými sú dodanie tovaru na určené miesto, vrátane jeho vyloženia. Verejný obstarávateľ podľa potreby použije aj iný konkrétny CPV kód z vyššie uvedených skupín alebo inej skupiny podľa CPV na zaradenie tovarov a služieb. Podrobnosti sú uvedené v prílohe č. 1 – Opis predmetu zákazky, predmetných súťažných podkladov.",
+      "buyer": "Ministerstvo vnútra Slovenskej republiky",
+      "countries": [
+        "SVK"
+      ],
+      "published": "2025-01-24",
+      "deadline": null,
+      "kind_code": "can-standard",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "31400000",
+        "32260000",
+        "34711200",
+        "34913000",
+        "35512400",
+        "38820000",
+        "50210000"
+      ],
+      "sector": "civil",
+      "winners": [
+        "Teamsales s.r.o."
+      ],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/51015-2025"
+    },
+    {
+      "id": "TED-21150-2025",
+      "procedure_id": "ab4d7a03-941a-4ee8-8958-da6426a4e911",
+      "title": "Weiterentwicklung eines multimodalen unbemannten Fahrzeugverbunds",
+      "description": "Die Helmut-Schmidt-Universität/Universität der Bundeswehr Hamburg (HSU) ist eine von zwei Universitäten der Bundeswehr. Sie qualifiziert ihre Studentinnen und Studenten durch akademische Bildung für militärische und zivile Führungspositionen. Ihre formelle Gründung im Jahr 1972 als \"Hochschule der Bundeswehr Hamburg\" geht auf die Initiative des damaligen Verteidigungsministers Helmut Schmidt zurück, dessen Namen sie 2003 erhielt. Mittlerweile ist die Universität mit rund 2.500 Studentinnen und Studenten und mehr als 900 Mitarbeiterinnen und Mitarbeitern die größte Dienststelle der Bundeswehr in der Hansestadt Hamburg. Die HSU hat am 11.08.2020 ein neues \"Zentrum für Digitalisierungs- und Technologieforschung der Bundeswehr\" (dtec.bw) gegründet. dtec.bw ist Bestandteil des Konjunkturprogrammes der Bundesregierung zur Überwindung der COVID-19 Krise und wird über das Bundesministerium der Verteidigung (BMVg) mit Forschungsmitteln aus dem Konjunkturprogramm ausgestattet. dtec.bw wird von der Europäischen Union - NextGenerationEU finanziert. Das Projekt RIVA wird durch dtec.bw finanziert. Für das Projekt RIVA beabsichtigt die HSU, einen vorhandenen Fahrzeugverbund weiterzuentwickeln. Die HSU beabsichtigt mit dem Projekt RIVA technologische und juristische Grundlagen zu entwickeln, um multimodale Fahrzeugverbünde wirtschaftlich nutzen zu können. Hierzu erforscht und erprobt die HSU Ansätze zur Koordination von Fahrzeugverbünden. Ein solcher Verbund muss aus sicheren, autonomen und ",
+      "buyer": "Helmut-Schmidt-Universität/Universität der Bundeswehr Hamburg (HSU)",
+      "countries": [
+        "DEU"
+      ],
+      "published": "2025-01-13",
+      "deadline": null,
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [
+        "34711200",
+        "35512400",
+        "38820000",
+        "48132000"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/21150-2025"
+    },
+    {
+      "id": "TED-12582-2025",
+      "procedure_id": "a7c6a707-1c1a-4d1d-9c1b-854549a493d8",
       "title": "Obtención de un Vehículo Autónomo Submarino (AUV) para el BAM IS",
+      "description": "Procedimiento Abierto según lo estipulado en el PCAP",
       "buyer": "Subdirección General de Adquisiciones de Armamento y Material DGAM",
       "countries": [
         "ESP"
@@ -2391,20 +3590,40 @@
       ],
       "sector": "defence",
       "winners": [],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/12582-2025",
-      "history": [
-        {
-          "date": "2024-12-31",
-          "kind": "Appel d'offres",
-          "url": "https://ted.europa.eu/en/notice/-/detail/800362-2024"
-        }
-      ]
+      "url": "https://ted.europa.eu/fr/notice/-/detail/12582-2025"
     },
     {
-      "id": "791140-2024",
+      "id": "TED-800362-2024",
+      "procedure_id": "a7c6a707-1c1a-4d1d-9c1b-854549a493d8",
+      "title": "Obtención de un Vehículo Autónomo Submarino (AUV) para el BAM IS",
+      "description": "Procedimiento Abierto según lo estipulado en el PCAP",
+      "buyer": "Subdirección General de Adquisiciones de Armamento y Material DGAM",
+      "countries": [
+        "ESP"
+      ],
+      "published": "2024-12-31",
+      "deadline": "2025-01-24",
+      "kind_code": "cn-standard",
+      "kind": "Appel d'offres",
+      "value": 6340000.0,
+      "currency": "EUR",
+      "value_eur": 6340000,
+      "cpv": [
+        "35512400"
+      ],
+      "sector": "defence",
+      "winners": [],
+      "matched_by": "CPV 35512400",
+      "source": "TED (UE)",
+      "url": "https://ted.europa.eu/fr/notice/-/detail/800362-2024"
+    },
+    {
+      "id": "TED-791140-2024",
+      "procedure_id": "834e4fd3-6833-4da0-8d16-0f2bfdaa4ee7",
       "title": "Modulare, ferngesteuerte Unterwasser-Multisensorenplattform",
+      "description": "Der Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V. plant für sein Fraunhofer-Institut für Graphische Datenverarbeitung (Fraunhofer IGD) die Anschaffung einer modularen, ferngesteuerten Unterwasser-Multisensorenplattform.",
       "buyer": "Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V.",
       "countries": [
         "DEU"
@@ -2426,9 +3645,9 @@
       "winners": [
         "Framework Robotics GmbH"
       ],
-      "matched_by": "CPV 35512400 (drones sous-marins)",
+      "matched_by": "CPV 35512400",
       "source": "TED (UE)",
-      "url": "https://ted.europa.eu/en/notice/-/detail/791140-2024"
+      "url": "https://ted.europa.eu/fr/notice/-/detail/791140-2024"
     }
   ]
 }
