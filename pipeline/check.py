@@ -23,8 +23,8 @@ def check(data: dict) -> list[str]:
     errors: list[str] = []
     navies = data["navies"]
     ranked = [n for n in navies if n.get("rank")]
-    if len(ranked) != 15:
-        errors.append(f"{len(ranked)} ranked navies, expected 15")
+    if len(ranked) != 14:
+        errors.append(f"{len(ranked)} ranked navies, expected 14")
     for n in navies:
         for key, value in n["scores"].items():
             if not 0 <= value <= 5:

@@ -1,6 +1,6 @@
 # Harpoon Radar
 
-Où vendre le Harpoon, le petit drone sous-marin consommable d'Arsenals, en premier ? Ce radar classe quinze marines européennes sur quatre critères et suit chaque semaine les marchés publics, les appels du Fonds européen de la défense et les budgets militaires.
+Où vendre le Harpoon, le petit drone sous-marin consommable d'Arsenals, après la France ? Ce radar suit quinze marines européennes et en classe quatorze sur quatre critères et suit chaque semaine les marchés publics, les appels du Fonds européen de la défense et les budgets militaires.
 
 **Site : https://charlesfornet.github.io/harpoon-radar/** (français et anglais)
 

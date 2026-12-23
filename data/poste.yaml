@@ -2,12 +2,11 @@
 # Dépôt public : aucun nom de personne. Les interlocuteurs sont décrits par leur rôle.
 
 intro: >
-  On m'a demandé de revenir avec un projet précis. Plutôt qu'un mail, voici l'outil que je
-  ferais tourner chez Arsenals dès la première semaine, et ce que j'ai retenu de mon premier
-  appel avec quelqu'un du secteur.
+  Ce radar est un outil de repérage. Le poste que je vise commence après : faire passer le Harpoon
+  de l'essai à la commande.
 
 calls:
-  - who: "Directeur commercial d'une start-up de défense (secteur naval et OTAN)"
+  - who: "Directeur commercial d'une start-up de défense (périmètre OTAN)"
     learned:
       - "Le produit ne suffit pas : il faut connaître les vecteurs contractuels (accords-cadres, achats groupés, financements européens) par lesquels l'argent arrive réellement."
       - "Un programme n'existe que lorsque ses autorisations d'engagement sont votées : suivre les budgets, pas seulement les annonces."
@@ -17,46 +16,38 @@ calls:
     shaped: "La section « Par où passe l'argent » et le critère d'accessibilité de la notation."
 
 role:
-  title: "Business developer, marines européennes"
+  title: "Associate déploiement"
   summary: >
-    Transformer l'intérêt pour le Harpoon en premières commandes, en commençant par les marines
-    où le besoin, le budget et la porte d'entrée sont réunis.
+    Entre un essai et une commande, il faut préparer la campagne, écouter l'opérateur, rapporter ses
+    retours aux ingénieurs, puis en faire un dossier d'achat. C'est ce travail que je veux prendre.
   missions:
-    - "Tenir le radar à jour et en tirer chaque lundi les trois actions de la semaine."
-    - "Construire un plan de compte pour chacune des cinq marines prioritaires : décideurs, programmes, calendrier budgétaire, vecteur d'achat."
-    - "Répondre aux appels d'offres et aux dialogues marché publiés, et monter les dossiers d'expérimentation (REPMUS, TFX-Baltic, projets AID, Marine nationale)."
-    - "Préparer et suivre les rendez-vous des fondateurs : notes, relances, comptes rendus."
-    - "Repérer les consortiums du Fonds européen de la défense et de l'EDIP où le Harpoon a sa place."
+    - "Préparer les essais : scénario, matériel, autorisations, contacts dans l'unité."
+    - "Rapporter le terrain : être avec les opérateurs, noter ce qui les gêne, trier avec les ingénieurs."
+    - "Préparer l'achat : trouver qui décide, sur quel budget et par quel contrat."
 
 plan:
   - phase: "Jours 1 à 30"
-    title: "Apprendre et cartographier"
+    title: "Comprendre le produit"
     items:
-      - "Apprendre le produit avec l'équipe technique : ce que le Harpoon fait, ne fait pas, et à quel coût."
-      - "Valider ou corriger la notation du radar avec les fondateurs."
-      - "Rédiger les cinq plans de compte prioritaires."
-    output: "Un pipeline partagé, chaque compte avec un prochain pas daté."
+      - "Apprendre le Harpoon avec l'équipe technique : ce qu'il fait, ce qu'il ne fait pas, à quel coût."
+    output: "Je présente le Harpoon seul, à quelqu'un qui ne le connaît pas."
   - phase: "Jours 31 à 60"
-    title: "Ouvrir les portes"
+    title: "Prendre en main un essai"
     items:
-      - "Obtenir au moins un rendez-vous qualifié par marine prioritaire."
-      - "Déposer une candidature à une campagne d'expérimentation."
-      - "Identifier un partenaire industriel par pays cible."
-    output: "Des rendez-vous tenus et une expérimentation en préparation."
+      - "Préparer une campagne avec un ingénieur, puis rendre compte sous 48 heures."
+    output: "Un essai préparé et débriefé de bout en bout."
   - phase: "Jours 61 à 90"
-    title: "Convertir"
+    title: "En faire une commande"
     items:
-      - "Transformer une expérimentation ou un dialogue marché en proposition chiffrée."
-      - "Préparer le référencement sur un accord-cadre (NSPA ou national)."
-      - "Faire le point avec les fondateurs : ce qui marche, ce qu'on arrête."
-    output: "Une première proposition commerciale remise."
+      - "Identifier le décideur, le budget et le contrat du client qui a participé à l'essai."
+    output: "Une proposition d'achat chiffrée, prête à partir."
 
 me:
-  - title: "Je connais l'utilisateur"
-    text: "Saint-Cyr, arme du Génie, sous-lieutenant de réserve au 1er RHP. Je sais ce qu'un chef de section attend d'un matériel, et comment parler aux militaires."
+  - title: "J'ai l'habitude des militaires"
+    text: "Sous-lieutenant de réserve au 1er RHP, passé par le Génie, doublure d'un chef de section de 30 personnes. Je sais parler aux militaires. Le naval, je l'apprends."
   - title: "J'ai déjà vendu en partant de zéro"
     text: "Chez SetMeUp (Station F), bras droit du CEO : prospection à froid et tunnel de vente complet, jusqu'à la signature de partenariats."
   - title: "Je sais lire un financement"
     text: "M2 Corporate Finance à l'EDHEC et stage chez WE DO GOOD : modélisation de financements présentés en comité d'investissement. Utile pour SAFE, le FEDef et les dossiers des acheteurs."
   - title: "Je construis mes outils"
-    text: "Ce radar en est la preuve : une collecte automatique, une notation transparente, mis à jour chaque semaine sans intervention."
+    text: "Ce radar, construit en pilotant des agents IA : une collecte automatique, une notation transparente, mis à jour chaque semaine sans intervention."

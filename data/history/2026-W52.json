@@ -1,6 +1,6 @@
 {
   "week": "2026-W52",
-  "generated_at": "2026-12-22T01:00:41+00:00",
+  "generated_at": "2026-12-23T21:47:47+00:00",
   "ranking": [
     {
       "code": "NLD",
@@ -28,53 +28,48 @@
       "total": 80.3
     },
     {
-      "code": "FRA",
-      "rank": 6,
-      "total": 74.4
-    },
-    {
       "code": "FIN",
-      "rank": 7,
+      "rank": 6,
       "total": 74.2
     },
     {
       "code": "BEL",
-      "rank": 8,
+      "rank": 7,
       "total": 71.0
     },
     {
       "code": "NOR",
-      "rank": 9,
+      "rank": 8,
       "total": 70.9
     },
     {
       "code": "DEU",
-      "rank": 10,
+      "rank": 9,
       "total": 69.7
     },
     {
       "code": "PRT",
-      "rank": 11,
+      "rank": 10,
       "total": 68.0
     },
     {
       "code": "GRC",
-      "rank": 12,
+      "rank": 11,
       "total": 67.4
     },
     {
       "code": "ROU",
-      "rank": 13,
+      "rank": 12,
       "total": 65.0
     },
     {
       "code": "ITA",
-      "rank": 14,
+      "rank": 13,
       "total": 56.9
     },
     {
       "code": "ESP",
-      "rank": 15,
+      "rank": 14,
       "total": 56.0
     }
   ],

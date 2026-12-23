@@ -73,7 +73,7 @@ nav a:hover { background: rgba(240, 235, 222, 0.1); }
 /* Hero */
 .hero { padding: 44px 0 40px; border-bottom: 1px solid var(--line); }
 h1 {
-  font-size: clamp(2.6rem, 6.6vw, 5.8rem); line-height: 0.9; font-weight: 600; text-transform: uppercase;
+  font-size: clamp(2.6rem, 6.6vw, 5.8rem); line-height: 1.08; font-weight: 600; text-transform: uppercase;
   letter-spacing: -0.035em; margin: 0 0 28px; text-align: center;
 }
 h1 span { display: block; }

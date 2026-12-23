@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T01:00:41+00:00",
+  "generated_at": "2026-12-23T21:47:47+00:00",
   "week": "2026-W52",
   "previous_week": null,
   "weights": {
@@ -131,7 +131,7 @@
       "naval_focus_why": "Les détroits et la mer Baltique font de la marine un poste prioritaire des plans d'accélération.",
       "headline": "Achète beaucoup, souvent, et publie tout sur TED.",
       "why": "Le Danemark contrôle les détroits qui ferment la Baltique. Son agence d'acquisition a publié en 2026 une série d'avis sur des drones sous-marins (AUV, ROV portables, dialogue marché sur des capteurs). Sa dépense militaire a progressé d'environ 164 % en cinq ans selon le SIPRI. Les marchés sont ouverts et les procédures lisibles.\n",
-      "angle": "Répondre aux dialogues marché et aux appels d'offres publiés, avec une offre clé en main.",
+      "angle": "Demander où en est le dialogue de marché sur les drones maritimes, ouvert en mars 2026. Les cibles sonar Gavia sont réservées à leur fournisseur, qui en détient les droits.",
       "sources": [
         {
           "label": "Voir les avis danois dans le fil d'opportunités",
@@ -177,7 +177,7 @@
       "sensitivity": {
         "top5_share": 1.0,
         "best": 1,
-        "worst": 6,
+        "worst": 5,
         "robust": true,
         "scenarios": 231
       },
@@ -393,7 +393,7 @@
       "total": 80.6,
       "rank": 4,
       "sensitivity": {
-        "top5_share": 0.94,
+        "top5_share": 0.99,
         "best": 2,
         "worst": 6,
         "robust": true,
@@ -463,9 +463,9 @@
       "total": 80.3,
       "rank": 5,
       "sensitivity": {
-        "top5_share": 0.73,
+        "top5_share": 0.78,
         "best": 3,
-        "worst": 7,
+        "worst": 6,
         "robust": false,
         "scenarios": 231
       },
@@ -483,10 +483,16 @@
       "accessibility": 4,
       "naval_focus": 1.1,
       "naval_focus_why": "Marine océanique complète (dissuasion, porte-avions) et programme anti-mines SLAM-F en cours.",
-      "headline": "Marché domestique, le plus structuré d'Europe sur la guerre des fonds marins.",
+      "ranked": false,
+      "unranked_reason": "Hors classement : la France n'est pas une cible à trouver, c'est le point de départ. Arsenals y teste déjà le Harpoon avec les armées.",
+      "headline": "Le point de départ : le Harpoon y est déjà testé avec les armées françaises.",
       "why": "La DGA a commandé le 21 juillet 2026 douze drones de surface et sous-marins supplémentaires pour le programme de lutte anti-mines SLAM-F, en plus de huit drones sous-marins nouvelle génération confiés à Thales et Exail. La France s'appuie sur une coopération avec le Royaume-Uni pour les drones et avec la Belgique et les Pays-Bas pour les navires porteurs. Revers de la médaille : les grands programmes sont tenus par Exail, Thales et Naval Group, donc l'entrée passe par l'expérimentation, la sous-traitance ou les appels à projets de l'AID.\n",
       "angle": "Prouver la capacité en France (expérimentations Marine, AID) pour en faire la référence à l'export.",
       "sources": [
+        {
+          "label": "Naval News : essais du Harpoon avec les armées françaises",
+          "url": "https://www.navalnews.com/?p=94141"
+        },
         {
           "label": "DGA : 12 drones SLAM-F supplémentaires (21 juillet 2026)",
           "url": "https://www.defense.gouv.fr/dga/actualites/programme-slam-f-dga-commande-douze-drones-supplementaires"
@@ -531,14 +537,8 @@
         "relevant_notices_12m": 0
       },
       "total": 74.4,
-      "rank": 6,
-      "sensitivity": {
-        "top5_share": 0.1,
-        "best": 2,
-        "worst": 12,
-        "robust": false,
-        "scenarios": 231
-      },
+      "rank": null,
+      "sensitivity": null,
       "rank_change": null
     },
     {
@@ -601,11 +601,11 @@
         "relevant_notices_12m": 0
       },
       "total": 74.2,
-      "rank": 7,
+      "rank": 6,
       "sensitivity": {
         "top5_share": 0.03,
         "best": 4,
-        "worst": 11,
+        "worst": 10,
         "robust": false,
         "scenarios": 231
       },
@@ -671,11 +671,11 @@
         "relevant_notices_12m": 0
       },
       "total": 71.0,
-      "rank": 8,
+      "rank": 7,
       "sensitivity": {
         "top5_share": 0.0,
-        "best": 7,
-        "worst": 10,
+        "best": 6,
+        "worst": 9,
         "robust": false,
         "scenarios": 231
       },
@@ -741,11 +741,11 @@
         "relevant_notices_12m": 0
       },
       "total": 70.9,
-      "rank": 9,
+      "rank": 8,
       "sensitivity": {
         "top5_share": 0.23,
         "best": 4,
-        "worst": 13,
+        "worst": 12,
         "robust": false,
         "scenarios": 231
       },
@@ -811,11 +811,11 @@
         "relevant_notices_12m": 0
       },
       "total": 69.7,
-      "rank": 10,
+      "rank": 9,
       "sensitivity": {
         "top5_share": 0.0,
         "best": 8,
-        "worst": 12,
+        "worst": 11,
         "robust": false,
         "scenarios": 231
       },
@@ -881,11 +881,11 @@
         "relevant_notices_12m": 0
       },
       "total": 68.0,
-      "rank": 11,
+      "rank": 10,
       "sensitivity": {
         "top5_share": 0.0,
-        "best": 7,
-        "worst": 14,
+        "best": 6,
+        "worst": 13,
         "robust": false,
         "scenarios": 231
       },
@@ -951,11 +951,11 @@
         "relevant_notices_12m": 0
       },
       "total": 67.4,
-      "rank": 12,
+      "rank": 11,
       "sensitivity": {
         "top5_share": 0.0,
-        "best": 8,
-        "worst": 14,
+        "best": 7,
+        "worst": 13,
         "robust": false,
         "scenarios": 231
       },
@@ -1025,11 +1025,11 @@
         "relevant_notices_12m": 0
       },
       "total": 65.0,
-      "rank": 13,
+      "rank": 12,
       "sensitivity": {
         "top5_share": 0.0,
         "best": 7,
-        "worst": 15,
+        "worst": 14,
         "robust": false,
         "scenarios": 231
       },
@@ -1095,11 +1095,11 @@
         "relevant_notices_12m": 0
       },
       "total": 56.9,
-      "rank": 14,
+      "rank": 13,
       "sensitivity": {
         "top5_share": 0.0,
-        "best": 12,
-        "worst": 15,
+        "best": 11,
+        "worst": 14,
         "robust": false,
         "scenarios": 231
       },
@@ -1169,11 +1169,11 @@
         "relevant_notices_12m": 0
       },
       "total": 56.0,
-      "rank": 15,
+      "rank": 14,
       "sensitivity": {
         "top5_share": 0.0,
-        "best": 11,
-        "worst": 15,
+        "best": 10,
+        "worst": 14,
         "robust": false,
         "scenarios": 231
       },
@@ -1830,10 +1830,10 @@
     }
   ],
   "poste": {
-    "intro": "On m'a demandé de revenir avec un projet précis. Plutôt qu'un mail, voici l'outil que je ferais tourner chez Arsenals dès la première semaine, et ce que j'ai retenu de mon premier appel avec quelqu'un du secteur.\n",
+    "intro": "Ce radar est un outil de repérage. Le poste que je vise commence après : faire passer le Harpoon de l'essai à la commande.\n",
     "calls": [
       {
-        "who": "Directeur commercial d'une start-up de défense (secteur naval et OTAN)",
+        "who": "Directeur commercial d'une start-up de défense (périmètre OTAN)",
         "learned": [
           "Le produit ne suffit pas : il faut connaître les vecteurs contractuels (accords-cadres, achats groupés, financements européens) par lesquels l'argent arrive réellement.",
           "Un programme n'existe que lorsque ses autorisations d'engagement sont votées : suivre les budgets, pas seulement les annonces.",
@@ -1845,52 +1845,44 @@
       }
     ],
     "role": {
-      "title": "Business developer, marines européennes",
-      "summary": "Transformer l'intérêt pour le Harpoon en premières commandes, en commençant par les marines où le besoin, le budget et la porte d'entrée sont réunis.\n",
+      "title": "Associate déploiement",
+      "summary": "Entre un essai et une commande, il faut préparer la campagne, écouter l'opérateur, rapporter ses retours aux ingénieurs, puis en faire un dossier d'achat. C'est ce travail que je veux prendre.\n",
       "missions": [
-        "Tenir le radar à jour et en tirer chaque lundi les trois actions de la semaine.",
-        "Construire un plan de compte pour chacune des cinq marines prioritaires : décideurs, programmes, calendrier budgétaire, vecteur d'achat.",
-        "Répondre aux appels d'offres et aux dialogues marché publiés, et monter les dossiers d'expérimentation (REPMUS, TFX-Baltic, projets AID, Marine nationale).",
-        "Préparer et suivre les rendez-vous des fondateurs : notes, relances, comptes rendus.",
-        "Repérer les consortiums du Fonds européen de la défense et de l'EDIP où le Harpoon a sa place."
+        "Préparer les essais : scénario, matériel, autorisations, contacts dans l'unité.",
+        "Rapporter le terrain : être avec les opérateurs, noter ce qui les gêne, trier avec les ingénieurs.",
+        "Préparer l'achat : trouver qui décide, sur quel budget et par quel contrat."
       ]
     },
     "plan": [
       {
         "phase": "Jours 1 à 30",
-        "title": "Apprendre et cartographier",
+        "title": "Comprendre le produit",
         "items": [
-          "Apprendre le produit avec l'équipe technique : ce que le Harpoon fait, ne fait pas, et à quel coût.",
-          "Valider ou corriger la notation du radar avec les fondateurs.",
-          "Rédiger les cinq plans de compte prioritaires."
+          "Apprendre le Harpoon avec l'équipe technique : ce qu'il fait, ce qu'il ne fait pas, à quel coût."
         ],
-        "output": "Un pipeline partagé, chaque compte avec un prochain pas daté."
+        "output": "Je présente le Harpoon seul, à quelqu'un qui ne le connaît pas."
       },
       {
         "phase": "Jours 31 à 60",
-        "title": "Ouvrir les portes",
+        "title": "Prendre en main un essai",
         "items": [
-          "Obtenir au moins un rendez-vous qualifié par marine prioritaire.",
-          "Déposer une candidature à une campagne d'expérimentation.",
-          "Identifier un partenaire industriel par pays cible."
+          "Préparer une campagne avec un ingénieur, puis rendre compte sous 48 heures."
         ],
-        "output": "Des rendez-vous tenus et une expérimentation en préparation."
+        "output": "Un essai préparé et débriefé de bout en bout."
       },
       {
         "phase": "Jours 61 à 90",
-        "title": "Convertir",
+        "title": "En faire une commande",
         "items": [
-          "Transformer une expérimentation ou un dialogue marché en proposition chiffrée.",
-          "Préparer le référencement sur un accord-cadre (NSPA ou national).",
-          "Faire le point avec les fondateurs : ce qui marche, ce qu'on arrête."
+          "Identifier le décideur, le budget et le contrat du client qui a participé à l'essai."
         ],
-        "output": "Une première proposition commerciale remise."
+        "output": "Une proposition d'achat chiffrée, prête à partir."
       }
     ],
     "me": [
       {
-        "title": "Je connais l'utilisateur",
-        "text": "Saint-Cyr, arme du Génie, sous-lieutenant de réserve au 1er RHP. Je sais ce qu'un chef de section attend d'un matériel, et comment parler aux militaires."
+        "title": "J'ai l'habitude des militaires",
+        "text": "Sous-lieutenant de réserve au 1er RHP, passé par le Génie, doublure d'un chef de section de 30 personnes. Je sais parler aux militaires. Le naval, je l'apprends."
       },
       {
         "title": "J'ai déjà vendu en partant de zéro",
@@ -1902,7 +1894,7 @@
       },
       {
         "title": "Je construis mes outils",
-        "text": "Ce radar en est la preuve : une collecte automatique, une notation transparente, mis à jour chaque semaine sans intervention."
+        "text": "Ce radar, construit en pilotant des agents IA : une collecte automatique, une notation transparente, mis à jour chaque semaine sans intervention."
       }
     ]
   },
@@ -1911,7 +1903,8 @@
       "FRA": {
         "name": "France",
         "zone": "Atlantic / Mediterranean",
-        "headline": "Home market, and Europe's most structured on seabed warfare.",
+        "unranked_reason": "Not ranked: France is not a target to find, it is the starting point. Arsenals is already testing the Harpoon there with the armed forces.",
+        "headline": "The starting point: the Harpoon is already being tested with the French armed forces.",
         "why": "On 21 July 2026 the DGA ordered twelve more surface and underwater drones for the SLAM-F mine countermeasures programme, on top of eight next-generation underwater drones from Thales and Exail. France works with the UK on the drones and with Belgium and the Netherlands on the motherships. The flip side: the big programmes belong to Exail, Thales and Naval Group, so the way in is through trials, subcontracting or calls for projects from the Defence Innovation Agency (AID).\n",
         "angle": "Prove the capability in France (Navy trials, AID) and use it as the export reference.",
         "naval_focus_why": "Full blue-water navy (deterrence, carrier) and the SLAM-F mine countermeasures programme under way."
@@ -2002,7 +1995,7 @@
         "zone": "Baltic straits",
         "headline": "Buys a lot, often, and publishes everything on TED.",
         "why": "Denmark controls the straits that close the Baltic. Its acquisition agency published a series of underwater drone notices in 2026 (AUV, man-portable ROVs, a market dialogue on sensors). Its military spending grew by about 164% in five years according to SIPRI. Tenders are open and procedures readable.\n",
-        "angle": "Answer the market dialogues and published tenders with a turnkey offer.",
+        "angle": "Ask where the maritime drone market dialogue opened in March 2026 stands. The Gavia sonar targets are reserved for their supplier, which holds the rights.",
         "naval_focus_why": "The straits and the Baltic make the Navy a priority of the acceleration plans."
       },
       "FIN": {
@@ -2284,10 +2277,10 @@
       }
     },
     "poste": {
-      "intro": "I was asked to come back with a precise project. Rather than an email, here is the tool I would run at Arsenals from the first week, and what I took from my first call with someone in the sector.\n",
+      "intro": "This radar is a scouting tool. The job I am after starts where it stops: taking the Harpoon from trial to order.\n",
       "calls": [
         {
-          "who": "Sales director of a defence start-up (naval sector and NATO)",
+          "who": "Sales director of a defence start-up (NATO scope)",
           "learned": [
             "The product is not enough: you need to know the contract vehicles (framework agreements, pooled purchases, European funding) through which the money actually arrives.",
             "A programme only exists once its commitment authorisations are voted: follow budgets, not just announcements.",
@@ -2299,52 +2292,44 @@
         }
       ],
       "role": {
-        "title": "Business developer, European navies",
-        "summary": "Turn interest in the Harpoon into first orders, starting with the navies where need, budget and a way in come together.\n",
+        "title": "Deployment associate",
+        "summary": "Between a trial and an order, someone has to prepare the campaign, listen to the operator, bring the feedback to the engineers and turn it into a purchase file. That is the work I want to take on.\n",
         "missions": [
-          "Keep the radar up to date and draw the three actions of the week from it every Monday.",
-          "Build an account plan for each of the five priority navies: decision makers, programmes, budget calendar, purchasing vehicle.",
-          "Answer published tenders and market dialogues, and put together trial applications (REPMUS, TFX-Baltic, AID projects, French Navy).",
-          "Prepare and follow up the founders' meetings: notes, follow-ups, reports.",
-          "Spot the European Defence Fund and EDIP consortia where the Harpoon belongs."
+          "Prepare trials: scenario, equipment, clearances, contacts in the unit.",
+          "Bring back the field: be with the operators, note what gets in their way, sort it with the engineers.",
+          "Prepare the purchase: find who decides, on which budget and through which contract."
         ]
       },
       "plan": [
         {
           "phase": "Days 1 to 30",
-          "title": "Learn and map",
+          "title": "Understand the product",
           "items": [
-            "Learn the product with the technical team: what the Harpoon does, does not do, and at what cost.",
-            "Validate or correct the radar's scoring with the founders.",
-            "Write the five priority account plans."
+            "Learn the Harpoon with the technical team: what it does, does not do, and at what cost."
           ],
-          "output": "A shared pipeline, each account with a dated next step."
+          "output": "I present the Harpoon alone, to someone who does not know it."
         },
         {
           "phase": "Days 31 to 60",
-          "title": "Open doors",
+          "title": "Take on a trial",
           "items": [
-            "Get at least one qualified meeting per priority navy.",
-            "Apply to an experimentation campaign.",
-            "Identify one industrial partner per target country."
+            "Prepare a campaign with an engineer, then report within 48 hours."
           ],
-          "output": "Meetings held and a trial in preparation."
+          "output": "One trial prepared and debriefed from end to end."
         },
         {
           "phase": "Days 61 to 90",
-          "title": "Convert",
+          "title": "Turn it into an order",
           "items": [
-            "Turn a trial or a market dialogue into a priced proposal.",
-            "Prepare the listing on a framework agreement (NSPA or national).",
-            "Review with the founders: what works, what we stop."
+            "Identify the decision maker, the budget and the contract of the customer who took part in the trial."
           ],
-          "output": "A first commercial proposal submitted."
+          "output": "A priced purchase proposal, ready to go."
         }
       ],
       "me": [
         {
-          "title": "I know the user",
-          "text": "Saint-Cyr, Engineers branch, reserve second lieutenant in the 1st Parachute Hussar Regiment. I know what a platoon leader expects from equipment, and how to talk to the military."
+          "title": "I am used to working with the military",
+          "text": "Reserve second lieutenant in the 1st Parachute Hussar Regiment, trained with the Engineers, understudy to the leader of a 30-strong platoon. I know how to talk to the military. Naval matters, I am learning."
         },
         {
           "title": "I have sold from scratch",
@@ -2356,7 +2341,7 @@
         },
         {
           "title": "I build my own tools",
-          "text": "This radar is the proof: automatic collection, transparent scoring, updated every week without intervention."
+          "text": "This radar, built by directing AI agents: automatic collection, transparent scoring, updated every week without intervention."
         }
       ]
     }

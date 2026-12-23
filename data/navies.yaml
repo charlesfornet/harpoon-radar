@@ -25,7 +25,9 @@
   accessibility: 4
   naval_focus: 1.1
   naval_focus_why: "Marine océanique complète (dissuasion, porte-avions) et programme anti-mines SLAM-F en cours."
-  headline: "Marché domestique, le plus structuré d'Europe sur la guerre des fonds marins."
+  ranked: false
+  unranked_reason: "Hors classement : la France n'est pas une cible à trouver, c'est le point de départ. Arsenals y teste déjà le Harpoon avec les armées."
+  headline: "Le point de départ : le Harpoon y est déjà testé avec les armées françaises."
   why: >
     La DGA a commandé le 21 juillet 2026 douze drones de surface et sous-marins supplémentaires
     pour le programme de lutte anti-mines SLAM-F, en plus de huit drones sous-marins nouvelle
@@ -35,6 +37,7 @@
     appels à projets de l'AID.
   angle: "Prouver la capacité en France (expérimentations Marine, AID) pour en faire la référence à l'export."
   sources:
+    - {label: "Naval News : essais du Harpoon avec les armées françaises", url: "https://www.navalnews.com/?p=94141"}
     - {label: "DGA : 12 drones SLAM-F supplémentaires (21 juillet 2026)", url: "https://www.defense.gouv.fr/dga/actualites/programme-slam-f-dga-commande-douze-drones-supplementaires"}
     - {label: "Großwald : détail de la commande et 8 AUV nouvelle génération", url: "https://www.grosswald.org/france-dga-slam-f-twelve-additional-mine-warfare-drones-chartered-carriers-mmcm-exail-a27/"}
 
@@ -290,7 +293,7 @@
     publié en 2026 une série d'avis sur des drones sous-marins (AUV, ROV portables, dialogue
     marché sur des capteurs). Sa dépense militaire a progressé d'environ 164 % en cinq ans selon
     le SIPRI. Les marchés sont ouverts et les procédures lisibles.
-  angle: "Répondre aux dialogues marché et aux appels d'offres publiés, avec une offre clé en main."
+  angle: "Demander où en est le dialogue de marché sur les drones maritimes, ouvert en mars 2026. Les cibles sonar Gavia sont réservées à leur fournisseur, qui en détient les droits."
   sources:
     - {label: "Voir les avis danois dans le fil d'opportunités", url: "#marches"}
 
