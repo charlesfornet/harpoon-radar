@@ -61,7 +61,7 @@
   "summary_fr": "Achat civil : hors segment (appel d'offres).",
   "summary_en": "Civil buyer: other.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "16dee1b7-0bbe-4829-a5e4-445065da253d": {
   "segment": "other",
@@ -109,7 +109,7 @@
   "summary_fr": "Achat civil : hors segment (appel d'offres).",
   "summary_en": "Civil buyer: other.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "2dc86e93-7676-4892-b09a-46fbe55a0784": {
   "segment": "medium",
@@ -117,7 +117,7 @@
   "summary_fr": "Achat civil : auv moyen (attribution directe).",
   "summary_en": "Civil buyer: medium auv.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "3a461f06-3f79-4695-9351-a3b0f6b15db7": {
   "segment": "medium",
@@ -157,7 +157,7 @@
   "summary_fr": "Achat civil : planeur (attribution directe).",
   "summary_en": "Civil buyer: glider.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "3d0a46ea-bffd-4111-a9f7-00daa5e9e48f": {
   "segment": "light",
@@ -173,7 +173,7 @@
   "summary_fr": "Achat civil : hors segment (appel d'offres).",
   "summary_en": "Civil buyer: other.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "433ee6e6-f523-4f00-9906-51f72f88025a": {
   "segment": "other",
@@ -189,7 +189,7 @@
   "summary_fr": "Achat civil : hors segment (marché attribué).",
   "summary_en": "Civil buyer: other.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "51c5502e-bf48-4359-8f91-78fbcf145110": {
   "segment": "light",
@@ -205,7 +205,7 @@
   "summary_fr": "Achat civil : rov (marché attribué).",
   "summary_en": "Civil buyer: rov.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "56226695-988a-466d-a595-b7b5d6108036": {
   "segment": "glider",
@@ -213,7 +213,7 @@
   "summary_fr": "Achat civil : planeur (marché attribué).",
   "summary_en": "Civil buyer: glider.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "5d9d1d61-be73-4680-be02-47260a9d2bc2": {
   "segment": "other",
@@ -221,7 +221,7 @@
   "summary_fr": "Achat civil : hors segment (marché attribué).",
   "summary_en": "Civil buyer: other.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "608fa661-47a6-4e4d-9e26-11ca50cd2897": {
   "segment": "light",
@@ -237,7 +237,7 @@
   "summary_fr": "Achat civil : auv moyen (appel d'offres).",
   "summary_en": "Civil buyer: medium auv.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "63ee58bc-3270-4bb9-b469-a5929e4757f9": {
   "segment": "medium",
@@ -261,7 +261,7 @@
   "summary_fr": "Achat civil : rov (appel d'offres).",
   "summary_en": "Civil buyer: rov.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "739fef54-1aed-4643-987e-40c2a5c3b7ba": {
   "segment": "rov",
@@ -269,7 +269,7 @@
   "summary_fr": "Achat civil : rov (attribution directe).",
   "summary_en": "Civil buyer: rov.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "746a4724-a039-42dc-84f0-212daa7e1caf": {
   "segment": "rov",
@@ -277,7 +277,7 @@
   "summary_fr": "Achat civil : rov (appel d'offres).",
   "summary_en": "Civil buyer: rov.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "7867e27f-a7db-4f82-aaee-8b1c39036736": {
   "segment": "other",
@@ -285,7 +285,7 @@
   "summary_fr": "Achat civil : hors segment (marché attribué).",
   "summary_en": "Civil buyer: other.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "7a490033-e1e9-4c2b-9864-72c06db41cff": {
   "segment": "light",
@@ -309,7 +309,7 @@
   "summary_fr": "Achat civil : hors segment (marché attribué).",
   "summary_en": "Civil buyer: other.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "8868fb32-1ab7-445d-8fbf-ac88028e05b5": {
   "segment": "rov",
@@ -317,7 +317,7 @@
   "summary_fr": "Achat civil : rov (appel d'offres).",
   "summary_en": "Civil buyer: rov.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "8cb7699b-205e-4a0b-901a-b8b89aec5fde": {
   "segment": "rov",
@@ -325,7 +325,7 @@
   "summary_fr": "Achat civil : rov (appel d'offres).",
   "summary_en": "Civil buyer: rov.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "8f88080b-38f7-426b-bfd8-c0aa6980e3d9": {
   "segment": "rov",
@@ -349,7 +349,7 @@
   "summary_fr": "Achat civil : rov (marché attribué).",
   "summary_en": "Civil buyer: rov.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "99250d0c-e9c0-4946-9fec-4f15a258dc71": {
   "segment": "rov",
@@ -365,7 +365,7 @@
   "summary_fr": "Achat civil : rov (appel d'offres).",
   "summary_en": "Civil buyer: rov.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "BOAMP (FR)|epa ensta campus brest|acquisition de drones navals et de leurs capteurs a riens et sous marins": {
   "segment": "other",
@@ -461,7 +461,7 @@
   "summary_fr": "Achat civil : rov (pmc).",
   "summary_en": "Civil buyer: rov.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "TED-363506-2025": {
   "segment": "other",
@@ -493,7 +493,7 @@
   "summary_fr": "Achat civil : rov (pmc).",
   "summary_en": "Civil buyer: rov.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "TED-532320-2025": {
   "segment": "other",
@@ -509,7 +509,7 @@
   "summary_fr": "Achat civil : rov (marché attribué).",
   "summary_en": "Civil buyer: rov.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "a428ce25-88f6-49ea-9095-a30b3f48eb72": {
   "segment": "rov",
@@ -517,7 +517,7 @@
   "summary_fr": "Achat civil : rov (appel d'offres).",
   "summary_en": "Civil buyer: rov.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "a4609d4b-4d81-4690-998f-9887f4f5fdb9": {
   "segment": "light",
@@ -533,7 +533,7 @@
   "summary_fr": "Achat civil : hors segment (marché attribué).",
   "summary_en": "Civil buyer: other.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "a7c6a707-1c1a-4d1d-9c1b-854549a493d8": {
   "segment": "medium",
@@ -597,7 +597,7 @@
   "summary_fr": "Achat civil : rov (appel d'offres).",
   "summary_en": "Civil buyer: rov.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "c2758514-aaf2-4095-b621-b6cfe4c8cac5": {
   "segment": "medium",
@@ -613,7 +613,7 @@
   "summary_fr": "Achat civil : rov (appel d'offres).",
   "summary_en": "Civil buyer: rov.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "cea4a345-1430-4de8-b2fe-6918914c99dd": {
   "segment": "light",
@@ -629,7 +629,7 @@
   "summary_fr": "Achat civil : hors segment (marché attribué).",
   "summary_en": "Civil buyer: other.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "e0e0c4be-a41b-499d-8757-54a2cc3d184f": {
   "segment": "rov",
@@ -637,7 +637,7 @@
   "summary_fr": "Achat civil : rov (modification).",
   "summary_en": "Civil buyer: rov.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "e4273e83-7b61-4ae3-a903-c6aadf830f72": {
   "segment": "other",
@@ -645,7 +645,7 @@
   "summary_fr": "Achat civil : hors segment (marché attribué).",
   "summary_en": "Civil buyer: other.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "e5338fd1-8060-493b-b8f8-87411f341587": {
   "segment": "other",
@@ -653,7 +653,7 @@
   "summary_fr": "Achat civil : hors segment (marché attribué).",
   "summary_en": "Civil buyer: other.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "e9a112df-57ee-4ddd-a065-aa37b933db5a": {
   "segment": "other",
@@ -661,7 +661,7 @@
   "summary_fr": "Achat civil : hors segment (marché attribué).",
   "summary_en": "Civil buyer: other.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "eaeb2cd3-11fb-4ce9-98b3-e44400e7d2cc": {
   "segment": "rov",
@@ -677,7 +677,7 @@
   "summary_fr": "Achat civil : rov (modification).",
   "summary_en": "Civil buyer: rov.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "ee852fe0-f864-41e4-a2d1-13740937daed": {
   "segment": "medium",
@@ -693,7 +693,7 @@
   "summary_fr": "Achat civil : hors segment (appel d'offres).",
   "summary_en": "Civil buyer: other.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "f13b6fa5-a2f9-41e9-b5a8-9a6a0d7284a4": {
   "segment": "light",
@@ -709,7 +709,7 @@
   "summary_fr": "Achat civil : rov (appel d'offres).",
   "summary_en": "Civil buyer: rov.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "f8afd4d3-cb6e-4584-b911-280cdb79ec55": {
   "segment": "rov",
@@ -733,7 +733,7 @@
   "summary_fr": "Achat civil : rov (appel d'offres).",
   "summary_en": "Civil buyer: rov.",
   "by": "règles",
-  "at": "2026-12-22"
+  "at": "2026-12-23"
  },
  "ocds-h6vhtk-0502d1": {
   "segment": "medium",
