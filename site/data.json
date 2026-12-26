@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:53:20+00:00",
+  "generated_at": "2026-12-26T10:41:23+00:00",
   "week": "2026-W52",
   "previous_week": null,
   "weights": {
@@ -2436,7 +2436,7 @@
       "summary_fr": "Soutien en service des AUV de la Royal Navy, attribué à Kongsberg.",
       "summary_en": "In-service support for Royal Navy AUVs, awarded to Kongsberg.",
       "classified_by": "IA",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FTS-118222-2026",
@@ -6339,7 +6339,7 @@
     "relevant": 37,
     "harpoon_fit": 4,
     "open_relevant": 0,
-    "new_this_week": 1,
+    "new_this_week": 0,
     "open_edf": 1,
     "countries_buying": 6
   }
