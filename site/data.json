@@ -1835,11 +1835,11 @@
       {
         "who": "Directeur commercial d'une start-up de défense (périmètre OTAN)",
         "learned": [
-          "Le produit ne suffit pas : il faut connaître les vecteurs contractuels (accords-cadres, achats groupés, financements européens) par lesquels l'argent arrive réellement.",
-          "Un programme n'existe que lorsque ses autorisations d'engagement sont votées : suivre les budgets, pas seulement les annonces.",
-          "Les alliances industrielles (grands maîtres d'œuvre, intégrateurs nationaux) ouvrent les portes que la start-up seule n'ouvre pas.",
-          "La souveraineté est un argument de vente à part entière en Europe, à condition de pouvoir la prouver composant par composant.",
-          "Savoir ce qu'on vient chercher dans ce secteur, et le dire clairement."
+          "Connaître les vecteurs contractuels : par quels contrats la défense achète.",
+          "Suivre les alliances, et la façon dont le secteur se déplace.",
+          "Se servir des annuaires pour cartographier l'écosystème.",
+          "Comprendre les enjeux de souveraineté.",
+          "Savoir ce qu'on veut quand on rejoint ce monde."
         ],
         "shaped": "La section « Par où passe l'argent » et le critère d'accessibilité de la notation."
       }
@@ -2282,11 +2282,11 @@
         {
           "who": "Sales director of a defence start-up (NATO scope)",
           "learned": [
-            "The product is not enough: you need to know the contract vehicles (framework agreements, pooled purchases, European funding) through which the money actually arrives.",
-            "A programme only exists once its commitment authorisations are voted: follow budgets, not just announcements.",
-            "Industrial alliances (large primes, national integrators) open doors a start-up cannot open alone.",
-            "Sovereignty is a selling point in its own right in Europe, provided you can prove it component by component.",
-            "Know what you come looking for in this sector, and say it clearly."
+            "Know the contract vehicles: which contracts defence buys through.",
+            "Follow alliances, and how the sector is shifting.",
+            "Use industry directories to map the ecosystem.",
+            "Understand what is at stake with sovereignty.",
+            "Know what you want when you join this world."
           ],
           "shaped": "The \"Where the money comes from\" section and the open-door criterion of the scoring."
         }

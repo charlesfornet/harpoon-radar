@@ -8,11 +8,11 @@ intro: >
 calls:
   - who: "Directeur commercial d'une start-up de défense (périmètre OTAN)"
     learned:
-      - "Le produit ne suffit pas : il faut connaître les vecteurs contractuels (accords-cadres, achats groupés, financements européens) par lesquels l'argent arrive réellement."
-      - "Un programme n'existe que lorsque ses autorisations d'engagement sont votées : suivre les budgets, pas seulement les annonces."
-      - "Les alliances industrielles (grands maîtres d'œuvre, intégrateurs nationaux) ouvrent les portes que la start-up seule n'ouvre pas."
-      - "La souveraineté est un argument de vente à part entière en Europe, à condition de pouvoir la prouver composant par composant."
-      - "Savoir ce qu'on vient chercher dans ce secteur, et le dire clairement."
+      - "Connaître les vecteurs contractuels : par quels contrats la défense achète."
+      - "Suivre les alliances, et la façon dont le secteur se déplace."
+      - "Se servir des annuaires pour cartographier l'écosystème."
+      - "Comprendre les enjeux de souveraineté."
+      - "Savoir ce qu'on veut quand on rejoint ce monde."
     shaped: "La section « Par où passe l'argent » et le critère d'accessibilité de la notation."
 
 role:
