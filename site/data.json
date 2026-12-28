@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T10:41:23+00:00",
-  "week": "2026-W52",
-  "previous_week": null,
+  "generated_at": "2026-12-28T14:12:10+00:00",
+  "week": "2026-W53",
+  "previous_week": "2026-W52",
   "weights": {
     "threat": 25,
     "budget": 20,
@@ -115,7 +115,7 @@
         "robust": true,
         "scenarios": 231
       },
-      "rank_change": null
+      "rank_change": 0
     },
     {
       "code": "DNK",
@@ -181,7 +181,7 @@
         "robust": true,
         "scenarios": 231
       },
-      "rank_change": null
+      "rank_change": 0
     },
     {
       "code": "UKR",
@@ -329,7 +329,7 @@
         "robust": true,
         "scenarios": 231
       },
-      "rank_change": null
+      "rank_change": 0
     },
     {
       "code": "SWE",
@@ -399,7 +399,7 @@
         "robust": true,
         "scenarios": 231
       },
-      "rank_change": null
+      "rank_change": 0
     },
     {
       "code": "POL",
@@ -469,7 +469,7 @@
         "robust": false,
         "scenarios": 231
       },
-      "rank_change": null
+      "rank_change": 0
     },
     {
       "code": "FRA",
@@ -609,7 +609,7 @@
         "robust": false,
         "scenarios": 231
       },
-      "rank_change": null
+      "rank_change": 0
     },
     {
       "code": "BEL",
@@ -679,7 +679,7 @@
         "robust": false,
         "scenarios": 231
       },
-      "rank_change": null
+      "rank_change": 0
     },
     {
       "code": "NOR",
@@ -749,7 +749,7 @@
         "robust": false,
         "scenarios": 231
       },
-      "rank_change": null
+      "rank_change": 0
     },
     {
       "code": "DEU",
@@ -819,7 +819,7 @@
         "robust": false,
         "scenarios": 231
       },
-      "rank_change": null
+      "rank_change": 0
     },
     {
       "code": "PRT",
@@ -889,7 +889,7 @@
         "robust": false,
         "scenarios": 231
       },
-      "rank_change": null
+      "rank_change": 0
     },
     {
       "code": "GRC",
@@ -959,7 +959,7 @@
         "robust": false,
         "scenarios": 231
       },
-      "rank_change": null
+      "rank_change": 0
     },
     {
       "code": "ROU",
@@ -1033,7 +1033,7 @@
         "robust": false,
         "scenarios": 231
       },
-      "rank_change": null
+      "rank_change": 0
     },
     {
       "code": "ITA",
@@ -1103,7 +1103,7 @@
         "robust": false,
         "scenarios": 231
       },
-      "rank_change": null
+      "rank_change": 0
     },
     {
       "code": "ESP",
@@ -1177,7 +1177,7 @@
         "robust": false,
         "scenarios": 231
       },
-      "rank_change": null
+      "rank_change": 0
     }
   ],
   "benchmarks": [
@@ -1453,7 +1453,7 @@
           ],
           "published": "2025-12-08",
           "url": "https://ted.europa.eu/fr/notice/-/detail/811828-2025",
-          "value_eur": 4979327,
+          "value_eur": 4983093,
           "sector": "civil",
           "summary_fr": "Achat civil : auv moyen (appel d'offres).",
           "summary_en": "Civil buyer: medium auv."
@@ -1546,7 +1546,7 @@
           ],
           "published": "2026-11-26",
           "url": "https://ted.europa.eu/fr/notice/-/detail/824443-2026",
-          "value_eur": 1215660,
+          "value_eur": 1216580,
           "sector": "defence",
           "summary_fr": "La Suède commande d'autres AUV portables de guerre des mines (FMV).",
           "summary_en": "Sweden orders more man-portable mine-countermeasure AUVs (FMV)."
@@ -1558,7 +1558,7 @@
           ],
           "published": "2026-06-12",
           "url": "https://ted.europa.eu/fr/notice/-/detail/403008-2026",
-          "value_eur": 869484,
+          "value_eur": 869588,
           "sector": "defence",
           "summary_fr": "Le Danemark achète des AUV Gavia servant de cibles sonar d'entraînement, avec leur maintenance.",
           "summary_en": "Denmark buys Gavia AUVs used as sonar training targets, with their maintenance."
@@ -1570,7 +1570,7 @@
           ],
           "published": "2025-02-13",
           "url": "https://ted.europa.eu/fr/notice/-/detail/98401-2025",
-          "value_eur": 16894145,
+          "value_eur": 16906923,
           "sector": "defence",
           "summary_fr": "La Suède remplace ses AUV portables de guerre des mines (FMV).",
           "summary_en": "Sweden replaces its man-portable mine-countermeasure AUVs (FMV)."
@@ -2348,6 +2348,40 @@
   },
   "notices": [
     {
+      "id": "FTS-121774-2026",
+      "procedure_id": "ocds-h6vhtk-078e1c",
+      "title": "CEFAS26-115 Contract for a Small Autonomous Underwater Vehicle",
+      "description": "Cefas currently uses hand deployable multi-parameter sondes (CTDs) for collecting water column data. With the advent of easy-to-use small AUVs we wish to supplement these programs with more autonomous data collection. We envision a platform which will collect data comparable with our current instrum",
+      "buyer": "CENTRE FOR ENVIRONMENT, FISHERIES AND AQUACULTURE SCIENCE",
+      "countries": [
+        "GBR"
+      ],
+      "published": "2026-12-23",
+      "deadline": null,
+      "kind_code": "award",
+      "kind": "Marché attribué",
+      "value": null,
+      "currency": null,
+      "value_eur": null,
+      "cpv": [],
+      "sector": "civil",
+      "winners": [
+        "RS Aqua Ltd"
+      ],
+      "matched_by": "texte (Find a Tender)",
+      "url": "https://www.find-tender.service.gov.uk/Notice/121774-2026",
+      "source": "Find a Tender (UK)",
+      "key": "ocds-h6vhtk-078e1c",
+      "history": [],
+      "first_seen": "2026-12-23",
+      "segment": "medium",
+      "relevance": 1,
+      "summary_fr": "Achat civil : auv moyen (marché attribué).",
+      "summary_en": "Civil buyer: medium auv.",
+      "classified_by": "règles",
+      "is_new": true
+    },
+    {
       "id": "TED-881923-2026",
       "procedure_id": "b1663718-d6ac-4158-ac2f-8c701dc0ed4a",
       "title": "Nabava plovila za uklanjanje onečišćenja i opreme",
@@ -2646,7 +2680,7 @@
       "kind": "Marché attribué",
       "value": 13671924.0,
       "currency": "SEK",
-      "value_eur": 1215660,
+      "value_eur": 1216580,
       "cpv": [
         "35512400"
       ],
@@ -2960,7 +2994,7 @@
       "kind": "Appel d'offres",
       "value": 500000000.0,
       "currency": "SEK",
-      "value_eur": 44458276,
+      "value_eur": 44491902,
       "cpv": [
         "34740000",
         "35210000",
@@ -3098,7 +3132,7 @@
       "kind": "Marché attribué",
       "value": 952383.0,
       "currency": "PLN",
-      "value_eur": 215213,
+      "value_eur": 215262,
       "cpv": [
         "35512400"
       ],
@@ -3228,7 +3262,7 @@
       "kind": "Marché attribué",
       "value": 2997735.32,
       "currency": "PLN",
-      "value_eur": 677408,
+      "value_eur": 677561,
       "cpv": [
         "35512400"
       ],
@@ -3558,7 +3592,7 @@
       "kind": "Marché attribué",
       "value": 6500000.0,
       "currency": "DKK",
-      "value_eur": 869484,
+      "value_eur": 869588,
       "cpv": [
         "35000000",
         "35512400"
@@ -3684,7 +3718,7 @@
       "kind": "Préinformation",
       "value": 2000000.0,
       "currency": "SEK",
-      "value_eur": 177833,
+      "value_eur": 177968,
       "cpv": [
         "35512400"
       ],
@@ -3761,7 +3795,7 @@
       "kind": "Marché attribué",
       "value": 36000000.0,
       "currency": "DKK",
-      "value_eur": 4815603,
+      "value_eur": 4816182,
       "cpv": [
         "35512400"
       ],
@@ -3845,7 +3879,7 @@
       "kind": "Appel d'offres",
       "value": 250000000.0,
       "currency": "SEK",
-      "value_eur": 22229138,
+      "value_eur": 22245951,
       "cpv": [
         "37412241"
       ],
@@ -3996,7 +4030,7 @@
       "kind": "Marché attribué",
       "value": 1730528.46,
       "currency": "PLN",
-      "value_eur": 391053,
+      "value_eur": 391142,
       "cpv": [
         "32570000",
         "33192160",
@@ -4232,7 +4266,7 @@
       "kind": "Appel d'offres",
       "value": 35000000.0,
       "currency": "NOK",
-      "value_eur": 3285305,
+      "value_eur": 3282071,
       "cpv": [
         "35512400",
         "35613000"
@@ -4301,7 +4335,7 @@
       "kind": "Marché attribué",
       "value": 56000000.0,
       "currency": "SEK",
-      "value_eur": 4979327,
+      "value_eur": 4983093,
       "cpv": [
         "34930000",
         "35512400",
@@ -4701,7 +4735,7 @@
       "kind": "Appel d'offres",
       "value": 8000000.0,
       "currency": "NOK",
-      "value_eur": 750927,
+      "value_eur": 750188,
       "cpv": [
         "34730000",
         "34731000",
@@ -5026,7 +5060,7 @@
       "kind": "Marché attribué",
       "value": 6000000.0,
       "currency": "NOK",
-      "value_eur": 563195,
+      "value_eur": 562641,
       "cpv": [
         "35512000",
         "35512400"
@@ -5193,7 +5227,7 @@
       "kind": "Marché attribué",
       "value": 30000000.0,
       "currency": "SEK",
-      "value_eur": 2667497,
+      "value_eur": 2669514,
       "cpv": [
         "35512400",
         "38290000",
@@ -5329,7 +5363,7 @@
       "kind": "Attribution directe",
       "value": 20000000.0,
       "currency": "NOK",
-      "value_eur": 1877317,
+      "value_eur": 1875469,
       "cpv": [
         "34930000",
         "35512400",
@@ -5768,7 +5802,7 @@
       "kind": "Marché attribué",
       "value": 190000000.0,
       "currency": "SEK",
-      "value_eur": 16894145,
+      "value_eur": 16906923,
       "cpv": [
         "35512400"
       ],
@@ -5975,45 +6009,6 @@
       "summary_en": "Spain buys an AUV for its underwater intervention vessel (BAM-IS).",
       "classified_by": "IA",
       "is_new": false
-    },
-    {
-      "id": "TED-791140-2024",
-      "procedure_id": "834e4fd3-6833-4da0-8d16-0f2bfdaa4ee7",
-      "title": "Modulare, ferngesteuerte Unterwasser-Multisensorenplattform",
-      "description": "Der Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V. plant für sein Fraunhofer-Institut für Graphische Datenverarbeitung (Fraunhofer IGD) die Anschaffung einer modularen, ferngesteuerten Unterwasser-Multisensorenplattform.",
-      "buyer": "Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V.",
-      "countries": [
-        "DEU"
-      ],
-      "published": "2024-12-23",
-      "deadline": null,
-      "kind_code": "can-standard",
-      "kind": "Marché attribué",
-      "value": null,
-      "currency": null,
-      "value_eur": null,
-      "cpv": [
-        "35512400",
-        "38000000",
-        "43135000",
-        "43135100"
-      ],
-      "sector": "civil",
-      "winners": [
-        "Framework Robotics GmbH"
-      ],
-      "matched_by": "CPV 35512400",
-      "source": "TED (UE)",
-      "url": "https://ted.europa.eu/fr/notice/-/detail/791140-2024",
-      "key": "834e4fd3-6833-4da0-8d16-0f2bfdaa4ee7",
-      "history": [],
-      "first_seen": "2024-12-23",
-      "segment": "other",
-      "relevance": 0,
-      "summary_fr": "Achat civil : hors segment (marché attribué).",
-      "summary_en": "Civil buyer: other.",
-      "classified_by": "règles",
-      "is_new": false
     }
   ],
   "edf": [
@@ -6170,7 +6165,7 @@
         "DNK",
         "SWE"
       ],
-      "value_eur": 18979289,
+      "value_eur": 18993091,
       "shared": false
     },
     {
@@ -6179,7 +6174,7 @@
       "countries": [
         "POL"
       ],
-      "value_eur": 892621,
+      "value_eur": 892823,
       "shared": false
     },
     {
@@ -6242,7 +6237,7 @@
       "countries": [
         "DNK"
       ],
-      "value_eur": 4815603,
+      "value_eur": 4816182,
       "shared": false
     },
     {
@@ -6301,22 +6296,22 @@
     }
   ],
   "fx": {
-    "date": "2026-12-21",
+    "date": "2026-12-24",
     "source": "BCE via Frankfurter (api.frankfurter.dev)"
   },
   "sources_status": {
     "ted": {
-      "fetched_at": "2026-12-22T00:41:26+00:00",
-      "count": 129,
+      "fetched_at": "2026-12-28T14:11:32+00:00",
+      "count": 128,
       "skipped": null
     },
     "fts": {
-      "fetched_at": "2026-12-22T00:07:51+00:00",
-      "count": 6,
+      "fetched_at": "2026-12-28T14:12:05+00:00",
+      "count": 7,
       "skipped": null
     },
     "boamp": {
-      "fetched_at": "2026-12-22T00:42:20+00:00",
+      "fetched_at": "2026-12-28T14:11:33+00:00",
       "count": 13,
       "skipped": null
     },
@@ -6326,20 +6321,20 @@
       "skipped": "pas de clé DOFFIN_API_KEY"
     },
     "edf": {
-      "fetched_at": "2026-12-22T00:39:44+00:00",
+      "fetched_at": "2026-12-28T14:12:09+00:00",
       "count": 12
     },
     "budgets": {
-      "fetched_at": "2026-12-22T00:07:55+00:00",
+      "fetched_at": "2026-12-28T14:12:10+00:00",
       "count": 24
     }
   },
   "kpis": {
     "procedures": 88,
-    "relevant": 37,
+    "relevant": 38,
     "harpoon_fit": 4,
     "open_relevant": 0,
-    "new_this_week": 0,
+    "new_this_week": 1,
     "open_edf": 1,
     "countries_buying": 6
   }

@@ -1,8 +1,8 @@
 {
   "source": "TED Search API v3 — https://api.ted.europa.eu/v3/notices/search",
-  "fetched_at": "2026-12-22T00:41:26+00:00",
+  "fetched_at": "2026-12-28T14:11:32+00:00",
   "lookback_days": 730,
-  "count": 129,
+  "count": 128,
   "notices": [
     {
       "id": "TED-881923-2026",
@@ -187,7 +187,7 @@
       "kind": "Marché attribué",
       "value": 13671924.0,
       "currency": "SEK",
-      "value_eur": 1215660,
+      "value_eur": 1216580,
       "cpv": [
         "35512400"
       ],
@@ -448,7 +448,7 @@
       "kind": "Appel d'offres",
       "value": 500000000.0,
       "currency": "SEK",
-      "value_eur": 44458276,
+      "value_eur": 44491902,
       "cpv": [
         "34740000",
         "35210000",
@@ -533,7 +533,7 @@
       "kind": "Marché attribué",
       "value": 952383.0,
       "currency": "PLN",
-      "value_eur": 215213,
+      "value_eur": 215262,
       "cpv": [
         "35512400"
       ],
@@ -610,7 +610,7 @@
       "kind": "Marché attribué",
       "value": 2997735.32,
       "currency": "PLN",
-      "value_eur": 677408,
+      "value_eur": 677561,
       "cpv": [
         "35512400"
       ],
@@ -1002,7 +1002,7 @@
       "kind": "Marché attribué",
       "value": 6500000.0,
       "currency": "DKK",
-      "value_eur": 869484,
+      "value_eur": 869588,
       "cpv": [
         "35000000",
         "35512400"
@@ -1088,7 +1088,7 @@
       "kind": "Préinformation",
       "value": 2000000.0,
       "currency": "SEK",
-      "value_eur": 177833,
+      "value_eur": 177968,
       "cpv": [
         "35512400"
       ],
@@ -1140,7 +1140,7 @@
       "kind": "Marché attribué",
       "value": 36000000.0,
       "currency": "DKK",
-      "value_eur": 4815603,
+      "value_eur": 4816182,
       "cpv": [
         "35512400"
       ],
@@ -1218,7 +1218,7 @@
       "kind": "Appel d'offres",
       "value": 250000000.0,
       "currency": "SEK",
-      "value_eur": 22229138,
+      "value_eur": 22245951,
       "cpv": [
         "37412241"
       ],
@@ -1331,7 +1331,7 @@
       "kind": "Appel d'offres",
       "value": 170000000.0,
       "currency": "SEK",
-      "value_eur": 15115814,
+      "value_eur": 15127247,
       "cpv": [
         "37412241"
       ],
@@ -1356,7 +1356,7 @@
       "kind": "Appel d'offres",
       "value": 170000000.0,
       "currency": "SEK",
-      "value_eur": 15115814,
+      "value_eur": 15127247,
       "cpv": [
         "37412241"
       ],
@@ -1458,7 +1458,7 @@
       "kind": "Marché attribué",
       "value": 1730528.46,
       "currency": "PLN",
-      "value_eur": 391053,
+      "value_eur": 391142,
       "cpv": [
         "32570000",
         "33192160",
@@ -1582,7 +1582,7 @@
       "kind": "Appel d'offres",
       "value": 35000000.0,
       "currency": "NOK",
-      "value_eur": 3285305,
+      "value_eur": 3282071,
       "cpv": [
         "35512400",
         "35613000"
@@ -1684,7 +1684,7 @@
       "kind": "Appel d'offres",
       "value": 2458495.93,
       "currency": "PLN",
-      "value_eur": 555555,
+      "value_eur": 555680,
       "cpv": [
         "32570000",
         "33192160",
@@ -1729,7 +1729,7 @@
       "kind": "Appel d'offres",
       "value": 2458495.93,
       "currency": "PLN",
-      "value_eur": 555555,
+      "value_eur": 555680,
       "cpv": [
         "32570000",
         "33192160",
@@ -1774,7 +1774,7 @@
       "kind": "Marché attribué",
       "value": 56000000.0,
       "currency": "SEK",
-      "value_eur": 4979327,
+      "value_eur": 4983093,
       "cpv": [
         "34930000",
         "35512400",
@@ -1857,7 +1857,7 @@
       "kind": "Marché attribué",
       "value": 27000000.0,
       "currency": "DKK",
-      "value_eur": 3611702,
+      "value_eur": 3612137,
       "cpv": [
         "35512000",
         "35512400",
@@ -1946,7 +1946,7 @@
       "kind": "Appel d'offres",
       "value": 2458495.93,
       "currency": "PLN",
-      "value_eur": 555555,
+      "value_eur": 555680,
       "cpv": [
         "32570000",
         "33192160",
@@ -2135,7 +2135,7 @@
       "kind": "Appel d'offres",
       "value": 8000000.0,
       "currency": "NOK",
-      "value_eur": 750927,
+      "value_eur": 750188,
       "cpv": [
         "34730000",
         "34731000",
@@ -2477,7 +2477,7 @@
       "kind": "Marché attribué",
       "value": 6000000.0,
       "currency": "NOK",
-      "value_eur": 563195,
+      "value_eur": 562641,
       "cpv": [
         "35512000",
         "35512400"
@@ -2505,7 +2505,7 @@
       "kind": "Attribution directe",
       "value": 27000000.0,
       "currency": "DKK",
-      "value_eur": 3611702,
+      "value_eur": 3612137,
       "cpv": [
         "35000000",
         "35512400"
@@ -2662,7 +2662,7 @@
       "kind": "Marché attribué",
       "value": 30000000.0,
       "currency": "SEK",
-      "value_eur": 2667497,
+      "value_eur": 2669514,
       "cpv": [
         "35512400",
         "38290000",
@@ -2752,7 +2752,7 @@
       "kind": "Attribution directe",
       "value": 20000000.0,
       "currency": "NOK",
-      "value_eur": 1877317,
+      "value_eur": 1875469,
       "cpv": [
         "34930000",
         "35512400",
@@ -2893,7 +2893,7 @@
       "kind": "Appel d'offres",
       "value": 30000000.0,
       "currency": "SEK",
-      "value_eur": 2667497,
+      "value_eur": 2669514,
       "cpv": [
         "35512400",
         "38290000",
@@ -2978,7 +2978,7 @@
       "kind": "Appel d'offres",
       "value": 6000000.0,
       "currency": "NOK",
-      "value_eur": 563195,
+      "value_eur": 562641,
       "cpv": [
         "35512000",
         "35512400"
@@ -3004,7 +3004,7 @@
       "kind": "Appel d'offres",
       "value": 50000000.0,
       "currency": "SEK",
-      "value_eur": 4445828,
+      "value_eur": 4449190,
       "cpv": [
         "34930000",
         "35512400",
@@ -3111,7 +3111,7 @@
       "kind": "Appel d'offres",
       "value": 30000000.0,
       "currency": "SEK",
-      "value_eur": 2667497,
+      "value_eur": 2669514,
       "cpv": [
         "35512400",
         "38290000",
@@ -3216,7 +3216,7 @@
       "kind": "Appel d'offres",
       "value": 30000000.0,
       "currency": "SEK",
-      "value_eur": 2667497,
+      "value_eur": 2669514,
       "cpv": [
         "35512400",
         "38290000",
@@ -3409,7 +3409,7 @@
       "kind": "Marché attribué",
       "value": 190000000.0,
       "currency": "SEK",
-      "value_eur": 16894145,
+      "value_eur": 16906923,
       "cpv": [
         "35512400"
       ],
@@ -3618,36 +3618,6 @@
       "matched_by": "CPV 35512400",
       "source": "TED (UE)",
       "url": "https://ted.europa.eu/fr/notice/-/detail/800362-2024"
-    },
-    {
-      "id": "TED-791140-2024",
-      "procedure_id": "834e4fd3-6833-4da0-8d16-0f2bfdaa4ee7",
-      "title": "Modulare, ferngesteuerte Unterwasser-Multisensorenplattform",
-      "description": "Der Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V. plant für sein Fraunhofer-Institut für Graphische Datenverarbeitung (Fraunhofer IGD) die Anschaffung einer modularen, ferngesteuerten Unterwasser-Multisensorenplattform.",
-      "buyer": "Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V.",
-      "countries": [
-        "DEU"
-      ],
-      "published": "2024-12-23",
-      "deadline": null,
-      "kind_code": "can-standard",
-      "kind": "Marché attribué",
-      "value": null,
-      "currency": null,
-      "value_eur": null,
-      "cpv": [
-        "35512400",
-        "38000000",
-        "43135000",
-        "43135100"
-      ],
-      "sector": "civil",
-      "winners": [
-        "Framework Robotics GmbH"
-      ],
-      "matched_by": "CPV 35512400",
-      "source": "TED (UE)",
-      "url": "https://ted.europa.eu/fr/notice/-/detail/791140-2024"
     }
   ]
 }
